@@ -1,0 +1,176 @@
+﻿{
+  "0x3b": [
+    {
+      "actorId": 4595,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 4596,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 4597,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 4598,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 359,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 360,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 361,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 362,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 363,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 364,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 365,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 366,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 367,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 368,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 736,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 737,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 738,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 739,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 740,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 741,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 742,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 743,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 744,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 745,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 746,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 747,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 748,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 749,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 750,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 751,
+      "type": 255,
+      "level": 0
+    }
+  ],
+  "0x77": [
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 837
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 838
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 839
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 840
+    }
+  ]
+}

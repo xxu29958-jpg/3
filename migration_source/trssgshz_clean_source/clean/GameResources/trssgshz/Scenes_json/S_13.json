@@ -1,0 +1,147 @@
+﻿{
+  "0x77": [
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 101
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 103
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 106
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 104
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 102
+    }
+  ],
+  "0x3d": [
+    {
+      "goodId": 89,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 91,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 92,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 99,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 101,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 100,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 95,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 93,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 94,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 96,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 90,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 88,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 152,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 150,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 80,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 270,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 102,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 103,
+      "goodLevel": 0
+    }
+  ],
+  "0x3b": [
+    {
+      "actorId": 384,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 371,
+      "type": 1,
+      "level": 0
+    }
+  ],
+  "0x3a": [
+    {
+      "value": 0,
+      "type": 2,
+      "num": 20000
+    },
+    {
+      "value": 0,
+      "type": 2,
+      "num": 10000
+    }
+  ],
+  "0x59": [
+    {
+      "money": 2000,
+      "isEnd": 1,
+      "bonusArr": [
+        {
+          "goodId": 89,
+          "goodLevel": 0
+        },
+        {
+          "goodId": 91,
+          "goodLevel": 0
+        },
+        {
+          "goodId": 98,
+          "goodLevel": 0
+        }
+      ]
+    }
+  ]
+}

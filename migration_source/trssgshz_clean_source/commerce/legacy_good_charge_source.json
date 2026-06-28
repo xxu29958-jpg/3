@@ -1,0 +1,189 @@
+[
+  {
+    "id": 20001,
+    "good_id": 110,
+    "num": 188,
+    "level_strict": 1,
+    "gk_id": 1,
+    "charge_id": "trssgshz03",
+    "jh_id": 0,
+    "rebuy": 0,
+    "is_display": 0
+  },
+  {
+    "id": 20002,
+    "good_id": 110,
+    "num": 50,
+    "level_strict": 1,
+    "gk_id": 1,
+    "charge_id": "trssgshz04",
+    "jh_id": 0,
+    "rebuy": 1,
+    "is_display": 1
+  },
+  {
+    "id": 20003,
+    "good_id": 110,
+    "num": 298,
+    "level_strict": 1,
+    "gk_id": 1,
+    "charge_id": "trssgshz05",
+    "jh_id": 0,
+    "rebuy": 1,
+    "is_display": 1
+  },
+  {
+    "id": 20004,
+    "good_id": 110,
+    "num": 1088,
+    "level_strict": 1,
+    "gk_id": 1,
+    "charge_id": "trssgshz06",
+    "jh_id": 0,
+    "rebuy": 1,
+    "is_display": 1
+  },
+  {
+    "id": 20008,
+    "good_id": 110,
+    "num": 2288,
+    "level_strict": 1,
+    "gk_id": 1,
+    "charge_id": "trssgshz19",
+    "jh_id": 0,
+    "rebuy": 1,
+    "is_display": 1
+  },
+  {
+    "id": 20005,
+    "good_id": 110,
+    "num": 3988,
+    "level_strict": 1,
+    "gk_id": 1,
+    "charge_id": "trssgshz07",
+    "jh_id": 0,
+    "rebuy": 1,
+    "is_display": 1
+  },
+  {
+    "id": 20006,
+    "good_id": 110,
+    "num": 8888,
+    "level_strict": 1,
+    "gk_id": 1,
+    "charge_id": "trssgshz08",
+    "jh_id": 0,
+    "rebuy": 1,
+    "is_display": 1
+  },
+  {
+    "id": 10005,
+    "good_id": 884,
+    "num": 1,
+    "level_strict": 1,
+    "gk_id": 1,
+    "charge_id": "trssgshz09",
+    "jh_id": 0,
+    "rebuy": 0,
+    "is_display": 0
+  },
+  {
+    "id": 10006,
+    "good_id": 885,
+    "num": 1,
+    "level_strict": 1,
+    "gk_id": 1,
+    "charge_id": "trssgshz10",
+    "jh_id": 0,
+    "rebuy": 0,
+    "is_display": 0
+  },
+  {
+    "id": 10007,
+    "good_id": 886,
+    "num": 1,
+    "level_strict": 1,
+    "gk_id": 1,
+    "charge_id": "trssgshz11",
+    "jh_id": 0,
+    "rebuy": 0,
+    "is_display": 0
+  },
+  {
+    "id": 10008,
+    "good_id": 887,
+    "num": 1,
+    "level_strict": 1,
+    "gk_id": 1,
+    "charge_id": "trssgshz12",
+    "jh_id": 0,
+    "rebuy": 0,
+    "is_display": 0
+  },
+  {
+    "id": 10009,
+    "good_id": 888,
+    "num": 1,
+    "level_strict": 1,
+    "gk_id": 1,
+    "charge_id": "trssgshz13",
+    "jh_id": 0,
+    "rebuy": 0,
+    "is_display": 0
+  },
+  {
+    "id": 10010,
+    "good_id": 889,
+    "num": 1,
+    "level_strict": 1,
+    "gk_id": 1,
+    "charge_id": "trssgshz14",
+    "jh_id": 0,
+    "rebuy": 0,
+    "is_display": 0
+  },
+  {
+    "id": 10011,
+    "good_id": 890,
+    "num": 1,
+    "level_strict": 1,
+    "gk_id": 1,
+    "charge_id": "trssgshz15",
+    "jh_id": 0,
+    "rebuy": 0,
+    "is_display": 0
+  },
+  {
+    "id": 10012,
+    "good_id": 891,
+    "num": 1,
+    "level_strict": 1,
+    "gk_id": 1,
+    "charge_id": "trssgshz16",
+    "jh_id": 0,
+    "rebuy": 0,
+    "is_display": 0
+  },
+  {
+    "id": 10013,
+    "good_id": 892,
+    "num": 1,
+    "level_strict": 1,
+    "gk_id": 1,
+    "charge_id": "trssgshz17",
+    "jh_id": 0,
+    "rebuy": 0,
+    "is_display": 0
+  },
+  {
+    "id": 10014,
+    "good_id": 893,
+    "num": 1,
+    "level_strict": 1,
+    "gk_id": 1,
+    "charge_id": "trssgshz18",
+    "jh_id": 0,
+    "rebuy": 0,
+    "is_display": 0
+  }
+]

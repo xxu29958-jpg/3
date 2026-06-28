@@ -1,0 +1,22 @@
+﻿{
+  "0x59": [
+    {
+      "money": 0,
+      "isEnd": 65535,
+      "bonusArr": [
+        {
+          "goodId": 88,
+          "goodLevel": 65535
+        },
+        {
+          "goodId": 89,
+          "goodLevel": 65535
+        },
+        {
+          "goodId": 93,
+          "goodLevel": 65535
+        }
+      ]
+    }
+  ]
+}

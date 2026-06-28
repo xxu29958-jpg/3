@@ -1,0 +1,48 @@
+﻿{
+  "0x59": [
+    {
+      "money": 4000,
+      "isEnd": 0,
+      "bonusArr": [
+        {
+          "goodId": 90,
+          "goodLevel": 0
+        },
+        {
+          "goodId": 99,
+          "goodLevel": 0
+        },
+        {
+          "goodId": 103,
+          "goodLevel": 0
+        }
+      ]
+    }
+  ],
+  "0x3d": [
+    {
+      "goodId": 99,
+      "goodLevel": 2
+    },
+    {
+      "goodId": 101,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 100,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 268,
+      "goodLevel": 2
+    },
+    {
+      "goodId": 269,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 279,
+      "goodLevel": 0
+    }
+  ]
+}

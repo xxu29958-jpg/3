@@ -1,0 +1,116 @@
+﻿{
+  "0x3b": [
+    {
+      "actorId": 381,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 382,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 383,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 384,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 385,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 386,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 387,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 388,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 389,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 390,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 391,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 392,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 439,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 440,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 441,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 442,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 443,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 444,
+      "type": 255,
+      "level": 0
+    }
+  ],
+  "0x77": [
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 726
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 728
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 729
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 732
+    }
+  ]
+}

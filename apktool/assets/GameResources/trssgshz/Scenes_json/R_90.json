@@ -1,0 +1,147 @@
+﻿{
+  "0x3b": [
+    {
+      "actorId": 1000,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1001,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1002,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1003,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1004,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1005,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1006,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1007,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 101,
+      "type": 0,
+      "level": 30
+    },
+    {
+      "actorId": 91,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 99,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 94,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 214,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 970,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 971,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 972,
+      "type": 0,
+      "level": 0
+    }
+  ],
+  "0x3e": [
+    {
+      "actorId": 101,
+      "weaponGoodId": 55,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 100,
+      "coatGoodLevel": 0,
+      "assitGoodId": 78
+    },
+    {
+      "actorId": 91,
+      "weaponGoodId": 33,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 15,
+      "coatGoodLevel": 0,
+      "assitGoodId": 71
+    },
+    {
+      "actorId": 99,
+      "weaponGoodId": 46,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 16,
+      "coatGoodLevel": 0,
+      "assitGoodId": 69
+    },
+    {
+      "actorId": 94,
+      "weaponGoodId": 201,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 19,
+      "coatGoodLevel": 0,
+      "assitGoodId": 115
+    },
+    {
+      "actorId": 214,
+      "weaponGoodId": 53,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 25,
+      "coatGoodLevel": 0,
+      "assitGoodId": 60
+    }
+  ],
+  "0x3d": [
+    {
+      "goodId": 88,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 89,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 91,
+      "goodLevel": 0
+    }
+  ],
+  "0x3a": [
+    {
+      "value": 0,
+      "type": 1,
+      "num": 2000
+    }
+  ]
+}

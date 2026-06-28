@@ -1,0 +1,1610 @@
+﻿[
+        {
+            "mer_id": 1,
+            "good_id": 99,
+            "get_num": 3,
+            "price": 9000,
+            "position": "1,1",
+            "scheme": 1
+        },
+        {
+            "mer_id": 2,
+            "good_id": 100,
+            "get_num": 3,
+            "price": 9000,
+            "position": "2,1",
+            "scheme": 1
+        },
+        {
+            "mer_id": 3,
+            "good_id": 101,
+            "get_num": 3,
+            "price": 9000,
+            "position": "3,1",
+            "scheme": 1
+        },
+        {
+            "mer_id": 4,
+            "good_id": 102,
+            "get_num": 3,
+            "price": 9000,
+            "position": "4,1",
+            "scheme": 1
+        },
+        {
+            "mer_id": 5,
+            "good_id": 103,
+            "get_num": 3,
+            "price": 9000,
+            "position": "5,1",
+            "scheme": 1
+        },
+        {
+            "mer_id": 6,
+            "good_id": 208,
+            "get_num": 1,
+            "price": 10000,
+            "position": "1,2",
+            "scheme": 1
+        },
+        {
+            "mer_id": 7,
+            "good_id": 209,
+            "get_num": 1,
+            "price": 10000,
+            "position": "2,2",
+            "scheme": 1
+        },
+        {
+            "mer_id": 8,
+            "good_id": 210,
+            "get_num": 1,
+            "price": 10000,
+            "position": "3,2",
+            "scheme": 1
+        },
+        {
+            "mer_id": 9,
+            "good_id": 211,
+            "get_num": 1,
+            "price": 10000,
+            "position": "4,2",
+            "scheme": 1
+        },
+        {
+            "mer_id": 10,
+            "good_id": 212,
+            "get_num": 1,
+            "price": 10000,
+            "position": "5,2",
+            "scheme": 1
+        },
+        {
+            "mer_id": 11,
+            "good_id": 268,
+            "get_num": 1,
+            "price": 80000,
+            "position": "1,3",
+            "scheme": 1
+        },
+        {
+            "mer_id": 12,
+            "good_id": 269,
+            "get_num": 1,
+            "price": 80000,
+            "position": "2,3",
+            "scheme": 1
+        },
+        {
+            "mer_id": 13,
+            "good_id": 270,
+            "get_num": 1,
+            "price": 80000,
+            "position": "3,3",
+            "scheme": 1
+        },
+        {
+            "mer_id": 14,
+            "good_id": 275,
+            "get_num": 1,
+            "price": 80000,
+            "position": "4,3",
+            "scheme": 1
+        },
+        {
+            "mer_id": 15,
+            "good_id": 279,
+            "get_num": 1,
+            "price": 80000,
+            "position": "5,3",
+            "scheme": 1
+        },
+        {
+            "mer_id": 16,
+            "good_id": 186,
+            "get_num": 1,
+            "price": 60000,
+            "position": "1,4",
+            "scheme": 1
+        },
+        {
+            "mer_id": 17,
+            "good_id": 192,
+            "get_num": 1,
+            "price": 60000,
+            "position": "2,4",
+            "scheme": 1
+        },
+        {
+            "mer_id": 18,
+            "good_id": 199,
+            "get_num": 1,
+            "price": 60000,
+            "position": "3,4",
+            "scheme": 1
+        },
+        {
+            "mer_id": 19,
+            "good_id": 42,
+            "get_num": 1,
+            "price": 60000,
+            "position": "4,4",
+            "scheme": 1
+        },
+        {
+            "mer_id": 20,
+            "good_id": 53,
+            "get_num": 1,
+            "price": 60000,
+            "position": "5,4",
+            "scheme": 1
+        },
+        {
+            "mer_id": 21,
+            "good_id": 54,
+            "get_num": 1,
+            "price": 60000,
+            "position": "1,5",
+            "scheme": 1
+        },
+        {
+            "mer_id": 22,
+            "good_id": 70,
+            "get_num": 1,
+            "price": 60000,
+            "position": "2,5",
+            "scheme": 1
+        },
+        {
+            "mer_id": 23,
+            "good_id": 76,
+            "get_num": 1,
+            "price": 60000,
+            "position": "3,5",
+            "scheme": 1
+        },
+        {
+            "mer_id": 24,
+            "good_id": 75,
+            "get_num": 1,
+            "price": 60000,
+            "position": "4,5",
+            "scheme": 1
+        },
+        {
+            "mer_id": 25,
+            "good_id": 57,
+            "get_num": 1,
+            "price": 60000,
+            "position": "5,5",
+            "scheme": 1
+        },
+        {
+            "mer_id": 26,
+            "good_id": 333,
+            "get_num": 1,
+            "price": 30000,
+            "position": "1,6",
+            "scheme": 1
+        },
+        {
+            "mer_id": 27,
+            "good_id": 145,
+            "get_num": 1,
+            "price": 80000,
+            "position": "2,6",
+            "scheme": 1
+        },
+        {
+            "mer_id": 28,
+            "good_id": 141,
+            "get_num": 1,
+            "price": 20000,
+            "position": "3,6",
+            "scheme": 1
+        },
+        {
+            "mer_id": 29,
+            "good_id": 142,
+            "get_num": 1,
+            "price": 20000,
+            "position": "4,6",
+            "scheme": 1
+        },
+        {
+            "mer_id": 30,
+            "good_id": 193,
+            "get_num": 1,
+            "price": 60000,
+            "position": "5,6",
+            "scheme": 1
+        },
+        {
+            "mer_id": 31,
+            "good_id": 143,
+            "get_num": 1,
+            "price": 50000,
+            "position": "1,7",
+            "scheme": 1
+        },
+        {
+            "mer_id": 32,
+            "good_id": 152,
+            "get_num": 1,
+            "price": 50000,
+            "position": "2,7",
+            "scheme": 1
+        },
+        {
+            "mer_id": 33,
+            "good_id": 147,
+            "get_num": 1,
+            "price": 50000,
+            "position": "3,7",
+            "scheme": 1
+        },
+        {
+            "mer_id": 34,
+            "good_id": 149,
+            "get_num": 1,
+            "price": 50000,
+            "position": "4,7",
+            "scheme": 1
+        },
+        {
+            "mer_id": 35,
+            "good_id": 151,
+            "get_num": 1,
+            "price": 50000,
+            "position": "5,7",
+            "scheme": 1
+        },
+        {
+            "mer_id": 36,
+            "good_id": 40,
+            "get_num": 1,
+            "price": 60000,
+            "position": "1,8",
+            "scheme": 1
+        },
+        {
+            "mer_id": 37,
+            "good_id": 49,
+            "get_num": 1,
+            "price": 60000,
+            "position": "2,8",
+            "scheme": 1
+        },
+        {
+            "mer_id": 38,
+            "good_id": 50,
+            "get_num": 1,
+            "price": 60000,
+            "position": "3,8",
+            "scheme": 1
+        },
+        {
+            "mer_id": 39,
+            "good_id": 51,
+            "get_num": 1,
+            "price": 60000,
+            "position": "4,8",
+            "scheme": 1
+        },
+        {
+            "mer_id": 40,
+            "good_id": 45,
+            "get_num": 1,
+            "price": 60000,
+            "position": "5,8",
+            "scheme": 1
+        },
+        {
+            "mer_id": 41,
+            "good_id": 2293,
+            "get_num": 1,
+            "price": 50000,
+            "position": "2,1",
+            "scheme": 6
+        },
+        {
+            "mer_id": 42,
+            "good_id": 2293,
+            "get_num": 1,
+            "price": 500000,
+            "position": "2,1",
+            "scheme": 7
+        },
+        {
+            "mer_id": 43,
+            "good_id": 99,
+            "get_num": 5,
+            "price": 14000,
+            "position": "1,1",
+            "scheme": 10
+        },
+        {
+            "mer_id": 44,
+            "good_id": 100,
+            "get_num": 5,
+            "price": 14000,
+            "position": "2,1",
+            "scheme": 10
+        },
+        {
+            "mer_id": 45,
+            "good_id": 101,
+            "get_num": 5,
+            "price": 14000,
+            "position": "3,1",
+            "scheme": 10
+        },
+        {
+            "mer_id": 46,
+            "good_id": 102,
+            "get_num": 5,
+            "price": 12000,
+            "position": "4,1",
+            "scheme": 10
+        },
+        {
+            "mer_id": 47,
+            "good_id": 103,
+            "get_num": 5,
+            "price": 12000,
+            "position": "5,1",
+            "scheme": 10
+        },
+        {
+            "mer_id": 48,
+            "good_id": 99,
+            "get_num": 5,
+            "price": 14000,
+            "position": "1,2",
+            "scheme": 10
+        },
+        {
+            "mer_id": 49,
+            "good_id": 100,
+            "get_num": 5,
+            "price": 14000,
+            "position": "2,2",
+            "scheme": 10
+        },
+        {
+            "mer_id": 50,
+            "good_id": 101,
+            "get_num": 5,
+            "price": 14000,
+            "position": "3,2",
+            "scheme": 10
+        },
+        {
+            "mer_id": 51,
+            "good_id": 102,
+            "get_num": 5,
+            "price": 12000,
+            "position": "4,2",
+            "scheme": 10
+        },
+        {
+            "mer_id": 52,
+            "good_id": 103,
+            "get_num": 5,
+            "price": 12000,
+            "position": "5,2",
+            "scheme": 10
+        },
+        {
+            "mer_id": 53,
+            "good_id": 174,
+            "get_num": 1,
+            "price": 30000,
+            "position": "1,3",
+            "scheme": 10
+        },
+        {
+            "mer_id": 54,
+            "good_id": 175,
+            "get_num": 1,
+            "price": 30000,
+            "position": "2,3",
+            "scheme": 10
+        },
+        {
+            "mer_id": 55,
+            "good_id": 176,
+            "get_num": 1,
+            "price": 30000,
+            "position": "3,3",
+            "scheme": 10
+        },
+        {
+            "mer_id": 56,
+            "good_id": 177,
+            "get_num": 1,
+            "price": 24000,
+            "position": "4,3",
+            "scheme": 10
+        },
+        {
+            "mer_id": 57,
+            "good_id": 178,
+            "get_num": 1,
+            "price": 24000,
+            "position": "5,3",
+            "scheme": 10
+        },
+        {
+            "mer_id": 58,
+            "good_id": 174,
+            "get_num": 1,
+            "price": 30000,
+            "position": "1,4",
+            "scheme": 10
+        },
+        {
+            "mer_id": 59,
+            "good_id": 175,
+            "get_num": 1,
+            "price": 30000,
+            "position": "2,4",
+            "scheme": 10
+        },
+        {
+            "mer_id": 60,
+            "good_id": 176,
+            "get_num": 1,
+            "price": 30000,
+            "position": "3,4",
+            "scheme": 10
+        },
+        {
+            "mer_id": 61,
+            "good_id": 177,
+            "get_num": 1,
+            "price": 24000,
+            "position": "4,4",
+            "scheme": 10
+        },
+        {
+            "mer_id": 62,
+            "good_id": 178,
+            "get_num": 1,
+            "price": 24000,
+            "position": "5,4",
+            "scheme": 10
+        },
+        {
+            "mer_id": 63,
+            "good_id": 208,
+            "get_num": 1,
+            "price": 10000,
+            "position": "1,1",
+            "scheme": 11
+        },
+        {
+            "mer_id": 64,
+            "good_id": 209,
+            "get_num": 1,
+            "price": 10000,
+            "position": "2,1",
+            "scheme": 11
+        },
+        {
+            "mer_id": 65,
+            "good_id": 210,
+            "get_num": 1,
+            "price": 10000,
+            "position": "3,1",
+            "scheme": 11
+        },
+        {
+            "mer_id": 66,
+            "good_id": 211,
+            "get_num": 1,
+            "price": 10000,
+            "position": "4,1",
+            "scheme": 11
+        },
+        {
+            "mer_id": 67,
+            "good_id": 212,
+            "get_num": 1,
+            "price": 10000,
+            "position": "5,1",
+            "scheme": 11
+        },
+        {
+            "mer_id": 68,
+            "good_id": 335,
+            "get_num": 1,
+            "price": 55000,
+            "position": "1,2",
+            "scheme": 11
+        },
+        {
+            "mer_id": 69,
+            "good_id": 336,
+            "get_num": 1,
+            "price": 55000,
+            "position": "2,2",
+            "scheme": 11
+        },
+        {
+            "mer_id": 70,
+            "good_id": 337,
+            "get_num": 1,
+            "price": 55000,
+            "position": "3,2",
+            "scheme": 11
+        },
+        {
+            "mer_id": 71,
+            "good_id": 338,
+            "get_num": 1,
+            "price": 55000,
+            "position": "4,2",
+            "scheme": 11
+        },
+        {
+            "mer_id": 72,
+            "good_id": 339,
+            "get_num": 1,
+            "price": 55000,
+            "position": "5,2",
+            "scheme": 11
+        },
+        {
+            "mer_id": 73,
+            "good_id": 340,
+            "get_num": 1,
+            "price": 300000,
+            "position": "1,3",
+            "scheme": 11
+        },
+        {
+            "mer_id": 74,
+            "good_id": 341,
+            "get_num": 1,
+            "price": 300000,
+            "position": "2,3",
+            "scheme": 11
+        },
+        {
+            "mer_id": 75,
+            "good_id": 342,
+            "get_num": 1,
+            "price": 300000,
+            "position": "3,3",
+            "scheme": 11
+        },
+        {
+            "mer_id": 76,
+            "good_id": 343,
+            "get_num": 1,
+            "price": 300000,
+            "position": "4,3",
+            "scheme": 11
+        },
+        {
+            "mer_id": 77,
+            "good_id": 344,
+            "get_num": 1,
+            "price": 300000,
+            "position": "5,3",
+            "scheme": 11
+        },
+        {
+            "mer_id": 78,
+            "good_id": 2782,
+            "get_num": 1,
+            "price": 600000,
+            "position": "1,4",
+            "scheme": 11
+        },
+        {
+            "mer_id": 79,
+            "good_id": 2783,
+            "get_num": 1,
+            "price": 600000,
+            "position": "2,4",
+            "scheme": 11
+        },
+        {
+            "mer_id": 80,
+            "good_id": 2784,
+            "get_num": 1,
+            "price": 600000,
+            "position": "3,4",
+            "scheme": 11
+        },
+        {
+            "mer_id": 81,
+            "good_id": 2785,
+            "get_num": 1,
+            "price": 600000,
+            "position": "4,4",
+            "scheme": 11
+        },
+        {
+            "mer_id": 82,
+            "good_id": 2786,
+            "get_num": 1,
+            "price": 600000,
+            "position": "5,4",
+            "scheme": 11
+        },
+        {
+            "mer_id": 83,
+            "good_id": 99,
+            "get_num": 3,
+            "price": 9000,
+            "position": "1,1",
+            "scheme": 12
+        },
+        {
+            "mer_id": 84,
+            "good_id": 100,
+            "get_num": 3,
+            "price": 9000,
+            "position": "2,1",
+            "scheme": 12
+        },
+        {
+            "mer_id": 85,
+            "good_id": 101,
+            "get_num": 3,
+            "price": 9000,
+            "position": "3,1",
+            "scheme": 12
+        },
+        {
+            "mer_id": 86,
+            "good_id": 102,
+            "get_num": 3,
+            "price": 9000,
+            "position": "4,1",
+            "scheme": 12
+        },
+        {
+            "mer_id": 87,
+            "good_id": 103,
+            "get_num": 3,
+            "price": 9000,
+            "position": "5,1",
+            "scheme": 12
+        },
+        {
+            "mer_id": 88,
+            "good_id": 99,
+            "get_num": 3,
+            "price": 9000,
+            "position": "1,2",
+            "scheme": 12
+        },
+        {
+            "mer_id": 89,
+            "good_id": 100,
+            "get_num": 3,
+            "price": 9000,
+            "position": "2,2",
+            "scheme": 12
+        },
+        {
+            "mer_id": 90,
+            "good_id": 101,
+            "get_num": 3,
+            "price": 9000,
+            "position": "3,2",
+            "scheme": 12
+        },
+        {
+            "mer_id": 91,
+            "good_id": 102,
+            "get_num": 3,
+            "price": 9000,
+            "position": "4,2",
+            "scheme": 12
+        },
+        {
+            "mer_id": 92,
+            "good_id": 103,
+            "get_num": 3,
+            "price": 9000,
+            "position": "5,2",
+            "scheme": 12
+        },
+        {
+            "mer_id": 93,
+            "good_id": 99,
+            "get_num": 3,
+            "price": 9000,
+            "position": "1,3",
+            "scheme": 12
+        },
+        {
+            "mer_id": 94,
+            "good_id": 100,
+            "get_num": 3,
+            "price": 9000,
+            "position": "2,3",
+            "scheme": 12
+        },
+        {
+            "mer_id": 95,
+            "good_id": 101,
+            "get_num": 3,
+            "price": 9000,
+            "position": "3,3",
+            "scheme": 12
+        },
+        {
+            "mer_id": 96,
+            "good_id": 102,
+            "get_num": 3,
+            "price": 9000,
+            "position": "4,3",
+            "scheme": 12
+        },
+        {
+            "mer_id": 97,
+            "good_id": 103,
+            "get_num": 3,
+            "price": 9000,
+            "position": "5,3",
+            "scheme": 12
+        },
+        {
+            "mer_id": 98,
+            "good_id": 99,
+            "get_num": 3,
+            "price": 9000,
+            "position": "1,4",
+            "scheme": 12
+        },
+        {
+            "mer_id": 99,
+            "good_id": 100,
+            "get_num": 3,
+            "price": 9000,
+            "position": "2,4",
+            "scheme": 12
+        },
+        {
+            "mer_id": 100,
+            "good_id": 101,
+            "get_num": 3,
+            "price": 9000,
+            "position": "3,4",
+            "scheme": 12
+        },
+        {
+            "mer_id": 101,
+            "good_id": 102,
+            "get_num": 3,
+            "price": 9000,
+            "position": "4,4",
+            "scheme": 12
+        },
+        {
+            "mer_id": 102,
+            "good_id": 103,
+            "get_num": 3,
+            "price": 9000,
+            "position": "5,4",
+            "scheme": 12
+        },
+        {
+            "mer_id": 103,
+            "good_id": 99,
+            "get_num": 3,
+            "price": 9000,
+            "position": "1,1",
+            "scheme": 6
+        },
+        {
+            "mer_id": 104,
+            "good_id": 101,
+            "get_num": 3,
+            "price": 9000,
+            "position": "3,1",
+            "scheme": 6
+        },
+        {
+            "mer_id": 105,
+            "good_id": 102,
+            "get_num": 3,
+            "price": 9000,
+            "position": "4,1",
+            "scheme": 6
+        },
+        {
+            "mer_id": 106,
+            "good_id": 103,
+            "get_num": 3,
+            "price": 9000,
+            "position": "5,1",
+            "scheme": 6
+        },
+        {
+            "mer_id": 107,
+            "good_id": 208,
+            "get_num": 1,
+            "price": 10000,
+            "position": "1,2",
+            "scheme": 6
+        },
+        {
+            "mer_id": 108,
+            "good_id": 209,
+            "get_num": 1,
+            "price": 10000,
+            "position": "2,2",
+            "scheme": 6
+        },
+        {
+            "mer_id": 109,
+            "good_id": 210,
+            "get_num": 1,
+            "price": 10000,
+            "position": "3,2",
+            "scheme": 6
+        },
+        {
+            "mer_id": 110,
+            "good_id": 211,
+            "get_num": 1,
+            "price": 10000,
+            "position": "4,2",
+            "scheme": 6
+        },
+        {
+            "mer_id": 111,
+            "good_id": 212,
+            "get_num": 1,
+            "price": 10000,
+            "position": "5,2",
+            "scheme": 6
+        },
+        {
+            "mer_id": 112,
+            "good_id": 268,
+            "get_num": 1,
+            "price": 80000,
+            "position": "1,3",
+            "scheme": 6
+        },
+        {
+            "mer_id": 113,
+            "good_id": 269,
+            "get_num": 1,
+            "price": 80000,
+            "position": "2,3",
+            "scheme": 6
+        },
+        {
+            "mer_id": 114,
+            "good_id": 270,
+            "get_num": 1,
+            "price": 80000,
+            "position": "3,3",
+            "scheme": 6
+        },
+        {
+            "mer_id": 115,
+            "good_id": 275,
+            "get_num": 1,
+            "price": 80000,
+            "position": "4,3",
+            "scheme": 6
+        },
+        {
+            "mer_id": 116,
+            "good_id": 279,
+            "get_num": 1,
+            "price": 80000,
+            "position": "5,3",
+            "scheme": 6
+        },
+        {
+            "mer_id": 117,
+            "good_id": 186,
+            "get_num": 1,
+            "price": 60000,
+            "position": "1,4",
+            "scheme": 6
+        },
+        {
+            "mer_id": 118,
+            "good_id": 192,
+            "get_num": 1,
+            "price": 60000,
+            "position": "2,4",
+            "scheme": 6
+        },
+        {
+            "mer_id": 119,
+            "good_id": 199,
+            "get_num": 1,
+            "price": 60000,
+            "position": "3,4",
+            "scheme": 6
+        },
+        {
+            "mer_id": 120,
+            "good_id": 42,
+            "get_num": 1,
+            "price": 60000,
+            "position": "4,4",
+            "scheme": 6
+        },
+        {
+            "mer_id": 121,
+            "good_id": 53,
+            "get_num": 1,
+            "price": 60000,
+            "position": "5,4",
+            "scheme": 6
+        },
+        {
+            "mer_id": 122,
+            "good_id": 54,
+            "get_num": 1,
+            "price": 60000,
+            "position": "1,5",
+            "scheme": 6
+        },
+        {
+            "mer_id": 123,
+            "good_id": 70,
+            "get_num": 1,
+            "price": 60000,
+            "position": "2,5",
+            "scheme": 6
+        },
+        {
+            "mer_id": 124,
+            "good_id": 76,
+            "get_num": 1,
+            "price": 60000,
+            "position": "3,5",
+            "scheme": 6
+        },
+        {
+            "mer_id": 125,
+            "good_id": 75,
+            "get_num": 1,
+            "price": 60000,
+            "position": "4,5",
+            "scheme": 6
+        },
+        {
+            "mer_id": 126,
+            "good_id": 57,
+            "get_num": 1,
+            "price": 60000,
+            "position": "5,5",
+            "scheme": 6
+        },
+        {
+            "mer_id": 127,
+            "good_id": 333,
+            "get_num": 1,
+            "price": 30000,
+            "position": "1,6",
+            "scheme": 6
+        },
+        {
+            "mer_id": 128,
+            "good_id": 145,
+            "get_num": 1,
+            "price": 80000,
+            "position": "2,6",
+            "scheme": 6
+        },
+        {
+            "mer_id": 129,
+            "good_id": 141,
+            "get_num": 1,
+            "price": 20000,
+            "position": "3,6",
+            "scheme": 6
+        },
+        {
+            "mer_id": 130,
+            "good_id": 142,
+            "get_num": 1,
+            "price": 20000,
+            "position": "4,6",
+            "scheme": 6
+        },
+        {
+            "mer_id": 131,
+            "good_id": 193,
+            "get_num": 1,
+            "price": 60000,
+            "position": "5,6",
+            "scheme": 6
+        },
+        {
+            "mer_id": 132,
+            "good_id": 143,
+            "get_num": 1,
+            "price": 50000,
+            "position": "1,7",
+            "scheme": 6
+        },
+        {
+            "mer_id": 133,
+            "good_id": 152,
+            "get_num": 1,
+            "price": 50000,
+            "position": "2,7",
+            "scheme": 6
+        },
+        {
+            "mer_id": 134,
+            "good_id": 147,
+            "get_num": 1,
+            "price": 50000,
+            "position": "3,7",
+            "scheme": 6
+        },
+        {
+            "mer_id": 135,
+            "good_id": 149,
+            "get_num": 1,
+            "price": 50000,
+            "position": "4,7",
+            "scheme": 6
+        },
+        {
+            "mer_id": 136,
+            "good_id": 151,
+            "get_num": 1,
+            "price": 50000,
+            "position": "5,7",
+            "scheme": 6
+        },
+        {
+            "mer_id": 137,
+            "good_id": 40,
+            "get_num": 1,
+            "price": 60000,
+            "position": "1,8",
+            "scheme": 6
+        },
+        {
+            "mer_id": 138,
+            "good_id": 49,
+            "get_num": 1,
+            "price": 60000,
+            "position": "2,8",
+            "scheme": 6
+        },
+        {
+            "mer_id": 139,
+            "good_id": 50,
+            "get_num": 1,
+            "price": 60000,
+            "position": "3,8",
+            "scheme": 6
+        },
+        {
+            "mer_id": 140,
+            "good_id": 51,
+            "get_num": 1,
+            "price": 60000,
+            "position": "4,8",
+            "scheme": 6
+        },
+        {
+            "mer_id": 141,
+            "good_id": 45,
+            "get_num": 1,
+            "price": 60000,
+            "position": "5,8",
+            "scheme": 6
+        },
+        {
+            "mer_id": 142,
+            "good_id": 99,
+            "get_num": 3,
+            "price": 9000,
+            "position": "1,1",
+            "scheme": 7
+        },
+        {
+            "mer_id": 143,
+            "good_id": 101,
+            "get_num": 3,
+            "price": 9000,
+            "position": "3,1",
+            "scheme": 7
+        },
+        {
+            "mer_id": 144,
+            "good_id": 102,
+            "get_num": 3,
+            "price": 9000,
+            "position": "4,1",
+            "scheme": 7
+        },
+        {
+            "mer_id": 145,
+            "good_id": 103,
+            "get_num": 3,
+            "price": 9000,
+            "position": "5,1",
+            "scheme": 7
+        },
+        {
+            "mer_id": 146,
+            "good_id": 208,
+            "get_num": 1,
+            "price": 10000,
+            "position": "1,2",
+            "scheme": 7
+        },
+        {
+            "mer_id": 147,
+            "good_id": 209,
+            "get_num": 1,
+            "price": 10000,
+            "position": "2,2",
+            "scheme": 7
+        },
+        {
+            "mer_id": 148,
+            "good_id": 210,
+            "get_num": 1,
+            "price": 10000,
+            "position": "3,2",
+            "scheme": 7
+        },
+        {
+            "mer_id": 149,
+            "good_id": 211,
+            "get_num": 1,
+            "price": 10000,
+            "position": "4,2",
+            "scheme": 7
+        },
+        {
+            "mer_id": 150,
+            "good_id": 212,
+            "get_num": 1,
+            "price": 10000,
+            "position": "5,2",
+            "scheme": 7
+        },
+        {
+            "mer_id": 151,
+            "good_id": 268,
+            "get_num": 1,
+            "price": 80000,
+            "position": "1,3",
+            "scheme": 7
+        },
+        {
+            "mer_id": 152,
+            "good_id": 269,
+            "get_num": 1,
+            "price": 80000,
+            "position": "2,3",
+            "scheme": 7
+        },
+        {
+            "mer_id": 153,
+            "good_id": 270,
+            "get_num": 1,
+            "price": 80000,
+            "position": "3,3",
+            "scheme": 7
+        },
+        {
+            "mer_id": 154,
+            "good_id": 275,
+            "get_num": 1,
+            "price": 80000,
+            "position": "4,3",
+            "scheme": 7
+        },
+        {
+            "mer_id": 155,
+            "good_id": 279,
+            "get_num": 1,
+            "price": 80000,
+            "position": "5,3",
+            "scheme": 7
+        },
+        {
+            "mer_id": 156,
+            "good_id": 186,
+            "get_num": 1,
+            "price": 60000,
+            "position": "1,4",
+            "scheme": 7
+        },
+        {
+            "mer_id": 157,
+            "good_id": 192,
+            "get_num": 1,
+            "price": 60000,
+            "position": "2,4",
+            "scheme": 7
+        },
+        {
+            "mer_id": 158,
+            "good_id": 199,
+            "get_num": 1,
+            "price": 60000,
+            "position": "3,4",
+            "scheme": 7
+        },
+        {
+            "mer_id": 159,
+            "good_id": 42,
+            "get_num": 1,
+            "price": 60000,
+            "position": "4,4",
+            "scheme": 7
+        },
+        {
+            "mer_id": 160,
+            "good_id": 53,
+            "get_num": 1,
+            "price": 60000,
+            "position": "5,4",
+            "scheme": 7
+        },
+        {
+            "mer_id": 161,
+            "good_id": 54,
+            "get_num": 1,
+            "price": 60000,
+            "position": "1,5",
+            "scheme": 7
+        },
+        {
+            "mer_id": 162,
+            "good_id": 70,
+            "get_num": 1,
+            "price": 60000,
+            "position": "2,5",
+            "scheme": 7
+        },
+        {
+            "mer_id": 163,
+            "good_id": 76,
+            "get_num": 1,
+            "price": 60000,
+            "position": "3,5",
+            "scheme": 7
+        },
+        {
+            "mer_id": 164,
+            "good_id": 75,
+            "get_num": 1,
+            "price": 60000,
+            "position": "4,5",
+            "scheme": 7
+        },
+        {
+            "mer_id": 165,
+            "good_id": 57,
+            "get_num": 1,
+            "price": 60000,
+            "position": "5,5",
+            "scheme": 7
+        },
+        {
+            "mer_id": 166,
+            "good_id": 333,
+            "get_num": 1,
+            "price": 30000,
+            "position": "1,6",
+            "scheme": 7
+        },
+        {
+            "mer_id": 167,
+            "good_id": 145,
+            "get_num": 1,
+            "price": 80000,
+            "position": "2,6",
+            "scheme": 7
+        },
+        {
+            "mer_id": 168,
+            "good_id": 141,
+            "get_num": 1,
+            "price": 20000,
+            "position": "3,6",
+            "scheme": 7
+        },
+        {
+            "mer_id": 169,
+            "good_id": 142,
+            "get_num": 1,
+            "price": 20000,
+            "position": "4,6",
+            "scheme": 7
+        },
+        {
+            "mer_id": 170,
+            "good_id": 193,
+            "get_num": 1,
+            "price": 60000,
+            "position": "5,6",
+            "scheme": 7
+        },
+        {
+            "mer_id": 171,
+            "good_id": 143,
+            "get_num": 1,
+            "price": 50000,
+            "position": "1,7",
+            "scheme": 7
+        },
+        {
+            "mer_id": 172,
+            "good_id": 152,
+            "get_num": 1,
+            "price": 50000,
+            "position": "2,7",
+            "scheme": 7
+        },
+        {
+            "mer_id": 173,
+            "good_id": 147,
+            "get_num": 1,
+            "price": 50000,
+            "position": "3,7",
+            "scheme": 7
+        },
+        {
+            "mer_id": 174,
+            "good_id": 149,
+            "get_num": 1,
+            "price": 50000,
+            "position": "4,7",
+            "scheme": 7
+        },
+        {
+            "mer_id": 175,
+            "good_id": 151,
+            "get_num": 1,
+            "price": 50000,
+            "position": "5,7",
+            "scheme": 7
+        },
+        {
+            "mer_id": 176,
+            "good_id": 40,
+            "get_num": 1,
+            "price": 60000,
+            "position": "1,8",
+            "scheme": 7
+        },
+        {
+            "mer_id": 177,
+            "good_id": 49,
+            "get_num": 1,
+            "price": 60000,
+            "position": "2,8",
+            "scheme": 7
+        },
+        {
+            "mer_id": 178,
+            "good_id": 50,
+            "get_num": 1,
+            "price": 60000,
+            "position": "3,8",
+            "scheme": 7
+        },
+        {
+            "mer_id": 179,
+            "good_id": 51,
+            "get_num": 1,
+            "price": 60000,
+            "position": "4,8",
+            "scheme": 7
+        },
+        {
+            "mer_id": 180,
+            "good_id": 45,
+            "get_num": 1,
+            "price": 60000,
+            "position": "5,8",
+            "scheme": 7
+        },
+        {
+            "mer_id": 181,
+            "good_id": 2774,
+            "get_num": 1,
+            "price": 1000000,
+            "position": "1,5",
+            "scheme": 13
+        },
+        {
+            "mer_id": 182,
+            "good_id": 99,
+            "get_num": 5,
+            "price": 14000,
+            "position": "1,1",
+            "scheme": 13
+        },
+        {
+            "mer_id": 183,
+            "good_id": 100,
+            "get_num": 5,
+            "price": 14000,
+            "position": "2,1",
+            "scheme": 13
+        },
+        {
+            "mer_id": 184,
+            "good_id": 101,
+            "get_num": 5,
+            "price": 14000,
+            "position": "3,1",
+            "scheme": 13
+        },
+        {
+            "mer_id": 185,
+            "good_id": 102,
+            "get_num": 5,
+            "price": 12000,
+            "position": "4,1",
+            "scheme": 13
+        },
+        {
+            "mer_id": 186,
+            "good_id": 103,
+            "get_num": 5,
+            "price": 12000,
+            "position": "5,1",
+            "scheme": 13
+        },
+        {
+            "mer_id": 187,
+            "good_id": 99,
+            "get_num": 5,
+            "price": 14000,
+            "position": "1,2",
+            "scheme": 13
+        },
+        {
+            "mer_id": 188,
+            "good_id": 100,
+            "get_num": 5,
+            "price": 14000,
+            "position": "2,2",
+            "scheme": 13
+        },
+        {
+            "mer_id": 189,
+            "good_id": 101,
+            "get_num": 5,
+            "price": 14000,
+            "position": "3,2",
+            "scheme": 13
+        },
+        {
+            "mer_id": 190,
+            "good_id": 102,
+            "get_num": 5,
+            "price": 12000,
+            "position": "4,2",
+            "scheme": 13
+        },
+        {
+            "mer_id": 191,
+            "good_id": 103,
+            "get_num": 5,
+            "price": 12000,
+            "position": "5,2",
+            "scheme": 13
+        },
+        {
+            "mer_id": 192,
+            "good_id": 174,
+            "get_num": 1,
+            "price": 30000,
+            "position": "1,3",
+            "scheme": 13
+        },
+        {
+            "mer_id": 193,
+            "good_id": 175,
+            "get_num": 1,
+            "price": 30000,
+            "position": "2,3",
+            "scheme": 13
+        },
+        {
+            "mer_id": 194,
+            "good_id": 176,
+            "get_num": 1,
+            "price": 30000,
+            "position": "3,3",
+            "scheme": 13
+        },
+        {
+            "mer_id": 195,
+            "good_id": 177,
+            "get_num": 1,
+            "price": 24000,
+            "position": "4,3",
+            "scheme": 13
+        },
+        {
+            "mer_id": 196,
+            "good_id": 178,
+            "get_num": 1,
+            "price": 24000,
+            "position": "5,3",
+            "scheme": 13
+        },
+        {
+            "mer_id": 197,
+            "good_id": 174,
+            "get_num": 1,
+            "price": 30000,
+            "position": "1,4",
+            "scheme": 13
+        },
+        {
+            "mer_id": 198,
+            "good_id": 175,
+            "get_num": 1,
+            "price": 30000,
+            "position": "2,4",
+            "scheme": 13
+        },
+        {
+            "mer_id": 199,
+            "good_id": 176,
+            "get_num": 1,
+            "price": 30000,
+            "position": "3,4",
+            "scheme": 13
+        },
+        {
+            "mer_id": 200,
+            "good_id": 177,
+            "get_num": 1,
+            "price": 24000,
+            "position": "4,4",
+            "scheme": 13
+        },
+        {
+            "mer_id": 201,
+            "good_id": 178,
+            "get_num": 1,
+            "price": 24000,
+            "position": "5,4",
+            "scheme": 13
+        }
+    ]

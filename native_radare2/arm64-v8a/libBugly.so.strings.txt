@@ -1,0 +1,828 @@
+nth paddr      vaddr      len size section type  string
+―――――――――――――――――――――――――――――――――――――――――――――――――――――――
+0   0x00022230 0x00022230 18  19   .rodata ascii CrashReport-Native
+1   0x00022248 0x00022248 17  18   .rodata ascii New thread ID: %d
+2   0x00022260 0x00022260 58  59   .rodata ascii JVM have not been backed up, should init JNI regist first!
+3   0x000222a0 0x000222a0 21  22   .rodata ascii Attach thread to JVM.
+4   0x000222b8 0x000222b8 31  32   .rodata ascii Failed to attach thread to JVM.
+5   0x000222d8 0x000222d8 16  17   .rodata ascii eupInfo is null.
+6   0x000222f0 0x000222f0 43  44   .rodata ascii Try to dump Java stack with thread name: %s
+7   0x00022320 0x00022320 97  98   .rodata ascii java pending exception:\n[Native crash above happened with a Java pending exception as following]\n
+8   0x00022388 0x00022388 22  23   .rodata ascii Pending exception: \n%s
+9   0x000223a0 0x000223a0 25  26   .rodata ascii Failed to get Java stack.
+10  0x000223c0 0x000223c0 32  33   .rodata ascii java:\n[Failed to get Java stack]
+11  0x000223e8 0x000223e8 6   7    .rodata ascii java:\n
+12  0x000223f0 0x000223f0 15  16   .rodata ascii Java stack: \n%s
+13  0x00022400 0x00022400 28  29   .rodata ascii Failed to get crash handler.
+14  0x00022420 0x00022420 31  32   .rodata ascii Successfully got crash handler.
+15  0x00022440 0x00022440 32  33   .rodata ascii Failed to get exception handler.
+16  0x00022468 0x00022468 35  36   .rodata ascii Successfully got exception handler.
+17  0x00022490 0x00022490 5   6    .rodata ascii 3.9.2
+18  0x00022498 0x00022498 54  55   .rodata ascii Will not handle this native exception in Java profile.
+19  0x000224d0 0x000224d0 12  13   .rodata ascii regist start
+20  0x000224e0 0x000224e0 16  17   .rodata ascii get jvm fail! %s
+21  0x000224f8 0x000224f8 16  17   .rodata ascii JARJNIVERSION:%d
+22  0x00022510 0x00022510 14  15   .rodata ascii %s/../files/%s
+23  0x00022520 0x00022520 18  19   .rodata ascii native_record_lock
+24  0x00022538 0x00022538 16  17   .rodata ascii set signal stack
+25  0x00022550 0x00022550 26  27   .rodata ascii malloc stack size fail! %s
+26  0x00022570 0x00022570 20  21   .rodata ascii sigaltstack fail! %s
+27  0x00022588 0x00022588 26  27   .rodata ascii regist anr sigquit handler
+28  0x000225a8 0x000225a8 21  22   .rodata ascii regist native handler
+29  0x000225c0 0x000225c0 10  11   .rodata ascii libmono.so
+30  0x000225d0 0x000225d0 15  16   .rodata ascii CrashReportInfo
+31  0x000225e0 0x000225e0 99  100  .rodata ascii *************************************** POWERED BY bugly.qq.com ***********************************
+32  0x00022648 0x00022648 97  166  .rodata utf8  Unity中的libmono.so进行了信号处理，为了避免处理冲突libBugly.so将关闭信号处理，导致无法上报Native异常(SIGSEGV,SIGABRT,SIGFPE,SIGBUS)
+33  0x000226f0 0x000226f0 86  135  .rodata utf8  要解决这个问题，你需要在导出的Android项目中，在Activity.onCreate()中初始化Bugly(CrashReport.initCrashReport())
+34  0x00022778 0x00022778 43  76   .rodata utf8  了解更多信息，可以参考 <<Bugly(Android) 更多配置和FAQ.pdf>>
+35  0x000227c8 0x000227c8 99  100  .rodata ascii ***************************************************************************************************
+36  0x00022830 0x00022830 85  86   .rodata ascii libBugly.so is disabled to capture Native Crash(Signal SIGSEGV,SIGABRT,SIGFPE,SIGBUS)
+37  0x00022888 0x00022888 90  91   .rodata ascii Because in unity project "libmono.so" registered "Signal hanlder" earlier than libBugly.so
+38  0x000228e8 0x000228e8 125 126  .rodata ascii We recommend you to export your project to Android Project ,and call "CrashReport.initCrashReport()" in "Activity.onCreate()"
+39  0x00022968 0x00022968 71  82   .rodata utf8  For more detail , please read <<Bugly(Android) 更多配置和FAQ.pdf>> for help.
+40  0x000229c0 0x000229c0 23  24   .rodata ascii unregistd unity signal!
+41  0x000229d8 0x000229d8 29  30   .rodata ascii Failed to get time, error: %s
+42  0x000229f8 0x000229f8 18  19   .rodata ascii %s/%s_%lu%03lu.txt
+43  0x00022a10 0x00022a10 7   8    .rodata ascii sys_log
+44  0x00022a18 0x00022a18 45  46   .rodata ascii Failed to open system log file %s:, error: %s
+45  0x00022a48 0x00022a48 33  34   .rodata ascii Opened system log record file: %s
+46  0x00022a70 0x00022a70 7   8    .rodata ascii jni_log
+47  0x00022a78 0x00022a78 42  43   .rodata ascii Failed to open JNI log file %s:, error: %s
+48  0x00022aa8 0x00022aa8 30  31   .rodata ascii Opened JNI log record file: %s
+49  0x00022ac8 0x00022ac8 21  22   .rodata ascii NativeBuglyVersion:%s
+50  0x00022ae0 0x00022ae0 56  57   .rodata ascii Test native crash with a Java pending exception: SIGABRT
+51  0x00022b20 0x00022b20 18  19   .rodata ascii Failed to get env.
+52  0x00022b38 0x00022b38 33  34   .rodata ascii Begin to attach current thread...
+53  0x00022b60 0x00022b60 32  33   .rodata ascii Failed to attach current thread!
+54  0x00022b88 0x00022b88 19  20   .rodata ascii java/lang/FakeClass
+55  0x00022ba0 0x00022ba0 26  27   .rodata ascii Test native crash: SIGSEGV
+56  0x00022bc0 0x00022bc0 35  36   .rodata ascii jni_appendNativeLog: level is null.
+57  0x00022be8 0x00022be8 33  34   .rodata ascii jni_appendNativeLog: tag is null.
+58  0x00022c10 0x00022c10 33  34   .rodata ascii jni_appendNativeLog: log is null.
+59  0x00022c38 0x00022c38 38  39   .rodata ascii jni_appendWholeNativeLog: log is null.
+60  0x00022c60 0x00022c60 35  36   .rodata ascii jni_putNativeKeyValue: key is null.
+61  0x00022c88 0x00022c88 37  38   .rodata ascii jni_putNativeKeyValue: value is null.
+62  0x00022cb0 0x00022cb0 28  29   .rodata ascii jni_setNativeInfo: key is %d
+63  0x00022cd0 0x00022cd0 33  34   .rodata ascii jni_setNativeInfo: value is null.
+64  0x00022cf8 0x00022cf8 25  26   .rodata ascii Should handle in Java: %s
+65  0x00022d18 0x00022d18 47  48   .rodata ascii Should filter system log for SIGABRT signal: %s
+66  0x00022d48 0x00022d48 32  33   .rodata ascii Set native info: app version(%s)
+67  0x00022d70 0x00022d70 28  29   .rodata ascii Set native info: user ID(%s)
+68  0x00022d90 0x00022d90 32  33   .rodata ascii Set native info: app channel(%s)
+69  0x00022db8 0x00022db8 32  33   .rodata ascii Set native info: app package(%s)
+70  0x00022de0 0x00022de0 36  37   .rodata ascii Set native info: isAppForeground(%s)
+71  0x00022e08 0x00022e08 31  32   .rodata ascii Set native info: launchTime(%s)
+72  0x00022e28 0x00022e28 39  40   .rodata ascii Set native info: testSubThreadCrash(%s)
+73  0x00022e50 0x00022e50 37  38   .rodata ascii Set native info: testSigabrtCrash(%s)
+74  0x00022e78 0x00022e78 41  42   .rodata ascii Set native info: testPendingException(%s)
+75  0x00022ea8 0x00022ea8 42  43   .rodata ascii Can not create ManuualDumpTraceThread: %s\n
+76  0x00022ed8 0x00022ed8 18  19   .rodata ascii Key is invalid: %d
+77  0x00022ef0 0x00022ef0 27  28   .rodata ascii Unregister signal handlers.
+78  0x00022f10 0x00022f10 36  37   .rodata ascii handleSignalAnr Bugly NDK version:%s
+79  0x00022f38 0x00022f38 21  22   .rodata ascii HandleSignal start %d
+80  0x00022f50 0x00022f50 39  40   .rodata ascii Create a new thread for dump anr stack.
+81  0x00022f78 0x00022f78 35  36   .rodata ascii Can not create dumpTraceThread: %s\n
+82  0x00022fa0 0x00022fa0 30  31   .rodata ascii Register backup native handler
+83  0x00022fc0 0x00022fc0 23  24   .rodata ascii Old handler addresss %p
+84  0x00022fd8 0x00022fd8 37  39   .rodata ascii Create a EupInfo object with size: %d
+85  0x00023000 0x00023000 37  38   .rodata ascii Failed to create a EupInfo object: %s
+86  0x00023028 0x00023028 22  23   .rodata ascii Failed to get time: %s
+87  0x00023040 0x00023040 27  28   .rodata ascii Directory for recording: %s
+88  0x00023060 0x00023060 20  21   .rodata ascii %s/tomb_%lu%03lu.txt
+89  0x00023078 0x00023078 27  28   .rodata ascii Failed to set tomb path: %s
+90  0x00023098 0x00023098 13  14   .rodata ascii Tomb path: %s
+91  0x000230a8 0x000230a8 28  29   .rodata ascii Failed to set error addr: %s
+92  0x000230c8 0x000230c8 17  18   .rodata ascii Signal number: %d
+93  0x000230e0 0x000230e0 29  30   .rodata ascii Failed to set Signal name: %s
+94  0x00023100 0x00023100 15  16   .rodata ascii Signal name: %s
+95  0x00023110 0x00023110 15  16   .rodata ascii Signal code: %d
+96  0x00023120 0x00023120 25  26   .rodata ascii Sending PID of signal: %d
+97  0x00023140 0x00023140 25  26   .rodata ascii Sending UID of signal: %d
+98  0x00023160 0x00023160 40  41   .rodata ascii Failed to set message of signal code: %s
+99  0x00023190 0x00023190 26  27   .rodata ascii Message of signal code: %s
+100 0x000231b0 0x000231b0 26  27   .rodata ascii Error number of signal: %d
+101 0x000231d0 0x000231d0 41  42   .rodata ascii Failed to set message of error number: %s
+102 0x00023200 0x00023200 27  28   .rodata ascii Message of error number: %s
+103 0x00023220 0x00023220 23  24   .rodata ascii PID of this process: %d
+104 0x00023238 0x00023238 22  23   .rodata ascii TID of this thread: %d
+105 0x00023250 0x00023250 7   8    .rodata ascii unknown
+106 0x00023258 0x00023258 24  25   .rodata ascii Name of this process: %s
+107 0x00023278 0x00023278 4   5    .rodata ascii main
+108 0x00023280 0x00023280 23  24   .rodata ascii Name of this thread: %s
+109 0x00023298 0x00023298 13  14   .rodata ascii API level: %d
+110 0x000232a8 0x000232a8 37  38   .rodata ascii Successfully create a EupInfo object.
+111 0x000232d0 0x000232d0 30  31   .rodata ascii Try to dump mini native stack.
+112 0x000232f0 0x000232f0 55  56   .rodata ascii Create a pretty tomb stone for the damned native crash.
+113 0x00023328 0x00023328 26  27   .rodata ascii Failed to open file %s: %s
+114 0x00023348 0x00023348 28  29   .rodata ascii Record header of tomb stone.
+115 0x00023368 0x00023368 22  23   .rodata ascii Init all record files.
+116 0x00023380 0x00023380 17  18   .rodata ascii Record app infos.
+117 0x00023398 0x00023398 10  11   .rodata ascii appVersion
+118 0x000233a8 0x000233a8 6   7    .rodata ascii userId
+119 0x000233b0 0x000233b0 10  11   .rodata ascii appChannel
+120 0x000233c0 0x000233c0 10  11   .rodata ascii appPackage
+121 0x000233d0 0x000233d0 15  16   .rodata ascii isAppForeground
+122 0x000233e0 0x000233e0 10  11   .rodata ascii launchTime
+123 0x000233f0 0x000233f0 10  11   .rodata ascii sysLogPath
+124 0x00023400 0x00023400 10  11   .rodata ascii jniLogPath
+125 0x00023410 0x00023410 21  22   .rodata ascii Record register info.
+126 0x00023428 0x00023428 30  31   .rodata ascii Try to dump full native stack.
+127 0x00023448 0x00023448 27  28   .rodata ascii Log file does not exist: %s
+128 0x00023468 0x00023468 59  60   .rodata ascii Try to handle Native Exception in Java profile through JNI.
+129 0x000234a8 0x000234a8 51  52   .rodata ascii Jvm have not back up, should init jni regist first!
+130 0x000234e0 0x000234e0 21  22   .rodata ascii Failed to get JNIEnv.
+131 0x000234f8 0x000234f8 52  53   .rodata ascii Successfully got JNIEnv. Checking pending exception.
+132 0x00023530 0x00023530 47  48   .rodata ascii A pending exception exists and will be handled.
+133 0x00023560 0x00023560 51  52   .rodata ascii Create a new thread for dump java stack and upload.
+134 0x00023598 0x00023598 26  27   .rodata ascii Can not create thread: %s\n
+135 0x000235b8 0x000235b8 70  71   .rodata ascii Wait for the new thread to handle this native crash in Java profile...
+136 0x00023600 0x00023600 55  56   .rodata ascii Successfully handled this native crash in Java profile.
+137 0x00023638 0x00023638 23  24   .rodata ascii Finished waiting %d ms.
+138 0x00023650 0x00023650 17  18   .rodata ascii Finished waiting.
+139 0x00023668 0x00023668 51  52   .rodata ascii Failed to handle this native crash in Java profile.
+140 0x000236a0 0x000236a0 26  27   .rodata ascii [Failed to get Java stack]
+141 0x000236c0 0x000236c0 21  22   .rodata ascii Clear eupInfo object.
+142 0x000236d8 0x000236d8 25  26   .rodata ascii Restored signal handlers.
+143 0x000236f8 0x000236f8 36  37   .rodata ascii Re-sending signal '%s' to thread: %d
+144 0x00023720 0x00023720 19  20   .rodata ascii backupSignalHandler
+145 0x00023738 0x00023738 38  39   .rodata ascii Create a new thread for testing crash.
+146 0x00023760 0x00023760 24  25   .rodata ascii can't create thread: %s\n
+147 0x00023780 0x00023780 17  18   .rodata ascii get env failed %s
+148 0x00023798 0x00023798 25  26   .rodata ascii backup java classes error
+149 0x000237b8 0x000237b8 40  41   .rodata ascii crashreport/crash/jni/NativeCrashHandler
+150 0x000237e8 0x000237e8 17  19   .rodata ascii find cls error %s
+151 0x00023800 0x00023800 34  35   .rodata ascii getted jc_NativeCrashHandler error
+152 0x00023828 0x00023828 16  18   .rodata ascii new cls error %s
+153 0x00023840 0x00023840 26  27   .rodata ascii jc_NativeCrashHandler null
+154 0x00023860 0x00023860 44  45   .rodata ascii crashreport/crash/jni/NativeExceptionHandler
+155 0x00023890 0x00023890 30  31   .rodata ascii jc_NativeExceptionHandler null
+156 0x000238b8 0x000238b8 41  42   .rodata ascii crashreport/crash/jni/NativeCrashHandler;
+157 0x000238e8 0x000238e8 11  12   .rodata ascii getInstance
+158 0x000238f8 0x000238f8 20  22   .rodata ascii find method error %s
+159 0x00023910 0x00023910 27  28   .rodata ascii getted jm_getInstance error
+160 0x00023930 0x00023930 45  46   .rodata ascii crashreport/crash/jni/NativeExceptionHandler;
+161 0x00023960 0x00023960 25  26   .rodata ascii getNativeExceptionHandler
+162 0x00023980 0x00023980 25  26   .rodata ascii getted jm_getMHadle error
+163 0x000239a0 0x000239a0 22  23   .rodata ascii handleNativeException2
+164 0x000239b8 0x000239b8 156 157  .rodata ascii (IIJJLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;IIILjava/lang/String;Ljava/lang/String;[Ljava/lang/String;)V
+165 0x00023a58 0x00023a58 24  26   .rodata ascii failed to find method %s
+166 0x00023a78 0x00023a78 16  17   .rodata ascii failed to get %s
+167 0x00023a90 0x00023a90 21  22   .rodata ascii handleNativeException
+168 0x00023aa8 0x00023aa8 137 138  .rodata ascii (IIJJLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;IIILjava/lang/String;Ljava/lang/String;)V
+169 0x00023b38 0x00023b38 37  38   .rodata ascii getted jm_handleNativeException error
+170 0x00023b60 0x00023b60 22  23   .rodata ascii register Natives error
+171 0x00023b78 0x00023b78 15  16   .rodata ascii appendNativeLog
+172 0x00023b88 0x00023b88 57  58   .rodata ascii (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Z
+173 0x00023bc8 0x00023bc8 33  34   .rodata ascii register native log methods error
+174 0x00023bf0 0x00023bf0 39  40   .rodata ascii register native key-value methods error
+175 0x00023c18 0x00023c18 13  14   .rodata ascii setNativeInfo
+176 0x00023c28 0x00023c28 22  23   .rodata ascii (ILjava/lang/String;)V
+177 0x00023c40 0x00023c40 41  42   .rodata ascii register native info setting method error
+178 0x00023c70 0x00023c70 27  28   .rodata ascii back up bugly classes error
+179 0x00023c90 0x00023c90 17  18   .rodata ascii putNativeKeyValue
+180 0x00023ca8 0x00023ca8 39  40   .rodata ascii (Ljava/lang/String;Ljava/lang/String;)Z
+181 0x00023cd0 0x00023cd0 21  22   .rodata ascii getNativeKeyValueList
+182 0x00023ce8 0x00023ce8 20  21   .rodata ascii ()Ljava/lang/String;
+183 0x00023d00 0x00023d00 20  21   .rodata ascii removeNativeKeyValue
+184 0x00023d18 0x00023d18 38  39   .rodata ascii (Ljava/lang/String;)Ljava/lang/String;
+185 0x00023d40 0x00023d40 12  13   .rodata ascii getNativeLog
+186 0x00023d50 0x00023d50 20  21   .rodata ascii appendWholeNativeLog
+187 0x00023d68 0x00023d68 21  22   .rodata ascii (Ljava/lang/String;)Z
+188 0x00023d80 0x00023d80 6   7    .rodata ascii regist
+189 0x00023d88 0x00023d88 40  41   .rodata ascii (Ljava/lang/String;ZI)Ljava/lang/String;
+190 0x00023db8 0x00023db8 8   9    .rodata ascii unregist
+191 0x00023dc8 0x00023dc8 9   10   .rodata ascii testCrash
+192 0x00023de0 0x00023de0 36  37   .rodata ascii Try to search symbol info for pc: %p
+193 0x00023e08 0x00023e08 25  26   .rodata ascii Can not find symbol info.
+194 0x00023e28 0x00023e28 18  19   .rodata ascii Found symbol info.
+195 0x00023e50 0x00023e50 38  39   .rodata ascii There is nothing is the map info list.
+196 0x00023e78 0x00023e78 29  30   .rodata ascii Try to find module for pc: %p
+197 0x00023e98 0x00023e98 20  21   .rodata ascii Found the module: %s
+198 0x00023eb0 0x00023eb0 6   7    .rodata ascii <null>
+199 0x00023eb8 0x00023eb8 30  31   .rodata ascii Got module name: %s for pc: %p
+200 0x00023ed8 0x00023ed8 37  38   .rodata ascii Can not find function name for pc: %p
+201 0x00023f00 0x00023f00 64  65   .rodata ascii Function with offset %p may only be contained in debug so of: %s
+202 0x00023f48 0x00023f48 37  38   .rodata ascii Got function name: %s with offset: %p
+203 0x00023f70 0x00023f70 33  34   .rodata ascii #%02d    %s %016lx    %s (%s+%lu)
+204 0x00023f98 0x00023f98 24  25   .rodata ascii #%02d    %s %016lx    %s
+205 0x00023fb8 0x00023fb8 31  32   .rodata ascii #%02d    %s %016lx    <unknown>
+206 0x00023fd8 0x00023fd8 13  14   .rodata ascii %s [%s:%s:%s]
+207 0x00023fe8 0x00023fe8 32  33   .rodata ascii funcName is %s, moduleName is %s
+208 0x00024010 0x00024010 32  33   .rodata ascii Failed to allocate memory for %s
+209 0x00024038 0x00024038 8   9    .rodata ascii context_
+210 0x00024048 0x00024048 6   7    .rodata ascii cursor
+211 0x00024050 0x00024050 19  20   .rodata ascii Got unwind context.
+212 0x00024068 0x00024068 34  35   .rodata ascii Initialization of unwind finished.
+213 0x00024090 0x00024090 26  27   .rodata ascii Failed to init unwind: %d.
+214 0x000240b0 0x000240b0 30  31   .rodata ascii Failed to read IP with res: %d
+215 0x000240d0 0x000240d0 30  31   .rodata ascii Failed to read SP with res: %d
+216 0x000240f0 0x000240f0 16  17   .rodata ascii pc = %p, sp = %p
+217 0x00024108 0x00024108 11  12   .rodata ascii         %s\n
+218 0x00024118 0x00024118 23  24   .rodata ascii Append to native stack.
+219 0x00024130 0x00024130 48  49   .rodata ascii Stack is over limit. Drop this frame and return.
+220 0x00024168 0x00024168 13  14   .rodata ascii [empty stack]
+221 0x00024178 0x00024178 32  33   .rodata ascii miniBacktraceStackWithLibUnwind.
+222 0x000241a0 0x000241a0 23  24   .rodata ascii mini_backtrace_context_
+223 0x000241b8 0x000241b8 17  18   .rodata ascii Native stack: \n%s
+224 0x000241d0 0x000241d0 29  30   .rodata ascii Record map file of thread: %d
+225 0x000241f0 0x000241f0 34  35   .rodata ascii Failed to dump stack by libUnwind.
+226 0x00024218 0x00024218 29  30   .rodata ascii init_dl_iterate_phdr_wrapper.
+227 0x00024238 0x00024238 57  58   .rodata ascii mini backtrace: Stack is succesfully dumped by libUnwind.
+228 0x00024278 0x00024278 32  33   .rodata ascii mini backtrace:Native stack: \n%s
+229 0x000242a0 0x000242a0 39  40   .rodata ascii Failed to mini dump stack by libUnwind.
+230 0x000242c8 0x000242c8 37  38   .rodata ascii Failed to init backup record path: %s
+231 0x000242f0 0x000242f0 5   6    .rodata ascii %s/%s
+232 0x000242f8 0x000242f8 17  18   .rodata ascii backup_record.txt
+233 0x00024318 0x00024318 21  22   .rodata ascii Bugly NDK version:%s\n
+234 0x00024330 0x00024330 22  23   .rodata ascii HandleSignal start %d\n
+235 0x00024348 0x00024348 23  24   .rodata ascii Init crash record file.
+236 0x00024360 0x00024360 14  15   .rodata ascii rqd_record.eup
+237 0x00024370 0x00024370 35  36   .rodata ascii Init of crash record file finished.
+238 0x00024398 0x00024398 36  37   .rodata ascii Failed to init crash record path: %s
+239 0x000243c0 0x000243c0 14  15   .rodata ascii Record EupInfo
+240 0x000243d0 0x000243d0 18  19   .rodata ascii save eupinfo fail!
+241 0x000243e8 0x000243e8 11  12   .rodata ascii intStateStr
+242 0x000243f8 0x000243f8 9   10   .rodata ascii errorAddr
+243 0x00024408 0x00024408 7   8    .rodata ascii codeMsg
+244 0x00024410 0x00024410 8   9    .rodata ascii tombPath
+245 0x00024420 0x00024420 10  11   .rodata ascii signalName
+246 0x00024430 0x00024430 8   9    .rodata ascii errnoMsg
+247 0x00024440 0x00024440 5   6    .rodata ascii stack
+248 0x00024448 0x00024448 10  11   .rodata ascii threadName
+249 0x00024458 0x00024458 34  35   .rodata ascii Failed to record java thread name.
+250 0x00024480 0x00024480 11  12   .rodata ascii processName
+251 0x00024490 0x00024490 9   10   .rodata ascii soVersion
+252 0x000244a0 0x000244a0 26  27   .rodata ascii EupInfo has been recorded.
+253 0x000244c0 0x000244c0 65  66   .rodata ascii ep:%d,et:%d,sig:%d,sino:%d,sico:%d,spd:%d,sud:%d,ets:%lu,etms:%lu
+254 0x00024508 0x00024508 9   10   .rodata ascii Record %s
+255 0x00024518 0x00024518 28  29   .rodata ascii Failed to record native log.
+256 0x00024538 0x00024538 21  22   .rodata ascii %s has been recorded.
+257 0x00024550 0x00024550 29  30   .rodata ascii Record native key-value list.
+258 0x00024570 0x00024570 20  21   .rodata ascii save key value fail!
+259 0x00024588 0x00024588 9   10   .rodata ascii key-value
+260 0x00024598 0x00024598 32  33   .rodata ascii Failed to record key-value list.
+261 0x000245c0 0x000245c0 40  41   .rodata ascii Native key-value list has been recorded.
+262 0x000245f0 0x000245f0 18  19   .rodata ascii Record native log.
+263 0x00024608 0x00024608 21  22   .rodata ascii save native log fail!
+264 0x00024620 0x00024620 9   10   .rodata ascii nativeLog
+265 0x00024630 0x00024630 29  30   .rodata ascii Native log has been recorded.
+266 0x00024650 0x00024650 18  19   .rodata ascii Record Java stack.
+267 0x00024668 0x00024668 17  18   .rodata ascii save jstack fail!
+268 0x00024680 0x00024680 6   7    .rodata ascii jstack
+269 0x00024688 0x00024688 28  29   .rodata ascii Failed to record java stack.
+270 0x000246a8 0x000246a8 29  30   .rodata ascii Java stack has been recorded.
+271 0x000246c8 0x000246c8 12  13   .rodata ascii %s=0x%016lx\n
+272 0x000246e0 0x000246e0 14  15   .rodata ascii   %s: 0x%016lx
+273 0x000246f0 0x000246f0 26  27   .rodata ascii Init register record file.
+274 0x00024710 0x00024710 14  15   .rodata ascii reg_record.txt
+275 0x00024720 0x00024720 24  25   .rodata ascii write register head fail
+276 0x00024740 0x00024740 38  39   .rodata ascii Init of register record file finished.
+277 0x00024768 0x00024768 39  40   .rodata ascii Failed to init register record path: %s
+278 0x00024790 0x00024790 13  14   .rodata ascii r%d=0x%016lx\n
+279 0x000247a0 0x000247a0 15  16   .rodata ascii   r%d: 0x%016lx
+280 0x000247b8 0x000247b8 6   7    .rodata ascii pstate
+281 0x000247c0 0x000247c0 24  25   .rodata ascii Record register info end
+282 0x000247e0 0x000247e0 14  15   .rodata ascii map_record.txt
+283 0x000247f0 0x000247f0 33  34   .rodata ascii Init of map record file finished.
+284 0x00024818 0x00024818 34  35   .rodata ascii Failed to init map record path: %s
+285 0x00024840 0x00024840 26  27   .rodata ascii %016lx-%016lx  %s [%s:%s]\n
+286 0x00024860 0x00024860 36  37   .rodata ascii %016lx-%016lx  %s [unknown:unknown]\n
+287 0x00024888 0x00024888 13  14   .rodata ascii /proc/%d/maps
+288 0x00024898 0x00024898 17  18   .rodata ascii Read map file: %s
+289 0x000248b0 0x000248b0 32  33   .rodata ascii Failed to open maps file for: %s
+290 0x00024908 0x00024908 4   5    .rodata ascii %02x
+291 0x00024910 0x00024910 47  48   .rodata ascii GNU note type is not GNU_NOTE_TYPE_BUILD_ID(3).
+292 0x00024940 0x00024940 32  33   .rodata ascii Failed to open file: %s, for: %s
+293 0x00024968 0x00024968 31  32   .rodata ascii Failed to read size of file: %s
+294 0x00024988 0x00024988 18  19   .rodata ascii Not a elf file: %s
+295 0x000249a0 0x000249a0 20  21   .rodata ascii Parsing ELF file: %s
+296 0x000249b8 0x000249b8 34  35   .rodata ascii Failed to alloc memory for ElfInfo
+297 0x000249e8 0x000249e8 4   5    .rodata ascii mips
+298 0x000249f0 0x000249f0 7   8    .rodata ascii armeabi
+299 0x000249f8 0x000249f8 21  22   .rodata ascii Unknown e_machine: %d
+300 0x00024a10 0x00024a10 14  15   .rodata ascii .bugly_version
+301 0x00024a20 0x00024a20 5   6    .rodata ascii .text
+302 0x00024a28 0x00024a28 18  19   .rodata ascii .note.gnu.build-id
+303 0x00024a40 0x00024a40 69  70   .rodata ascii It's not a valid .ARM.attributes section for version(%d) is not 0x41.
+304 0x00024a88 0x00024a88 37  38   .rodata ascii .ARM.attributes. section length error
+305 0x00024ab0 0x00024ab0 42  43   .rodata ascii .ARM.attributes. subsection tag type error
+306 0x00024ae0 0x00024ae0 10  11   .rodata ascii armeabi-v4
+307 0x00024af0 0x00024af0 11  12   .rodata ascii armeabi-v4t
+308 0x00024b00 0x00024b00 11  12   .rodata ascii armeabi-v5t
+309 0x00024b10 0x00024b10 12  13   .rodata ascii armeabi-v5te
+310 0x00024b20 0x00024b20 13  14   .rodata ascii armeabi-v5tej
+311 0x00024b30 0x00024b30 10  11   .rodata ascii armeabi-v6
+312 0x00024b40 0x00024b40 12  13   .rodata ascii armeabi-v6kz
+313 0x00024b50 0x00024b50 12  13   .rodata ascii armeabi-v6t2
+314 0x00024b60 0x00024b60 11  12   .rodata ascii armeabi-v6k
+315 0x00024b70 0x00024b70 11  12   .rodata ascii armeabi-v7a
+316 0x00024b80 0x00024b80 12  13   .rodata ascii armeabi-v6-m
+317 0x00024b90 0x00024b90 13  14   .rodata ascii armeabi-v6s-m
+318 0x00024ba0 0x00024ba0 13  14   .rodata ascii armeabi-v7e-m
+319 0x00024bb0 0x00024bb0 10  11   .rodata ascii armeabi-v8
+320 0x00024bc0 0x00024bc0 33  34   .rodata ascii .ARM.attributes section not found
+321 0x00024be8 0x00024be8 17  18   .rodata ascii SO version is: %s
+322 0x00024c00 0x00024c00 6   7    .rodata ascii mips64
+323 0x00024c08 0x00024c08 6   7    .rodata ascii x86_64
+324 0x00024c10 0x00024c10 9   10   .rodata ascii arm64-v8a
+325 0x00024c20 0x00024c20 25  26   .rodata ascii Failed to parse e_machine
+326 0x00024c40 0x00024c40 17  18   .rodata ascii File format error
+327 0x00024c58 0x00024c58 31  32   .rodata ascii symIndex = %d, dynsymIndex = %d
+328 0x00024c78 0x00024c78 39  40   .rodata ascii symbol_count = %d, dynsymbol_count = %d
+329 0x00024ca8 0x00024ca8 34  35   .rodata ascii Parsing stack line for elfInfo: %s
+330 0x00024cd8 0x00024cd8 39  40   .rodata ascii phdr->p_offset = %p, phdr->p_vaddr = %p
+331 0x00024d00 0x00024d00 32  33   .rodata ascii Create map list by maps file: %s
+332 0x00024d28 0x00024d28 16  17   .rodata ascii Parsing line: %s
+333 0x00024d40 0x00024d40 29  30   .rodata ascii %lx-%lx %4s %lx %*x:%*x %lu%n
+334 0x00024d60 0x00024d60 38  39   .rodata ascii Failed to parse the line of maps file.
+335 0x00024d88 0x00024d88 35  36   .rodata ascii Failed to alloc memory for MapInfo.
+336 0x00024db0 0x00024db0 7   8    .rodata ascii Fix: %p
+337 0x00024db8 0x00024db8 21  22   .rodata ascii Can not read addr: %p
+338 0x00024dd0 0x00024dd0 68  69   .rodata ascii Buffer length exceeds max length. Buffer will only contain %d bytes.
+339 0x00024e18 0x00024e18 62  63   .rodata ascii Native key value exceeds max length. The rest will be dropped.
+340 0x00024e60 0x00024e60 31  32   .rodata ascii Initiate native key-value list.
+341 0x00024e80 0x00024e80 60  61   .rodata ascii Initialization of native key-value list have been completed.
+342 0x00024ec0 0x00024ec0 24  25   .rodata ascii setLogMode %d current %d
+343 0x00024ee0 0x00024ee0 34  35   .rodata ascii Failed to write string to file: %s
+344 0x00024f08 0x00024f08 28  29   .rodata ascii Failed to write EOF to file.
+345 0x00024f28 0x00024f28 14  15   .rodata ascii write key fail
+346 0x00024f38 0x00024f38 16  17   .rodata ascii write value fail
+347 0x00024f50 0x00024f50 17  18   .rodata ascii NATIVE_RQD_REPORT
+348 0x00024f68 0x00024f68 15  16   .rodata ascii write head fail
+349 0x00024f78 0x00024f78 6   7    .rodata ascii rqd_rv
+350 0x00024f88 0x00024f88 16  17   .rodata ascii write fail %s %s
+351 0x00024fa0 0x00024fa0 11  12   .rodata ascii snprintf %d
+352 0x00024fb0 0x00024fb0 6   7    .rodata ascii rqd_bc
+353 0x00024fb8 0x00024fb8 25  26   .rodata ascii write property fail %s %d
+354 0x00024fd8 0x00024fd8 14  15   .rodata ascii write end fail
+355 0x00024fe8 0x00024fe8 15  16   .rodata ascii write err at %d
+356 0x00024ff8 0x00024ff8 33  34   .rodata ascii A Java exception has been caught.
+357 0x00025020 0x00025020 24  25   .rodata ascii Failed to find class: %s
+358 0x00025040 0x00025040 69  70   .rodata ascii Failed to get method ID for specific method(Name: %s, Signature: %s).
+359 0x00025088 0x00025088 16  17   .rodata ascii java/lang/Object
+360 0x000250a0 0x000250a0 15  16   .rodata ascii java/lang/Class
+361 0x000250b0 0x000250b0 17  19   .rodata ascii find obj error %s
+362 0x000250c8 0x000250c8 16  18   .rodata ascii new obj error %s
+363 0x000250e0 0x000250e0 8   9    .rodata ascii getClass
+364 0x000250f0 0x000250f0 19  20   .rodata ascii ()Ljava/lang/Class;
+365 0x00025108 0x00025108 19  20   .rodata ascii obj get class error
+366 0x00025120 0x00025120 7   8    .rodata ascii getName
+367 0x00025128 0x00025128 24  25   .rodata ascii obj get class name error
+368 0x00025148 0x00025148 20  21   .rodata ascii call get class fail!
+369 0x00025160 0x00025160 20  21   .rodata ascii call get calss fail!
+370 0x00025178 0x00025178 21  22   .rodata ascii jstring to char fail!
+371 0x00025190 0x00025190 16  17   .rodata ascii java/lang/Thread
+372 0x000251a8 0x000251a8 19  20   .rodata ascii java/lang/Throwable
+373 0x000251c0 0x000251c0 27  28   .rodata ascii java/lang/StackTraceElement
+374 0x000251e0 0x000251e0 13  14   .rodata ascii currentThread
+375 0x000251f0 0x000251f0 20  21   .rodata ascii ()Ljava/lang/Thread;
+376 0x00025208 0x00025208 13  14   .rodata ascii getStackTrace
+377 0x00025218 0x00025218 32  33   .rodata ascii ()[Ljava/lang/StackTraceElement;
+378 0x00025240 0x00025240 10  11   .rodata ascii getMessage
+379 0x00025250 0x00025250 8   9    .rodata ascii toString
+380 0x00025260 0x00025260 82  83   .rodata ascii env == NULL or jc_NativeCrashHandler == 0 or jm_getInstance == 0 , return!%p %p %p
+381 0x000252b8 0x000252b8 22  23   .rodata ascii call getInstance fail!
+382 0x000252d0 0x000252d0 73  74   .rodata ascii env == NULL or nativeCrashHandlerObj == 0 or jm_getMHandle == 0 , return!
+383 0x00025320 0x00025320 21  22   .rodata ascii call getMHandle fail!
+384 0x00025338 0x00025338 38  39   .rodata ascii Failed to new object array of type: %s
+385 0x00025360 0x00025360 46  47   .rodata ascii Failed to insert element to Java object array.
+386 0x00025390 0x00025390 18  19   .rodata ascii Failed to call: %s
+387 0x000253a8 0x000253a8 35  36   .rodata ascii Failed to get chars of Java string.
+388 0x000253d0 0x000253d0 5   6    .rodata ascii getId
+389 0x000253e0 0x000253e0 21  22   .rodata ascii env == NULL , return!
+390 0x000253f8 0x000253f8 16  17   .rodata ascii get thread fail!
+391 0x00025410 0x00025410 36  37   .rodata ascii env == NULL || obj == NULL , return!
+392 0x00025438 0x00025438 24  25   .rodata ascii call getStackTrace fail!
+393 0x00025458 0x00025458 35  36   .rodata ascii env == NULL || maxLen <= 0, return!
+394 0x00025480 0x00025480 37  38   .rodata ascii Begin to get stack of java thread: %s
+395 0x000254a8 0x000254a8 40  41   .rodata ascii Failed to get stacktrace of java thread.
+396 0x000254d8 0x000254d8 43  44   .rodata ascii Successfully got stacktrace of java thread.
+397 0x00025508 0x00025508 27  28   .rodata ascii Failed to get array length.
+398 0x00025528 0x00025528 14  15   .rodata ascii Stack line: %d
+399 0x00025538 0x00025538 23  24   .rodata ascii call getarrayitem fail!
+400 0x00025550 0x00025550 19  20   .rodata ascii call toString fail!
+401 0x00025568 0x00025568 17  18   .rodata ascii call getStr fail!
+402 0x00025580 0x00025580 17  18   .rodata ascii release str fail!
+403 0x00025598 0x00025598 16  17   .rodata ascii delete loc fail!
+404 0x000255b0 0x000255b0 42  43   .rodata ascii Begin to dump stack of java current thead.
+405 0x000255e0 0x000255e0 34  35   .rodata ascii Failed to get java current thread.
+406 0x00025608 0x00025608 39  40   .rodata ascii Successfully geted java current thread.
+407 0x00025630 0x00025630 13  14   .rodata ascii java/util/Map
+408 0x00025640 0x00025640 6   7    .rodata ascii keySet
+409 0x00025648 0x00025648 17  18   .rodata ascii ()Ljava/util/Set;
+410 0x00025660 0x00025660 29  30   .rodata ascii Failed to call keySet method.
+411 0x00025680 0x00025680 13  14   .rodata ascii java/util/Set
+412 0x00025690 0x00025690 7   8    .rodata ascii toArray
+413 0x00025698 0x00025698 21  22   .rodata ascii ()[Ljava/lang/Object;
+414 0x000256b0 0x000256b0 30  31   .rodata ascii Failed to call toArray method.
+415 0x000256d0 0x000256d0 35  36   .rodata ascii Try to find Java thread by Name: %s
+416 0x000256f8 0x000256f8 17  18   .rodata ascii getAllStackTraces
+417 0x00025710 0x00025710 17  18   .rodata ascii ()Ljava/util/Map;
+418 0x00025728 0x00025728 34  35   .rodata ascii Failed to get keySet array of map!
+419 0x00025750 0x00025750 54  55   .rodata ascii Found multiple Linux threads (%d) matched the name: %s
+420 0x00025788 0x00025788 34  35   .rodata ascii Index of Linux thread ID array: %d
+421 0x000257b0 0x000257b0 28  29   .rodata ascii Failed to get array element.
+422 0x000257d0 0x000257d0 26  27   .rodata ascii Failed to get thread name.
+423 0x000257f0 0x000257f0 19  22   .rodata utf8  JavaThread[%d] ＝ %s
+424 0x00025808 0x00025808 33  34   .rodata ascii Found the matched Java thread: %s
+425 0x00025830 0x00025830 31  32   .rodata ascii Found a matched Java thread: %s
+426 0x00025850 0x00025850 33  34   .rodata ascii Failed to delete local reference.
+427 0x00025878 0x00025878 26  27   .rodata ascii Java thread matched is: %s
+428 0x00025898 0x00025898 45  46   .rodata ascii Failed to delete local reference: keySetArray
+429 0x000258c8 0x000258c8 37  38   .rodata ascii Failed to delete local reference: map
+430 0x000258f0 0x000258f0 42  43   .rodata ascii Length of matched Java thread ID array: %d
+431 0x00025920 0x00025920 47  48   .rodata ascii ID of Java thread matched Linux thread (%d): %d
+432 0x00025950 0x00025950 28  29   .rodata ascii Try to get Java main thread.
+433 0x00025970 0x00025970 17  18   .rodata ascii android/os/Looper
+434 0x00025988 0x00025988 13  14   .rodata ascii getMainLooper
+435 0x00025998 0x00025998 21  22   .rodata ascii ()Landroid/os/Looper;
+436 0x000259b0 0x000259b0 9   10   .rodata ascii getThread
+437 0x000259c0 0x000259c0 46  47   .rodata ascii Failed to get java thread with thread name: %s
+438 0x000259f0 0x000259f0 26  27   .rodata ascii Pending exception is NULL.
+439 0x00025a10 0x00025a10 40  41   .rodata ascii Begin to get stack of pending exception.
+440 0x00025a40 0x00025a40 46  47   .rodata ascii Failed to get stacktrace of pending exception.
+441 0x00025a70 0x00025a70 49  50   .rodata ascii Successfully got stacktrace of pending exception.
+442 0x00025aa8 0x00025aa8 49  50   .rodata ascii Failed to get error massage of pending exception.
+443 0x00025ae0 0x00025ae0 18  19   .rodata ascii com/tencent/bugly/
+444 0x00025af8 0x00025af8 38  39   .rodata ascii get stack error, return default prefix
+445 0x00025b20 0x00025b20 18  19   .rodata ascii com.tencent.bugly.
+446 0x00025b38 0x00025b38 55  56   .rodata ascii current stack have not bugly line,return default prefix
+447 0x00025b70 0x00025b70 39  40   .rodata ascii bugly line is broken %s ,return default
+448 0x00025b98 0x00025b98 39  40   .rodata ascii bugly line over 127 ? %s,return default
+449 0x00025bc0 0x00025bc0 30  31   .rodata ascii com/tencent/bugly/crashreport/
+450 0x00025be0 0x00025be0 16  17   .rodata ascii java/lang/String
+451 0x00025bf8 0x00025bf8 6   7    .rodata ascii <init>
+452 0x00025c00 0x00025c00 23  24   .rodata ascii ([BLjava/lang/String;)V
+453 0x00025c18 0x00025c18 35  36   .rodata ascii Failed to set region of byte array.
+454 0x00025c40 0x00025c40 5   6    .rodata ascii utf-8
+455 0x00025c48 0x00025c48 27  28   .rodata ascii Failed to new string: utf-8
+456 0x00025c68 0x00025c68 24  25   .rodata ascii Failed to new string: %s
+457 0x00025c88 0x00025c88 4   5    .rodata ascii true
+458 0x00025c90 0x00025c90 5   6    .rodata ascii false
+459 0x00025c98 0x00025c98 34  35   .rodata ascii Failed to construct extra message.
+460 0x00025cc0 0x00025cc0 22  23   .rodata ascii ExceptionThreadName=%s
+461 0x00025cd8 0x00025cd8 28  29   .rodata ascii Set name of crash thread: %s
+462 0x00025cf8 0x00025cf8 29  30   .rodata ascii Failed to set thread name: %s
+463 0x00025d18 0x00025d18 48  49   .rodata ascii Failed to insert thread name into extra message.
+464 0x00025d50 0x00025d50 23  24   .rodata ascii ExceptionProcessName=%s
+465 0x00025d68 0x00025d68 29  30   .rodata ascii Set name of crash process: %s
+466 0x00025d88 0x00025d88 30  31   .rodata ascii Failed to set process name: %s
+467 0x00025da8 0x00025da8 49  50   .rodata ascii Failed to insert process name into extra message.
+468 0x00025de0 0x00025de0 13  14   .rodata ascii SysLogPath=%s
+469 0x00025df0 0x00025df0 26  27   .rodata ascii Set path of system log: %s
+470 0x00025e10 0x00025e10 36  37   .rodata ascii Failed to set path of system log: %s
+471 0x00025e38 0x00025e38 55  56   .rodata ascii Failed to insert path of system log into extra message.
+472 0x00025e70 0x00025e70 13  14   .rodata ascii JniLogPath=%s
+473 0x00025e80 0x00025e80 23  24   .rodata ascii Set path of JNI log: %s
+474 0x00025e98 0x00025e98 33  34   .rodata ascii Failed to set path of JNI log: %s
+475 0x00025ec0 0x00025ec0 52  53   .rodata ascii Failed to insert path of JNI log into extra message.
+476 0x00025ef8 0x00025ef8 22  23   .rodata ascii HasPendingException=%s
+477 0x00025f10 0x00025f10 39  40   .rodata ascii Set variable: has pending exception? %s
+478 0x00025f38 0x00025f38 45  46   .rodata ascii Failed to set variable: has pending exception
+479 0x00025f68 0x00025f68 69  70   .rodata ascii Failed to insert variable (has pending exception) into extra message.
+480 0x00025fb0 0x00025fb0 83  84   .rodata ascii env == NULL || obj == NULL || eupInfo == NULL || nativeRQDVersion == NULL , return!
+481 0x00026008 0x00026008 37  38   .rodata ascii Failed to constructUploadExtraMessage
+482 0x00026030 0x00026030 45  46   .rodata ascii Use new interface to handle native exception.
+483 0x00026060 0x00026060 17  18   .rodata ascii call handle fail!
+484 0x00026078 0x00026078 12  13   .rodata ascii delete fail!
+485 0x00026088 0x00026088 56  57   .rodata ascii \n[Java stack is truncated for it exceeds the max size.]\n
+486 0x000260c8 0x000260c8 20  21   .rodata ascii Initiate native log.
+487 0x000260e8 0x000260e8 49  50   .rodata ascii Initialization of native log have been completed.
+488 0x00026120 0x00026120 14  15   .rodata ascii %m-%d %H:%M:%S
+489 0x00026130 0x00026130 17  18   .rodata ascii %s %d %d %s %s %s
+490 0x00026148 0x00026148 41  42   .rodata ascii Failed to construct record of native log.
+491 0x00026178 0x00026178 34  35   .rodata ascii Native log has not been initiated.
+492 0x000261a0 0x000261a0 46  47   .rodata ascii Buffer is not enough to save whole native log.
+493 0x000261d0 0x000261d0 30  31   .rodata ascii Length of native log: %d byte.
+494 0x000261f0 0x000261f0 22  23   .rodata ascii Native log had closed.
+495 0x00026209 0x00026209 18  19   .rodata ascii TQNKHEB?<9630-*'$!
+496 0x00026244 0x00026244 5   6    .rodata ascii YVSP/
+497 0x0002624c 0x0002624c 14  15   .rodata ascii KTQxuroW$<9B?6
+498 0x0002625c 0x0002625c 6   7    .rodata ascii \e$!*'-
+499 0x00026264 0x00026264 8   9    .rodata ascii <NKZWTQH
+500 0x00026270 0x00026270 32  33   .rodata ascii Trying to suspend all threads...
+501 0x00026298 0x00026298 13  14   .rodata ascii /proc/%d/task
+502 0x000262a8 0x000262a8 49  50   .rodata ascii Failed to construct task path of pid '%d' for: %s
+503 0x000262e0 0x000262e0 37  38   .rodata ascii Failed to open task path '%s' for: %s
+504 0x00026310 0x00026310 18  19   .rodata ascii Suspend thread: %d
+505 0x00026328 0x00026328 45  46   .rodata ascii Failed to attach thread '%d' by ptrace for %s
+506 0x00026358 0x00026358 33  34   .rodata ascii Successfully suspended thread: %d
+507 0x00026380 0x00026380 28  29   .rodata ascii Failed to suspend thread: %d
+508 0x000263a0 0x000263a0 6   7    .rodata ascii SIGHUP
+509 0x000263a8 0x000263a8 6   7    .rodata ascii SIGINT
+510 0x000263b0 0x000263b0 7   8    .rodata ascii SIGQUIT
+511 0x000263b8 0x000263b8 7   8    .rodata ascii SIGABRT
+512 0x000263c0 0x000263c0 7   8    .rodata ascii SIGKILL
+513 0x000263c8 0x000263c8 7   8    .rodata ascii SIGUSR1
+514 0x000263d0 0x000263d0 7   8    .rodata ascii SIGUSR2
+515 0x000263d8 0x000263d8 7   8    .rodata ascii SIGPIPE
+516 0x000263e0 0x000263e0 7   8    .rodata ascii SIGALRM
+517 0x000263e8 0x000263e8 7   8    .rodata ascii SIGTERM
+518 0x000263f0 0x000263f0 9   10   .rodata ascii SIGSTKFLT
+519 0x00026400 0x00026400 7   8    .rodata ascii SIGCONT
+520 0x00026408 0x00026408 7   8    .rodata ascii SIGSTOP
+521 0x00026410 0x00026410 7   8    .rodata ascii SIGTSTP
+522 0x00026418 0x00026418 7   8    .rodata ascii SIGTTIN
+523 0x00026420 0x00026420 7   8    .rodata ascii SIGTTOU
+524 0x00026428 0x00026428 6   7    .rodata ascii SIGURG
+525 0x00026430 0x00026430 7   8    .rodata ascii SIGXCPU
+526 0x00026438 0x00026438 7   8    .rodata ascii SIGXFSZ
+527 0x00026440 0x00026440 9   10   .rodata ascii SIGVTALRM
+528 0x00026450 0x00026450 7   8    .rodata ascii SIGPROF
+529 0x00026458 0x00026458 8   9    .rodata ascii SIGWINCH
+530 0x00026468 0x00026468 5   6    .rodata ascii SIGIO
+531 0x00026478 0x00026478 7   8    .rodata ascii SI_USER
+532 0x00026480 0x00026480 8   9    .rodata ascii SI_QUEUE
+533 0x00026490 0x00026490 8   9    .rodata ascii SI_TIMER
+534 0x000264a0 0x000264a0 10  11   .rodata ascii SI_ASYNCIO
+535 0x000264b0 0x000264b0 8   9    .rodata ascii SI_MESGQ
+536 0x000264c0 0x000264c0 12  13   .rodata ascii UNKNOWN_USER
+537 0x000264d0 0x000264d0 10  11   .rodata ascii ILL_ILLOPC
+538 0x000264e0 0x000264e0 10  11   .rodata ascii ILL_ILLOPN
+539 0x000264f0 0x000264f0 10  11   .rodata ascii ILL_ILLADR
+540 0x00026500 0x00026500 10  11   .rodata ascii ILL_ILLTRP
+541 0x00026510 0x00026510 10  11   .rodata ascii ILL_PRVOPC
+542 0x00026520 0x00026520 10  11   .rodata ascii ILL_PRVREG
+543 0x00026530 0x00026530 10  11   .rodata ascii ILL_COPROC
+544 0x00026540 0x00026540 10  11   .rodata ascii ILL_BADSTK
+545 0x00026550 0x00026550 14  15   .rodata ascii UNKNOWN_SIGILL
+546 0x00026560 0x00026560 10  11   .rodata ascii FPE_INTDIV
+547 0x00026570 0x00026570 10  11   .rodata ascii FPE_INTOVF
+548 0x00026580 0x00026580 10  11   .rodata ascii FPE_FLTDIV
+549 0x00026590 0x00026590 10  11   .rodata ascii FPE_FLTOVF
+550 0x000265a0 0x000265a0 10  11   .rodata ascii FPE_FLTUND
+551 0x000265b0 0x000265b0 10  11   .rodata ascii FPE_FLTRES
+552 0x000265c0 0x000265c0 10  11   .rodata ascii FPE_FLTINV
+553 0x000265d0 0x000265d0 10  11   .rodata ascii FPE_FLTSUB
+554 0x000265e0 0x000265e0 14  15   .rodata ascii UNKNOWN_SIGFPE
+555 0x000265f0 0x000265f0 11  12   .rodata ascii SEGV_MAPERR
+556 0x00026600 0x00026600 11  12   .rodata ascii SEGV_ACCERR
+557 0x00026610 0x00026610 15  16   .rodata ascii UNKNOWN_SIGSEGV
+558 0x00026620 0x00026620 10  11   .rodata ascii BUS_ADRALN
+559 0x00026630 0x00026630 10  11   .rodata ascii BUS_ADRERR
+560 0x00026640 0x00026640 10  11   .rodata ascii BUS_OBJERR
+561 0x00026650 0x00026650 14  15   .rodata ascii UNKNOWN_SIGBUS
+562 0x00026660 0x00026660 10  11   .rodata ascii TRAP_BRKPT
+563 0x00026670 0x00026670 10  11   .rodata ascii TRAP_TRACE
+564 0x00026680 0x00026680 15  16   .rodata ascii UNKNOWN_SIGTRAP
+565 0x00026690 0x00026690 10  11   .rodata ascii CLD_EXITED
+566 0x000266a0 0x000266a0 10  11   .rodata ascii CLD_KILLED
+567 0x000266b0 0x000266b0 10  11   .rodata ascii CLD_DUMPED
+568 0x000266c0 0x000266c0 11  12   .rodata ascii CLD_TRAPPED
+569 0x000266d0 0x000266d0 11  12   .rodata ascii CLD_STOPPED
+570 0x000266e0 0x000266e0 13  14   .rodata ascii CLD_CONTINUED
+571 0x000266f0 0x000266f0 15  16   .rodata ascii UNKNOWN_SIGCHLD
+572 0x00026700 0x00026700 7   8    .rodata ascii POLL_IN
+573 0x00026708 0x00026708 8   9    .rodata ascii POLL_OUT
+574 0x00026718 0x00026718 8   9    .rodata ascii POLL_MSG
+575 0x00026728 0x00026728 8   9    .rodata ascii POLL_ERR
+576 0x00026738 0x00026738 8   9    .rodata ascii POLL_PRI
+577 0x00026748 0x00026748 8   9    .rodata ascii POLL_HUP
+578 0x00026758 0x00026758 15  16   .rodata ascii UNKNOWN_SIGPOLL
+579 0x00026768 0x00026768 13  14   .rodata ascii UNKNOWN_SIGNO
+580 0x00026778 0x00026778 27  28   .rodata ascii run in armeabi BUGLY_ARM_64
+581 0x00026798 0x00026798 13  14   .rodata ascii /proc/%d/comm
+582 0x000267a8 0x000267a8 16  17   .rodata ascii /proc/%d/cmdline
+583 0x000267c0 0x000267c0 20  21   .rodata ascii ro.build.version.sdk
+584 0x000267d8 0x000267d8 41  42   .rodata ascii Failed to get API level (will set to %s).
+585 0x00026810 0x00026810 25  27   .rodata ascii create tombstone file: %s
+586 0x00026830 0x00026830 20  21   .rodata ascii Record crash banner.
+587 0x00026848 0x00026848 20  21   .rodata ascii ro.build.fingerprint
+588 0x00026860 0x00026860 11  12   .rodata ascii ro.revision
+589 0x00026870 0x00026870 5   6    .rodata ascii %F %T
+590 0x00026878 0x00026878 70  71   .rodata ascii --- --- --- --- --- --- --- Bugly NDK %s --- --- --- --- --- --- --- \n
+591 0x000268c0 0x000268c0 22  23   .rodata ascii Build fingerprint: %s\n
+592 0x000268d8 0x000268d8 13  14   .rodata ascii Revision: %s\n
+593 0x000268e8 0x000268e8 8   9    .rodata ascii ABI: %s\n
+594 0x000268f8 0x000268f8 5   6    .rodata ascii arm64
+595 0x00026900 0x00026900 9   10   .rodata ascii time: %s\n
+596 0x00026910 0x00026910 39  40   .rodata ascii pid: %d, tid: %d, name: %s  >>> %s <<<\n
+597 0x00026938 0x00026938 46  47   .rodata ascii signal: %d (%s), code: %d (%s) fault addr: %s\n
+598 0x00026968 0x00026968 59  60   .rodata ascii si_errno:%d, si_errnoMsg:%s, sending pid:%d, sending uid:%d
+599 0x000269a8 0x000269a8 52  53   .rodata ascii System log file descriptor is invalid: %d, error: %s
+600 0x000269e0 0x000269e0 49  50   .rodata ascii Start to record system log by executing 'logcat'.
+601 0x00026a18 0x00026a18 33  34   .rodata ascii Failed to fork process, error: %s
+602 0x00026a40 0x00026a40 18  19   .rodata ascii /system/bin/logcat
+603 0x00026a58 0x00026a58 6   7    .rodata ascii logcat
+604 0x00026a68 0x00026a68 4   5    .rodata ascii 1000
+605 0x00026a78 0x00026a78 10  11   .rodata ascii threadtime
+606 0x00026a88 0x00026a88 17  18   .rodata ascii Bugly-libunwind:S
+607 0x00026aa0 0x00026aa0 37  38   .rodata ascii Failed to execute 'logcat', error: %s
+608 0x00026ac8 0x00026ac8 21  22   .rodata ascii Pid of subprocess: %d
+609 0x00026ae0 0x00026ae0 41  42   .rodata ascii Wait for the subprocess to dump logcat...
+610 0x00026b10 0x00026b10 44  45   .rodata ascii Successfully dump log by executing 'logcat'.
+611 0x00026b40 0x00026b40 29  30   .rodata ascii Finished recorded system log.
+612 0x00026b60 0x00026b60 34  35   .rodata ascii Tag to filter logcat is set to: %s
+613 0x00026b90 0x00026b90 43  44   .rodata ascii dalvikvm art zygote zygote64 OpenGLRenderer
+614 0x00026bc8 0x00026bc8 50  51   .rodata ascii Get ID array of thread whose name is same with: %s
+615 0x00026c00 0x00026c00 47  48   .rodata ascii Found a thread with same name and its ID is: %d
+616 0x00026c30 0x00026c30 4   5    .rodata ascii True
+617 0x00026c38 0x00026c38 4   5    .rodata ascii TRUE
+618 0x00026c40 0x00026c40 25  26   .rodata ascii Dynamic linking error: %s
+619 0x00026c60 0x00026c60 23  24   .rodata ascii Try to open library: %s
+620 0x00026c78 0x00026c78 24  25   .rodata ascii Can not open library: %s
+621 0x00026c98 0x00026c98 23  24   .rodata ascii Library '%s' is opened.
+622 0x00026cb0 0x00026cb0 26  27   .rodata ascii Try to find function: '%s'
+623 0x00026cd0 0x00026cd0 29  30   .rodata ascii Can not locate function: '%s'
+624 0x00026cf0 0x00026cf0 28  29   .rodata ascii Address of function '%s': %p
+625 0x00026d10 0x00026d10 22  23   .rodata ascii Try to unlock file: %s
+626 0x00026d28 0x00026d28 35  36   .rodata ascii Failed to remove lock file for: %s.
+627 0x00026d50 0x00026d50 28  29   .rodata ascii Successfully unlock file: %s
+628 0x00026d70 0x00026d70 20  21   .rodata ascii Try to lock file: %s
+629 0x00026d88 0x00026d88 36  37   .rodata ascii Failed to read size of file for: %s.
+630 0x00026db0 0x00026db0 35  36   .rodata ascii Failed to get current time for: %s.
+631 0x00026dd8 0x00026dd8 32  33   .rodata ascii Lock file is expired, unlock it.
+632 0x00026e00 0x00026e00 35  36   .rodata ascii Failed to unlock expired lock file.
+633 0x00026e28 0x00026e28 29  30   .rodata ascii Some one holds the lock file.
+634 0x00026e48 0x00026e48 35  36   .rodata ascii Failed to create lock file for: %s.
+635 0x00026e70 0x00026e70 28  29   .rodata ascii Successfully locked file: %s
+636 0x00026e90 0x00026e90 40  41   .rodata ascii does not support version below android 7
+637 0x00026ec0 0x00026ec0 11  12   .rodata ascii bugly_trace
+638 0x00026ed0 0x00026ed0 30  31   .rodata ascii Failed to get current time: %s
+639 0x00026ef0 0x00026ef0 43  44   .rodata ascii dump anr trace type anrDumpArgs->type is %d
+640 0x00026f20 0x00026f20 16  17   .rodata ascii %s/%s_%lu%03lu%s
+641 0x00026f38 0x00026f38 40  41   .rodata ascii Failed to set sigquit anr trace path: %s
+642 0x00026f68 0x00026f68 23  24   .rodata ascii jni_mannual_bugly_trace
+643 0x00026f80 0x00026f80 44  45   .rodata ascii Failed to set jni mannual anr trace path: %s
+644 0x00026fb0 0x00026fb0 46  47   .rodata ascii unknown anr trace type anrDumpArgs->type is %d
+645 0x00026fe0 0x00026fe0 28  29   .rodata ascii Failed to open trace file %s
+646 0x00027000 0x00027000 31  32   .rodata ascii Create a trace file %s for anr.
+647 0x00027020 0x00027020 23  24   .rodata ascii anr time : %lu%03lu ms\n
+648 0x00027038 0x00027038 9   10   .rodata ascii dup error
+649 0x00027048 0x00027048 41  42   .rodata ascii /apex/com.android.runtime/lib64/libc++.so
+650 0x00027078 0x00027078 23  24   .rodata ascii /system/lib64/libc++.so
+651 0x00027090 0x00027090 15  16   .rodata ascii _ZNSt3__14cerrE
+652 0x000270a0 0x000270a0 14  15   .rodata ascii libcpp_cerr=%p
+653 0x000270b0 0x000270b0 37  38   .rodata ascii /apex/com.android.art/lib64/libart.so
+654 0x000270d8 0x000270d8 41  42   .rodata ascii /apex/com.android.runtime/lib64/libart.so
+655 0x00027108 0x00027108 23  24   .rodata ascii /system/lib64/libart.so
+656 0x00027120 0x00027120 26  27   .rodata ascii _ZN3art7Runtime9instance_E
+657 0x00027140 0x00027140 80  81   .rodata ascii _ZN3art7Runtime14DumpForSigQuitERNSt3__113basic_ostreamIcNS1_11char_traitsIcEEEE
+658 0x00027198 0x00027198 29  30   .rodata ascii anr trace load symbols error.
+659 0x000271b8 0x000271b8 67  68   .rodata ascii not open trace switch JAR_JNI_VERSION is %d or dump type is sigquit
+660 0x00027200 0x00027200 15  16   .rodata ascii /proc/self/maps
+661 0x00027210 0x00027210 31  32   .rodata ascii %lx-%*lx %*4s %lx %*x:%*x %*d%n
+662 0x00027230 0x00027230 7   8    .rodata ascii libc.so
+663 0x00027238 0x00027238 15  16   .rodata ascii dl_iterate_phdr
+664 0x00027248 0x00027248 15  16   .rodata ascii Bugly-libunwind
+665 0x00027258 0x00027258 12  13   .rodata ascii (cursor=%p)\n
+666 0x00027290 0x00027290 23  24   .rodata ascii bad register number %u\n
+667 0x000272b0 0x000272b0 14  15   .rodata ascii _Uaarch64_step
+668 0x000272c0 0x000272c0 25  26   .rodata ascii unw_is_signal_frame()=%d\n
+669 0x000272e0 0x000272e0 48  49   .rodata ascii (cursor=%p, ip=0x%016lx, cfa=0x%016lx, ret=%d))\n
+670 0x00027318 0x00027318 16  17   .rodata ascii dwarf_step()=%d\n
+671 0x00027330 0x00027330 51  52   .rodata ascii %s: ip and cfa unchanged; stopping here (ip=0x%lx)\n
+672 0x00027368 0x00027368 13  14   .rodata ascii returning %d\n
+673 0x00027378 0x00027378 16  17   .rodata ascii mem[%lx] -> %lx\n
+674 0x00027390 0x00027390 24  25   .rodata ascii %s <- %08lx.%08lx.%08lx\n
+675 0x000273b0 0x000273b0 24  25   .rodata ascii %s -> %08lx.%08lx.%08lx\n
+676 0x000273d0 0x000273d0 16  17   .rodata ascii mem[%lx] <- %lx\n
+677 0x000273e8 0x000273e8 10  11   .rodata ascii %s <- %lx\n
+678 0x000273f8 0x000273f8 10  11   .rodata ascii %s -> %lx\n
+679 0x00027408 0x00027408 42  43   .rodata ascii refusing to resume execution at address 0\n
+680 0x00027438 0x00027438 25  26   .rodata ascii copying out cursor state\n
+681 0x00027458 0x00027458 14  15   .rodata ascii copying %s %d\n
+682 0x00027468 0x00027468 64  65   .rodata ascii lookup_symbol called with a buffer too small to hold a name %zu\n
+683 0x000274b0 0x000274b0 44  45   .rodata ascii section table outside of image? (%lu > %lu)\n
+684 0x000274e0 0x000274e0 48  49   .rodata ascii string shdr table outside of image? (%lu > %lu)\n
+685 0x00027518 0x00027518 43  44   .rodata ascii string table outside of image? (%lu > %lu)\n
+686 0x00027548 0x00027548 13  14   .rodata ascii strtab=0x%lx\n
+687 0x00027558 0x00027558 17  18   .rodata ascii symtab=0x%lx[%d]\n
+688 0x00027570 0x00027570 21  22   .rodata ascii 0x%016lx info=0x%02x\n
+689 0x00027588 0x00027588 46  47   .rodata ascii opened file '%s'. Section header at offset %d\n
+690 0x000275b8 0x000275b8 33  34   .rodata ascii loading string table of size %ld\n
+691 0x000275e0 0x000275e0 12  13   .rodata ascii .debug_frame
+692 0x000275f0 0x000275f0 47  48   .rodata ascii read %zd bytes of .debug_frame from offset %ld\n
+693 0x00027620 0x00027620 14  15   .rodata ascii .gnu_debuglink
+694 0x00027630 0x00027630 49  50   .rodata ascii read %zd bytes of .gnu_debuglink from offset %ld\n
+695 0x00027670 0x00027670 8   9    .rodata ascii /.debug/
+696 0x00027680 0x00027680 14  15   .rodata ascii /usr/lib/debug
+697 0x00027690 0x00027690 35  36   .rodata ascii Trying to find .debug_frame for %s\n
+698 0x000276b8 0x000276b8 21  22   .rodata ascii checking %p: %lx-%lx\n
+699 0x000276d0 0x000276d0 46  47   .rodata ascii tried to locate binary for 0x%lx, but no luck\n
+700 0x00027700 0x00027700 27  28   .rodata ascii couldn't load .debug_frame\n
+701 0x00027720 0x00027720 20  21   .rodata ascii loaded .debug_frame\n
+702 0x00027738 0x00027738 25  26   .rodata ascii zero-length .debug_frame\n
+703 0x00027758 0x00027758 29  30   .rodata ascii start_ip = %lx, end_ip = %lx\n
+704 0x00027778 0x00027778 81  82   .rodata ascii found debug_frame table `%s': segbase=0x%lx, len=%lu, gp=0x%lx, table_data=0x%lx\n
+705 0x000277d0 0x000277d0 37  38   .rodata ascii table `%s' has unexpected version %d\n
+706 0x000277f8 0x000277f8 51  52   .rodata ascii table `%s' lacks search table; doing linear search\n
+707 0x00027830 0x00027830 50  51   .rodata ascii table `%s' has encoding 0x%x; doing linear search\n
+708 0x00027868 0x00027868 69  70   .rodata ascii found table `%s': segbase=0x%lx, len=%lu, gp=0x%lx, table_data=0x%lx\n
+709 0x000278b0 0x000278b0 25  26   .rodata ascii e->start_ip_offset = %lx\n
+710 0x000278d0 0x000278d0 63  64   .rodata ascii IP %lx inside range %lx-%lx, but no explicit unwind info found\n
+711 0x00027910 0x00027910 25  26   .rodata ascii ip=0x%lx, start_ip=0x%lx\n
+712 0x00027930 0x00027930 75  76   .rodata ascii e->fde_offset = %lx, segbase = %lx, debug_frame_base = %lx, fde_addr = %lx\n
+713 0x00027980 0x00027980 21  22   .rodata ascii looking for IP=0x%lx\n
+714 0x00027998 0x00027998 19  20   .rodata ascii IP=0x%lx not found\n
+715 0x00027b40 0x00027b40 15  16   .rodata ascii apply_reg_state
+716 0x00027b50 0x00027b50 25  26   .rodata ascii CFA_advance_loc to 0x%lx\n
+717 0x00027b70 0x00027b70 26  27   .rodata ascii CFA_advance_loc1 to 0x%lx\n
+718 0x00027b90 0x00027b90 44  45   .rodata ascii DW_CFA_MIPS_advance_loc8 on non-MIPS target\n
+719 0x00027bc0 0x00027bc0 29  30   .rodata ascii CFA_offset r%lu at cfa+0x%lx\n
+720 0x00027be0 0x00027be0 27  28   .rodata ascii Invalid register number %u\n
+721 0x00027c00 0x00027c00 37  38   .rodata ascii CFA_offset_extended r%lu at cf+0x%lx\n
+722 0x00027c28 0x00027c28 17  18   .rodata ascii CFA_restore r%lu\n
+723 0x00027c40 0x00027c40 54  55   .rodata ascii Invalid register number %u in DW_CFA_restore_extended\n
+724 0x00027c78 0x00027c78 26  27   .rodata ascii CFA_restore_extended r%lu\n
+725 0x00027c98 0x00027c98 21  22   .rodata ascii CFA_set_loc to 0x%lx\n
+726 0x00027cb0 0x00027cb0 26  27   .rodata ascii CFA_register r%lu to r%lu\n
+727 0x00027cd0 0x00027cd0 39  40   .rodata ascii Out of memory in DW_CFA_remember_state\n
+728 0x00027cf8 0x00027cf8 19  20   .rodata ascii CFA_remember_state\n
+729 0x00027d10 0x00027d10 31  32   .rodata ascii register-state stack underflow\n
+730 0x00027d30 0x00027d30 18  19   .rodata ascii CFA_restore_state\n
+731 0x00027d48 0x00027d48 23  24   .rodata ascii CFA_def_cfa r%lu+0x%lx\n
+732 0x00027d60 0x00027d60 25  26   .rodata ascii CFA_def_cfa_offset 0x%lx\n
+733 0x00027d80 0x00027d80 37  38   .rodata ascii CFA_def_cfa_expr @ 0x%lx [%lu bytes]\n
+734 0x00027da8 0x00027da8 40  41   .rodata ascii CFA_expression r%lu @ 0x%lx [%lu bytes]\n
+735 0x00027dd8 0x00027dd8 22  23   .rodata ascii CFA_GNU_args_size %lu\n
+736 0x00027df0 0x00027df0 43  44   .rodata ascii CFA_GNU_negative_offset_extended cfa+0x%lx\n
+737 0x00027e20 0x00027e20 27  28   .rodata ascii Unexpected CFA opcode 0x%x\n
+738 0x00027e40 0x00027e40 26  27   .rodata ascii CFA_advance_loc2 to 0x%lx\n
+739 0x00027e60 0x00027e60 26  27   .rodata ascii CFA_advance_loc4 to 0x%lx\n
+740 0x00027e80 0x00027e80 40  41   .rodata ascii CFA_offset_extended_sf r%lu at cf+0x%lx\n
+741 0x00027eb0 0x00027eb0 19  20   .rodata ascii CFA_undefined r%lu\n
+742 0x00027ec8 0x00027ec8 20  21   .rodata ascii CFA_same_value r%lu\n
+743 0x00027ee0 0x00027ee0 26  27   .rodata ascii CFA_def_cfa_sf r%lu+0x%lx\n
+744 0x00027f00 0x00027f00 26  27   .rodata ascii CFA_def_cfa_register r%lu\n
+745 0x00027f20 0x00027f20 28  29   .rodata ascii CFA_def_cfa_offset_sf 0x%lx\n
+746 0x00027f40 0x00027f40 20  21   .rodata ascii Not yet implemented\n
+747 0x00027f58 0x00027f58 33  34   .rodata ascii Unexpected unwind-info format %d\n
+748 0x00027f80 0x00027f80 15  16   .rodata ascii acquiring lock\n
+749 0x00027f90 0x00027f90 48  49   .rodata ascii unmasking signals/interrupts and releasing lock\n
+750 0x00027fe0 0x00027fe0 32  33   .rodata ascii unexpected encoding format 0x%x\n
+751 0x00028008 0x00028008 33  34   .rodata ascii unexpected application type 0x%x\n
+752 0x00028218 0x00028218 4   5    .rodata ascii fpsr
+753 0x00028220 0x00028220 4   5    .rodata ascii fpcr
+754 0x00028388 0x00028388 8   9    .rodata ascii @@HHPPXX
+755 0x000283f0 0x000283f0 34  35   .rodata ascii hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh`h
+756 0x00028480 0x00028480 27  28   .rodata ascii Unexpected operand type %d\n
+757 0x000284a0 0x000284a0 27  28   .rodata ascii len=%lu, pushing cfa=0x%lx\n
+758 0x000284c0 0x000284c0 11  12   .rodata ascii OP_lit(%d)\n
+759 0x000284d0 0x000284d0 15  16   .rodata ascii Stack overflow\n
+760 0x000284e0 0x000284e0 19  20   .rodata ascii OP_breg(r%d,0x%lx)\n
+761 0x000284f8 0x000284f8 20  21   .rodata ascii OP_bregx(r%d,0x%lx)\n
+762 0x00028510 0x00028510 12  13   .rodata ascii OP_reg(r%d)\n
+763 0x00028520 0x00028520 13  14   .rodata ascii OP_regx(r%d)\n
+764 0x00028530 0x00028530 16  17   .rodata ascii OP_const(0x%lx)\n
+765 0x00028548 0x00028548 16  17   .rodata ascii OP_const1s(%ld)\n
+766 0x00028560 0x00028560 16  17   .rodata ascii OP_const2s(%ld)\n
+767 0x00028578 0x00028578 16  17   .rodata ascii OP_const4s(%ld)\n
+768 0x00028590 0x00028590 9   10   .rodata ascii OP_deref\n
+769 0x000285a0 0x000285a0 16  17   .rodata ascii Stack underflow\n
+770 0x000285b8 0x000285b8 18  19   .rodata ascii OP_deref_size(%d)\n
+771 0x000285d0 0x000285d0 36  37   .rodata ascii Unexpected DW_OP_deref_size size %d\n
+772 0x000285f8 0x000285f8 7   8    .rodata ascii OP_dup\n
+773 0x00028600 0x00028600 8   9    .rodata ascii OP_drop\n
+774 0x00028610 0x00028610 12  13   .rodata ascii OP_pick(%d)\n
+775 0x00028620 0x00028620 18  19   .rodata ascii Out-of-stack pick\n
+776 0x00028638 0x00028638 8   9    .rodata ascii OP_over\n
+777 0x00028648 0x00028648 8   9    .rodata ascii OP_swap\n
+778 0x00028658 0x00028658 7   8    .rodata ascii OP_rot\n
+779 0x00028660 0x00028660 7   8    .rodata ascii OP_abs\n
+780 0x00028668 0x00028668 7   8    .rodata ascii OP_and\n
+781 0x00028670 0x00028670 7   8    .rodata ascii OP_div\n
+782 0x00028678 0x00028678 9   10   .rodata ascii OP_minus\n
+783 0x00028688 0x00028688 7   8    .rodata ascii OP_mod\n
+784 0x00028690 0x00028690 7   8    .rodata ascii OP_mul\n
+785 0x00028698 0x00028698 7   8    .rodata ascii OP_neg\n
+786 0x000286a0 0x000286a0 7   8    .rodata ascii OP_not\n
+787 0x000286a8 0x000286a8 6   7    .rodata ascii OP_or\n
+788 0x000286b0 0x000286b0 8   9    .rodata ascii OP_plus\n
+789 0x000286c0 0x000286c0 20  21   .rodata ascii OP_plus_uconst(%lu)\n
+790 0x000286d8 0x000286d8 7   8    .rodata ascii OP_shl\n
+791 0x000286e0 0x000286e0 7   8    .rodata ascii OP_shr\n
+792 0x000286e8 0x000286e8 8   9    .rodata ascii OP_shra\n
+793 0x000286f8 0x000286f8 7   8    .rodata ascii OP_xor\n
+794 0x00028700 0x00028700 6   7    .rodata ascii OP_le\n
+795 0x00028708 0x00028708 6   7    .rodata ascii OP_ge\n
+796 0x00028710 0x00028710 6   7    .rodata ascii OP_eq\n
+797 0x00028718 0x00028718 6   7    .rodata ascii OP_lt\n
+798 0x00028720 0x00028720 6   7    .rodata ascii OP_gt\n
+799 0x00028728 0x00028728 6   7    .rodata ascii OP_ne\n
+800 0x00028730 0x00028730 12  13   .rodata ascii OP_skip(%d)\n
+801 0x00028740 0x00028740 7   8    .rodata ascii OP_nop\n
+802 0x00028748 0x00028748 23  24   .rodata ascii Unexpected opcode 0x%x\n
+803 0x00028760 0x00028760 20  21   .rodata ascii final value = 0x%lx\n
+804 0x00028788 0x00028788 12  13   .rodata ascii FDE @ 0x%lx\n
+805 0x00028798 0x00028798 31  32   .rodata ascii looking for CIE at address %lx\n
+806 0x000287b8 0x000287b8 21  22   .rodata ascii Unexpected CIE id %x\n
+807 0x000287d0 0x000287d0 23  24   .rodata ascii Unexpected CIE id %llx\n
+808 0x000287e8 0x000287e8 44  45   .rodata ascii Got CIE version %u, expected version 1 or 3\n
+809 0x00028818 0x00028818 36  37   .rodata ascii Unexpected augmentation string `%s'\n
+810 0x00028840 0x00028840 50  51   .rodata ascii CIE parsed OK, augmentation = "%s", handler=0x%lx\n
+811 0x00028878 0x00028878 38  39   .rodata ascii FDE covers IP 0x%lx-0x%lx, LSDA=0x%lx\n
+812 0x000288a0 0x000288a0 36  37   .rodata ascii Found ABI marker = (abi=%u, tag=%u)\n
+813 0x000288c8 0x000288c8 6   7    .rodata ascii /proc/
+814 0x000288d0 0x000288d0 5   6    .rodata ascii /dev/
+815 0x000288d8 0x000288d8 7   8    .rodata ascii ashmem/
+816 0x000288e0 0x000288e0 7   8    .rodata ascii [stack:
+817 0x000288e8 0x000288e8 33  34   .rodata ascii bad register %s [%u] (error: %s)\n
+818 0x00028910 0x00028910 26  27   .rodata ascii looking for dyn_info list\n
+819 0x00028930 0x00028930 27  28   .rodata ascii PT_LOAD section not found.\n
+820 0x00028950 0x00028950 38  39   .rodata ascii DT_PLTGOT not found in dynamic header\n
+821 0x00028978 0x00028978 60  61   .rodata ascii Failed to read dwarf_eh_frame_hdr from in memory elf image.\n
+822 0x000289b8 0x000289b8 32  33   .rodata ascii table has unexpected version %d\n
+823 0x000289e0 0x000289e0 36  37   .rodata ascii Failed to read encoded frame start.\n
+824 0x00028a08 0x00028a08 26  27   .rodata ascii Failed to read fde count.\n
+825 0x00028a28 0x00028a28 35  36   .rodata ascii Unsupported header table format %d\n

@@ -1,0 +1,64 @@
+﻿{
+  "0x3d": [
+    {
+      "goodId": 2444,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 2445,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 2446,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 2449,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 2448,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 2447,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 99,
+      "goodLevel": 0
+    }
+  ],
+  "0x77": [
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 704
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 705
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 706
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 707
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 708
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 709
+    }
+  ]
+}

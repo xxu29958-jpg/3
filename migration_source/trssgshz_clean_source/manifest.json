@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-06-28T02:56:31.258247+00:00",
+  "source": {
+    "decrypted_game_root": "E:\\trssgshz_reverse_repo\\decrypted_full_apk\\assets\\GameResources\\trssgshz",
+    "apktool_game_root": "E:\\trssgshz_reverse_repo\\apktool\\assets\\GameResources\\trssgshz",
+    "note": "No network access is required to reproduce this export."
+  },
+  "outputs": {
+    "canonical": "E:\\trssgshz_reverse_repo\\migration_source\\trssgshz_clean_source",
+    "engine_mirror": "D:\\ccz_tactics_engine\\build\\legacy_exports\\trssgshz_clean_source"
+  },
+  "commerce": {
+    "product_count": 19,
+    "product_ids": [
+      "trssgshz01",
+      "trssgshz02",
+      "trssgshz03",
+      "trssgshz04",
+      "trssgshz05",
+      "trssgshz06",
+      "trssgshz07",
+      "trssgshz08",
+      "trssgshz09",
+      "trssgshz10",
+      "trssgshz11",
+      "trssgshz12",
+      "trssgshz13",
+      "trssgshz14",
+      "trssgshz15",
+      "trssgshz16",
+      "trssgshz17",
+      "trssgshz18",
+      "trssgshz19"
+    ]
+  },
+  "cleanup": {
+    "menu_removed": 12,
+    "menu_removed_names": [
+      "firstpay",
+      "fund",
+      "giftpush",
+      "gonggao",
+      "rank",
+      "return1",
+      "return2",
+      "signactivity",
+      "turn1",
+      "turn2",
+      "youxiang",
+      "yunying"
+    ],
+    "good_charge_visible_ids": [
+      "trssgshz03",
+      "trssgshz04",
+      "trssgshz05",
+      "trssgshz06",
+      "trssgshz19",
+      "trssgshz07",
+      "trssgshz08",
+      "trssgshz09",
+      "trssgshz10",
+      "trssgshz11",
+      "trssgshz12",
+      "trssgshz13",
+      "trssgshz14",
+      "trssgshz15",
+      "trssgshz16",
+      "trssgshz17",
+      "trssgshz18"
+    ],
+    "buy_charge_ids": [
+      "trssgshz01",
+      "trssgshz02"
+    ],
+    "brawl_stages_removed": 110,
+    "brawl_achievement_types_removed": 1,
+    "brawl_achievements_removed": 68,
+    "disabled_json_files": [
+      "assist_trgames.json",
+      "dic_randturn.json",
+      "dic_youmiVideoBonus.json",
+      "dynamic.json",
+      "turn_config.json"
+    ],
+    "migration_shop_product_ids": [
+      "trssgshz01",
+      "trssgshz02",
+      "trssgshz03",
+      "trssgshz04",
+      "trssgshz05",
+      "trssgshz06",
+      "trssgshz07",
+      "trssgshz08",
+      "trssgshz09",
+      "trssgshz10",
+      "trssgshz11",
+      "trssgshz12",
+      "trssgshz13",
+      "trssgshz14",
+      "trssgshz15",
+      "trssgshz16",
+      "trssgshz17",
+      "trssgshz18",
+      "trssgshz19"
+    ]
+  },
+  "heavy_assets": [
+    {
+      "asset_group": "img",
+      "source_path": "E:\\trssgshz_reverse_repo\\decrypted_full_apk\\assets\\GameResources\\trssgshz\\img",
+      "files": 13075,
+      "bytes": 674942399,
+      "megabytes": 643.68,
+      "extensions": {
+        ".bmp": 173,
+        ".jpg": 971,
+        ".png": 11931
+      }
+    },
+    {
+      "asset_group": "Musics",
+      "source_path": "E:\\trssgshz_reverse_repo\\decrypted_full_apk\\assets\\GameResources\\trssgshz\\Musics",
+      "files": 71,
+      "bytes": 191870557,
+      "megabytes": 182.98,
+      "extensions": {
+        ".ini": 1,
+        ".jpg": 4,
+        ".mp3": 66
+      }
+    },
+    {
+      "asset_group": "Sounds",
+      "source_path": "E:\\trssgshz_reverse_repo\\decrypted_full_apk\\assets\\GameResources\\trssgshz\\Sounds",
+      "files": 127,
+      "bytes": 4887486,
+      "megabytes": 4.66,
+      "extensions": {
+        ".mp3": 127
+      }
+    },
+    {
+      "asset_group": "Scenes",
+      "source_path": "E:\\trssgshz_reverse_repo\\decrypted_full_apk\\assets\\GameResources\\trssgshz\\Scenes",
+      "files": 708,
+      "bytes": 41822189,
+      "megabytes": 39.88,
+      "extensions": {
+        ".eex_new": 708
+      }
+    },
+    {
+      "asset_group": "globalres",
+      "source_path": "E:\\trssgshz_reverse_repo\\decrypted_full_apk\\assets\\GameResources\\trssgshz\\globalres",
+      "files": 19,
+      "bytes": 2943070,
+      "megabytes": 2.81,
+      "extensions": {
+        ".jpg": 1,
+        ".png": 18
+      }
+    }
+  ],
+  "audit": {
+    "clean_url_hits": 0,
+    "visible_studio_name_hits": 0,
+    "preserved_product_id_hits": 72,
+    "clean_bgt1_files": 0
+  }
+}

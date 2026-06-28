@@ -1,0 +1,4 @@
+liblog.so
+libc.so
+libm.so
+libdl.so

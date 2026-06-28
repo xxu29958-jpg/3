@@ -1,0 +1,24 @@
+﻿{
+  "0x91": [
+    {
+      "actorId": 3,
+      "type": 0,
+      "level": 89
+    },
+    {
+      "actorId": 5,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 8,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 9,
+      "type": 0,
+      "level": 0
+    }
+  ]
+}

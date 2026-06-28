@@ -1,0 +1,31 @@
+﻿{
+  "0x3b": [
+    {
+      "actorId": 139,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 326,
+      "type": 0,
+      "level": 0
+    }
+  ],
+  "0x3d": [
+    {
+      "goodId": 90,
+      "goodLevel": 3
+    },
+    {
+      "goodId": 91,
+      "goodLevel": 2
+    }
+  ],
+  "0x3a": [
+    {
+      "value": 0,
+      "type": 1,
+      "num": 2000
+    }
+  ]
+}

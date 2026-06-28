@@ -1,0 +1,354 @@
+﻿{
+  "0x3b": [
+    {
+      "actorId": 1,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 2,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 3,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 4,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 5,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 6,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 7,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 8,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 9,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 10,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 11,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 12,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 13,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 14,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 15,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 16,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 17,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 18,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 19,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 20,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 21,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 24,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 27,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 28,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 29,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 30,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 31,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 35,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 36,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 987,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 950,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 949,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 948,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 945,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 946,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 947,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1018,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1016,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1017,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1019,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1020,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1023,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1024,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 960,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 2768,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 2769,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 2770,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 2771,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 2772,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 2773,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 2774,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 2775,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 2776,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 2777,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 2778,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 2779,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 2780,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 2781,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 2782,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 3058,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 3059,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 3060,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 3061,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 3180,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 3607,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 3792,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 338,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 33,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 22,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 23,
+      "type": 255,
+      "level": 0
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+[
+  {
+    "id": 0,
+    "round": 5,
+    "probability": 100,
+    "name": "攻击上升",
+    "info": "攻击力上升15%,持续5回合"
+  },
+  {
+    "id": 1,
+    "round": 5,
+    "probability": 100,
+    "name": "防御上升",
+    "info": "防御力上升15%,持续5回合"
+  },
+  {
+    "id": 2,
+    "round": 5,
+    "probability": 100,
+    "name": "精神上升",
+    "info": "精神力上升15%,持续5回合"
+  },
+  {
+    "id": 3,
+    "round": 5,
+    "probability": 100,
+    "name": "爆发上升",
+    "info": "爆发力上升15%,持续5回合"
+  },
+  {
+    "id": 4,
+    "round": 5,
+    "probability": 100,
+    "name": "士气上升",
+    "info": "士气上升15%,持续5回合"
+  },
+  {
+    "id": 5,
+    "round": 5,
+    "probability": 100,
+    "name": "移动上升",
+    "info": "移动力上升2点，持续5回合"
+  },
+  {
+    "id": 6,
+    "round": 5,
+    "probability": 100,
+    "name": "攻击下降",
+    "info": "攻击力下降15%,持续5回合"
+  },
+  {
+    "id": 7,
+    "round": 5,
+    "probability": 100,
+    "name": "防御下降",
+    "info": "防御力下降15%,持续5回合"
+  },
+  {
+    "id": 8,
+    "round": 5,
+    "probability": 100,
+    "name": "精神下降",
+    "info": "精神力下降15%,持续5回合"
+  },
+  {
+    "id": 9,
+    "round": 5,
+    "probability": 100,
+    "name": "爆发下降",
+    "info": "爆发力上下降15%,持续5回合"
+  },
+  {
+    "id": 10,
+    "round": 5,
+    "probability": 100,
+    "name": "士气下降",
+    "info": "士气下降15%,持续5回合"
+  },
+  {
+    "id": 11,
+    "round": 5,
+    "probability": 100,
+    "name": "移动下降",
+    "info": "移动力下降2点，持续5回合"
+  },
+  {
+    "id": 12,
+    "round": 2,
+    "probability": 100,
+    "name": "混乱",
+    "info": "无法进行任何行动"
+  },
+  {
+    "id": 13,
+    "round": 5,
+    "probability": 100,
+    "name": "中毒",
+    "info": "每回合初损失生命值"
+  },
+  {
+    "id": 14,
+    "round": 3,
+    "probability": 100,
+    "name": "麻痹",
+    "info": "无法进行移动"
+  },
+  {
+    "id": 15,
+    "round": 3,
+    "probability": 100,
+    "name": "禁咒",
+    "info": "无法使用法术"
+  },
+  {
+    "id": 16,
+    "round": 3,
+    "probability": 100,
+    "name": "失明",
+    "info": "无法进行攻击"
+  },
+  {
+    "id": 17,
+    "round": 3,
+    "probability": 100,
+    "name": "昏迷",
+    "info": "无法行动受到伤害后恢复"
+  },
+  {
+    "id": 18,
+    "round": 3,
+    "probability": 100,
+    "name": "虚弱",
+    "info": "受到伤害加深"
+  }
+]

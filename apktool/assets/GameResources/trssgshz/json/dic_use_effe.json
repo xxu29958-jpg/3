@@ -1,0 +1,77 @@
+﻿[
+  {
+    "ueid": 0,
+    "ueLL": "no",
+    "uename": "无特效"
+  },
+  {
+    "ueid": 1,
+    "ueLL": "huifuHP",
+    "uename": "恢复生命(整数)"
+  },
+  {
+    "ueid": 2,
+    "ueLL": "huifuMP",
+    "uename": "恢复法力(整数)"
+  },
+  {
+    "ueid": 3,
+    "ueLL": "jiechuhunluan",
+    "uename": "治疗混乱"
+  },
+  {
+    "ueid": 4,
+    "ueLL": "jiechuzhongdu",
+    "uename": "治疗中毒"
+  },
+  {
+    "ueid": 5,
+    "ueLL": "jiechumabi",
+    "uename": "治疗麻痹"
+  },
+  {
+    "ueid": 6,
+    "ueLL": "jiechujingzhou",
+    "uename": "治疗禁咒"
+  },
+  {
+    "ueid": 7,
+    "ueLL": "jiechusuoyouyichang",
+    "uename": "治疗所有异常"
+  },
+  {
+    "ueid": 8,
+    "ueLL": "wulishangsheng",
+    "uename": "武力上升(整数)"
+  },
+  {
+    "ueid": 9,
+    "ueLL": "zhilishangsheng",
+    "uename": "智力上升(整数)"
+  },
+  {
+    "ueid": 10,
+    "ueLL": "tongshuaishangsheng",
+    "uename": "统帅上升(整数)"
+  },
+  {
+    "ueid": 11,
+    "ueLL": "minjieshangsheng",
+    "uename": "敏捷上升(整数)"
+  },
+  {
+    "ueid": 12,
+    "ueLL": "shiqishangsheng",
+    "uename": "士气上升(整数)"
+  },
+  {
+    "ueid": 13,
+    "ueLL": "dengjishangsheng",
+    "uename": "等级上升"
+  },
+  {
+    "ueid": 14,
+    "ueLL": "bingzhongshangsheng",
+    "uename": "兵种上升"
+  }
+]

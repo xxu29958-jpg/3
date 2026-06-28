@@ -1,0 +1,1412 @@
+[
+  {
+    "seid": 257,
+    "seid_num": 4,
+    "effect_seid": "126&"
+  },
+  {
+    "seid": 258,
+    "seid_num": 4,
+    "effect_seid": "2093&"
+  },
+  {
+    "seid": 259,
+    "seid_num": 4,
+    "effect_seid": "2094&"
+  },
+  {
+    "seid": 260,
+    "seid_num": 4,
+    "effect_seid": "305&"
+  },
+  {
+    "seid": 261,
+    "seid_num": 4,
+    "effect_seid": "139&"
+  },
+  {
+    "seid": 262,
+    "seid_num": 4,
+    "effect_seid": "109&"
+  },
+  {
+    "seid": 263,
+    "seid_num": 4,
+    "effect_seid": "118&"
+  },
+  {
+    "seid": 264,
+    "seid_num": 4,
+    "effect_seid": "80&"
+  },
+  {
+    "seid": 366,
+    "seid_num": 4,
+    "effect_seid": "3646&"
+  },
+  {
+    "seid": 377,
+    "seid_num": 3,
+    "effect_seid": "1175&"
+  },
+  {
+    "seid": 378,
+    "seid_num": 3,
+    "effect_seid": "325&"
+  },
+  {
+    "seid": 383,
+    "seid_num": 3,
+    "effect_seid": "1172&"
+  },
+  {
+    "seid": 445,
+    "seid_num": 2,
+    "effect_seid": "118&"
+  },
+  {
+    "seid": 449,
+    "seid_num": 2,
+    "effect_seid": "436&"
+  },
+  {
+    "seid": 511,
+    "seid_num": 3,
+    "effect_seid": "512&"
+  },
+  {
+    "seid": 521,
+    "seid_num": 4,
+    "effect_seid": "50&"
+  },
+  {
+    "seid": 557,
+    "seid_num": 3,
+    "effect_seid": "1695&"
+  },
+  {
+    "seid": 561,
+    "seid_num": 3,
+    "effect_seid": "379&"
+  },
+  {
+    "seid": 562,
+    "seid_num": 3,
+    "effect_seid": "1173&"
+  },
+  {
+    "seid": 564,
+    "seid_num": 3,
+    "effect_seid": "565&"
+  },
+  {
+    "seid": 566,
+    "seid_num": 3,
+    "effect_seid": "113&"
+  },
+  {
+    "seid": 567,
+    "seid_num": 3,
+    "effect_seid": "119&"
+  },
+  {
+    "seid": 569,
+    "seid_num": 3,
+    "effect_seid": "541&"
+  },
+  {
+    "seid": 572,
+    "seid_num": 3,
+    "effect_seid": "105&"
+  },
+  {
+    "seid": 573,
+    "seid_num": 3,
+    "effect_seid": "836&"
+  },
+  {
+    "seid": 584,
+    "seid_num": 3,
+    "effect_seid": "530&"
+  },
+  {
+    "seid": 587,
+    "seid_num": 4,
+    "effect_seid": "112&"
+  },
+  {
+    "seid": 601,
+    "seid_num": 4,
+    "effect_seid": "186&"
+  },
+  {
+    "seid": 602,
+    "seid_num": 3,
+    "effect_seid": "169&"
+  },
+  {
+    "seid": 646,
+    "seid_num": 3,
+    "effect_seid": "436&"
+  },
+  {
+    "seid": 647,
+    "seid_num": 3,
+    "effect_seid": "1181&"
+  },
+  {
+    "seid": 648,
+    "seid_num": 3,
+    "effect_seid": "1182&"
+  },
+  {
+    "seid": 649,
+    "seid_num": 3,
+    "effect_seid": "832&"
+  },
+  {
+    "seid": 650,
+    "seid_num": 3,
+    "effect_seid": "129&"
+  },
+  {
+    "seid": 651,
+    "seid_num": 3,
+    "effect_seid": "1180&"
+  },
+  {
+    "seid": 662,
+    "seid_num": 3,
+    "effect_seid": "505&"
+  },
+  {
+    "seid": 664,
+    "seid_num": 3,
+    "effect_seid": "663&"
+  },
+  {
+    "seid": 665,
+    "seid_num": 3,
+    "effect_seid": "504&"
+  },
+  {
+    "seid": 753,
+    "seid_num": 4,
+    "effect_seid": "692&"
+  },
+  {
+    "seid": 754,
+    "seid_num": 3,
+    "effect_seid": "726&"
+  },
+  {
+    "seid": 755,
+    "seid_num": 3,
+    "effect_seid": "76&"
+  },
+  {
+    "seid": 756,
+    "seid_num": 4,
+    "effect_seid": "719&"
+  },
+  {
+    "seid": 757,
+    "seid_num": 4,
+    "effect_seid": "728&"
+  },
+  {
+    "seid": 758,
+    "seid_num": 3,
+    "effect_seid": "369&"
+  },
+  {
+    "seid": 759,
+    "seid_num": 3,
+    "effect_seid": "686&"
+  },
+  {
+    "seid": 760,
+    "seid_num": 4,
+    "effect_seid": "722&"
+  },
+  {
+    "seid": 762,
+    "seid_num": 4,
+    "effect_seid": "139&"
+  },
+  {
+    "seid": 763,
+    "seid_num": 3,
+    "effect_seid": "685&"
+  },
+  {
+    "seid": 764,
+    "seid_num": 4,
+    "effect_seid": "683&"
+  },
+  {
+    "seid": 765,
+    "seid_num": 3,
+    "effect_seid": "1179&"
+  },
+  {
+    "seid": 766,
+    "seid_num": 3,
+    "effect_seid": "1852&"
+  },
+  {
+    "seid": 767,
+    "seid_num": 3,
+    "effect_seid": "740&"
+  },
+  {
+    "seid": 768,
+    "seid_num": 4,
+    "effect_seid": "770&"
+  },
+  {
+    "seid": 769,
+    "seid_num": 3,
+    "effect_seid": "2352&"
+  },
+  {
+    "seid": 772,
+    "seid_num": 3,
+    "effect_seid": "761&"
+  },
+  {
+    "seid": 773,
+    "seid_num": 3,
+    "effect_seid": "775&"
+  },
+  {
+    "seid": 774,
+    "seid_num": 3,
+    "effect_seid": "691&"
+  },
+  {
+    "seid": 776,
+    "seid_num": 3,
+    "effect_seid": "1175&"
+  },
+  {
+    "seid": 777,
+    "seid_num": 3,
+    "effect_seid": "697&"
+  },
+  {
+    "seid": 778,
+    "seid_num": 3,
+    "effect_seid": "113&"
+  },
+  {
+    "seid": 779,
+    "seid_num": 3,
+    "effect_seid": "1179&"
+  },
+  {
+    "seid": 833,
+    "seid_num": 3,
+    "effect_seid": "1184&"
+  },
+  {
+    "seid": 834,
+    "seid_num": 3,
+    "effect_seid": "120&"
+  },
+  {
+    "seid": 880,
+    "seid_num": 3,
+    "effect_seid": "506&"
+  },
+  {
+    "seid": 915,
+    "seid_num": 4,
+    "effect_seid": "438&"
+  },
+  {
+    "seid": 944,
+    "seid_num": 4,
+    "effect_seid": "1655&"
+  },
+  {
+    "seid": 957,
+    "seid_num": 4,
+    "effect_seid": "1017&"
+  },
+  {
+    "seid": 987,
+    "seid_num": 4,
+    "effect_seid": "988&"
+  },
+  {
+    "seid": 992,
+    "seid_num": 4,
+    "effect_seid": "696&"
+  },
+  {
+    "seid": 997,
+    "seid_num": 4,
+    "effect_seid": "105&"
+  },
+  {
+    "seid": 1010,
+    "seid_num": 4,
+    "effect_seid": "1011&"
+  },
+  {
+    "seid": 1025,
+    "seid_num": 4,
+    "effect_seid": "672&"
+  },
+  {
+    "seid": 1040,
+    "seid_num": 4,
+    "effect_seid": "1041&"
+  },
+  {
+    "seid": 1051,
+    "seid_num": 3,
+    "effect_seid": "1178&"
+  },
+  {
+    "seid": 1052,
+    "seid_num": 3,
+    "effect_seid": "201&"
+  },
+  {
+    "seid": 1054,
+    "seid_num": 4,
+    "effect_seid": "1055&"
+  },
+  {
+    "seid": 1058,
+    "seid_num": 3,
+    "effect_seid": "1178&"
+  },
+  {
+    "seid": 1059,
+    "seid_num": 3,
+    "effect_seid": "697&"
+  },
+  {
+    "seid": 1060,
+    "seid_num": 4,
+    "effect_seid": "169&"
+  },
+  {
+    "seid": 1111,
+    "seid_num": 3,
+    "effect_seid": "1183&"
+  },
+  {
+    "seid": 1112,
+    "seid_num": 3,
+    "effect_seid": "1113&"
+  },
+  {
+    "seid": 1138,
+    "seid_num": 4,
+    "effect_seid": "1133&"
+  },
+  {
+    "seid": 1153,
+    "seid_num": 4,
+    "effect_seid": "1154&"
+  },
+  {
+    "seid": 1155,
+    "seid_num": 4,
+    "effect_seid": "105&"
+  },
+  {
+    "seid": 1156,
+    "seid_num": 3,
+    "effect_seid": "1158&"
+  },
+  {
+    "seid": 1169,
+    "seid_num": 4,
+    "effect_seid": "126&"
+  },
+  {
+    "seid": 1211,
+    "seid_num": 4,
+    "effect_seid": "129&"
+  },
+  {
+    "seid": 1221,
+    "seid_num": 3,
+    "effect_seid": "191&"
+  },
+  {
+    "seid": 1222,
+    "seid_num": 3,
+    "effect_seid": "184&"
+  },
+  {
+    "seid": 1223,
+    "seid_num": 4,
+    "effect_seid": "232&"
+  },
+  {
+    "seid": 1250,
+    "seid_num": 4,
+    "effect_seid": "1255&"
+  },
+  {
+    "seid": 1251,
+    "seid_num": 4,
+    "effect_seid": "1106&"
+  },
+  {
+    "seid": 1252,
+    "seid_num": 4,
+    "effect_seid": "859&"
+  },
+  {
+    "seid": 1253,
+    "seid_num": 4,
+    "effect_seid": "692&"
+  },
+  {
+    "seid": 1254,
+    "seid_num": 4,
+    "effect_seid": "1249&"
+  },
+  {
+    "seid": 1290,
+    "seid_num": 4,
+    "effect_seid": "129&"
+  },
+  {
+    "seid": 1291,
+    "seid_num": 4,
+    "effect_seid": "126&"
+  },
+  {
+    "seid": 1297,
+    "seid_num": 4,
+    "effect_seid": "105&"
+  },
+  {
+    "seid": 1299,
+    "seid_num": 3,
+    "effect_seid": "1185&"
+  },
+  {
+    "seid": 1300,
+    "seid_num": 3,
+    "effect_seid": "1106&"
+  },
+  {
+    "seid": 1315,
+    "seid_num": 4,
+    "effect_seid": "1316&"
+  },
+  {
+    "seid": 1346,
+    "seid_num": 4,
+    "effect_seid": "1347&"
+  },
+  {
+    "seid": 1364,
+    "seid_num": 4,
+    "effect_seid": "1365&"
+  },
+  {
+    "seid": 1370,
+    "seid_num": 4,
+    "effect_seid": "911&"
+  },
+  {
+    "seid": 1377,
+    "seid_num": 3,
+    "effect_seid": "132&"
+  },
+  {
+    "seid": 1378,
+    "seid_num": 3,
+    "effect_seid": "1379&"
+  },
+  {
+    "seid": 189,
+    "seid_num": 4,
+    "effect_seid": "146&"
+  },
+  {
+    "seid": 1553,
+    "seid_num": 3,
+    "effect_seid": "185&"
+  },
+  {
+    "seid": 1554,
+    "seid_num": 3,
+    "effect_seid": "371&"
+  },
+  {
+    "seid": 1555,
+    "seid_num": 4,
+    "effect_seid": "1563&"
+  },
+  {
+    "seid": 1581,
+    "seid_num": 3,
+    "effect_seid": "1580&"
+  },
+  {
+    "seid": 1582,
+    "seid_num": 3,
+    "effect_seid": "379&"
+  },
+  {
+    "seid": 1583,
+    "seid_num": 4,
+    "effect_seid": "1080&"
+  },
+  {
+    "seid": 1604,
+    "seid_num": 3,
+    "effect_seid": "113&"
+  },
+  {
+    "seid": 1605,
+    "seid_num": 3,
+    "effect_seid": "1607&"
+  },
+  {
+    "seid": 1606,
+    "seid_num": 4,
+    "effect_seid": "436&"
+  },
+  {
+    "seid": 1612,
+    "seid_num": 3,
+    "effect_seid": "2034&"
+  },
+  {
+    "seid": 1613,
+    "seid_num": 3,
+    "effect_seid": "1181&"
+  },
+  {
+    "seid": 1614,
+    "seid_num": 4,
+    "effect_seid": "117&"
+  },
+  {
+    "seid": 1615,
+    "seid_num": 3,
+    "effect_seid": "703&"
+  },
+  {
+    "seid": 1616,
+    "seid_num": 3,
+    "effect_seid": "1183&"
+  },
+  {
+    "seid": 1617,
+    "seid_num": 4,
+    "effect_seid": "1411&"
+  },
+  {
+    "seid": 1650,
+    "seid_num": 4,
+    "effect_seid": "988&"
+  },
+  {
+    "seid": 1661,
+    "seid_num": 3,
+    "effect_seid": "129&"
+  },
+  {
+    "seid": 1662,
+    "seid_num": 3,
+    "effect_seid": "371&"
+  },
+  {
+    "seid": 1663,
+    "seid_num": 4,
+    "effect_seid": "1459&"
+  },
+  {
+    "seid": 1687,
+    "seid_num": 3,
+    "effect_seid": "1160&"
+  },
+  {
+    "seid": 1688,
+    "seid_num": 3,
+    "effect_seid": "371&"
+  },
+  {
+    "seid": 1689,
+    "seid_num": 4,
+    "effect_seid": "1693&"
+  },
+  {
+    "seid": 1755,
+    "seid_num": 4,
+    "effect_seid": "1756&"
+  },
+  {
+    "seid": 1810,
+    "seid_num": 3,
+    "effect_seid": "1180&"
+  },
+  {
+    "seid": 1811,
+    "seid_num": 4,
+    "effect_seid": "1453&"
+  },
+  {
+    "seid": 1845,
+    "seid_num": 4,
+    "effect_seid": "1847&"
+  },
+  {
+    "seid": 1846,
+    "seid_num": 3,
+    "effect_seid": "194&"
+  },
+  {
+    "seid": 1853,
+    "seid_num": 4,
+    "effect_seid": "436&"
+  },
+  {
+    "seid": 1854,
+    "seid_num": 3,
+    "effect_seid": "130&"
+  },
+  {
+    "seid": 1855,
+    "seid_num": 4,
+    "effect_seid": "1411&"
+  },
+  {
+    "seid": 1856,
+    "seid_num": 3,
+    "effect_seid": "253&"
+  },
+  {
+    "seid": 1858,
+    "seid_num": 4,
+    "effect_seid": "1862&"
+  },
+  {
+    "seid": 1859,
+    "seid_num": 3,
+    "effect_seid": "699&"
+  },
+  {
+    "seid": 1863,
+    "seid_num": 4,
+    "effect_seid": "1601&"
+  },
+  {
+    "seid": 1864,
+    "seid_num": 3,
+    "effect_seid": "1865&"
+  },
+  {
+    "seid": 1869,
+    "seid_num": 4,
+    "effect_seid": "858&"
+  },
+  {
+    "seid": 1870,
+    "seid_num": 3,
+    "effect_seid": "112&"
+  },
+  {
+    "seid": 1971,
+    "seid_num": 4,
+    "effect_seid": "1453&"
+  },
+  {
+    "seid": 1990,
+    "seid_num": 4,
+    "effect_seid": "1989&"
+  },
+  {
+    "seid": 1993,
+    "seid_num": 4,
+    "effect_seid": "105&"
+  },
+  {
+    "seid": 1995,
+    "seid_num": 4,
+    "effect_seid": "1996&"
+  },
+  {
+    "seid": 2001,
+    "seid_num": 4,
+    "effect_seid": "2002&"
+  },
+  {
+    "seid": 2010,
+    "seid_num": 4,
+    "effect_seid": "550&"
+  },
+  {
+    "seid": 2013,
+    "seid_num": 4,
+    "effect_seid": "436&"
+  },
+  {
+    "seid": 2017,
+    "seid_num": 4,
+    "effect_seid": "2016&"
+  },
+  {
+    "seid": 2023,
+    "seid_num": 4,
+    "effect_seid": "683&"
+  },
+  {
+    "seid": 2029,
+    "seid_num": 4,
+    "effect_seid": "2027&"
+  },
+  {
+    "seid": 2038,
+    "seid_num": 4,
+    "effect_seid": "129&"
+  },
+  {
+    "seid": 2042,
+    "seid_num": 4,
+    "effect_seid": "692&"
+  },
+  {
+    "seid": 2063,
+    "seid_num": 4,
+    "effect_seid": "2081&"
+  },
+  {
+    "seid": 2065,
+    "seid_num": 4,
+    "effect_seid": "2067&"
+  },
+  {
+    "seid": 2069,
+    "seid_num": 4,
+    "effect_seid": "2070&"
+  },
+  {
+    "seid": 2073,
+    "seid_num": 4,
+    "effect_seid": "1602&"
+  },
+  {
+    "seid": 2074,
+    "seid_num": 4,
+    "effect_seid": "2076&"
+  },
+  {
+    "seid": 2079,
+    "seid_num": 4,
+    "effect_seid": "2080&"
+  },
+  {
+    "seid": 2142,
+    "seid_num": 3,
+    "effect_seid": "2143&"
+  },
+  {
+    "seid": 2182,
+    "seid_num": 4,
+    "effect_seid": "2184&"
+  },
+  {
+    "seid": 2183,
+    "seid_num": 5,
+    "effect_seid": "2186&"
+  },
+  {
+    "seid": 2391,
+    "seid_num": 3,
+    "effect_seid": "2755&"
+  },
+  {
+    "seid": 2392,
+    "seid_num": 5,
+    "effect_seid": "2379&"
+  },
+  {
+    "seid": 2396,
+    "seid_num": 2,
+    "effect_seid": "2370&"
+  },
+  {
+    "seid": 2448,
+    "seid_num": 2,
+    "effect_seid": "598&"
+  },
+  {
+    "seid": 2533,
+    "seid_num": 2,
+    "effect_seid": "2492&"
+  },
+  {
+    "seid": 2534,
+    "seid_num": 2,
+    "effect_seid": "801&"
+  },
+  {
+    "seid": 2561,
+    "seid_num": 4,
+    "effect_seid": "504&208"
+  },
+  {
+    "seid": 2562,
+    "seid_num": 3,
+    "effect_seid": "2563&"
+  },
+  {
+    "seid": 2641,
+    "seid_num": 2,
+    "effect_seid": "2612&"
+  },
+  {
+    "seid": 2642,
+    "seid_num": 2,
+    "effect_seid": "2613&"
+  },
+  {
+    "seid": 2643,
+    "seid_num": 2,
+    "effect_seid": "2614&"
+  },
+  {
+    "seid": 2644,
+    "seid_num": 2,
+    "effect_seid": "2615&"
+  },
+  {
+    "seid": 677,
+    "seid_num": 1,
+    "effect_seid": "2340&2341&2342&2343&2344"
+  },
+  {
+    "seid": 678,
+    "seid_num": 1,
+    "effect_seid": "2345&2346&2347&2348&2349"
+  },
+  {
+    "seid": 1077,
+    "seid_num": 1,
+    "effect_seid": "56&2390"
+  },
+  {
+    "seid": 1082,
+    "seid_num": 1,
+    "effect_seid": "2340&2341&2342&2343&2344&2345&2346&2347&2348&2349"
+  },
+  {
+    "seid": 2355,
+    "seid_num": 1,
+    "effect_seid": "2353&2354&356"
+  },
+  {
+    "seid": 2363,
+    "seid_num": 1,
+    "effect_seid": "2359&2360"
+  },
+  {
+    "seid": 2364,
+    "seid_num": 1,
+    "effect_seid": "2361&2362"
+  },
+  {
+    "seid": 2573,
+    "seid_num": 1,
+    "effect_seid": "2572&1198&1199&1200&1201"
+  },
+  {
+    "seid": 2763,
+    "seid_num": 2,
+    "effect_seid": "2758&"
+  },
+  {
+    "seid": 2764,
+    "seid_num": 2,
+    "effect_seid": "2762&"
+  },
+  {
+    "seid": 2765,
+    "seid_num": 2,
+    "effect_seid": "2759&"
+  },
+  {
+    "seid": 2778,
+    "seid_num": 1,
+    "effect_seid": "2197&795&2779&538"
+  },
+  {
+    "seid": 2795,
+    "seid_num": 4,
+    "effect_seid": "2809&"
+  },
+  {
+    "seid": 2795,
+    "seid_num": 4,
+    "effect_seid": "2809&"
+  },
+  {
+    "seid": 2795,
+    "seid_num": 4,
+    "effect_seid": "2809&"
+  },
+  {
+    "seid": 2938,
+    "seid_num": 4,
+    "effect_seid": "2936&"
+  },
+  {
+    "seid": 2939,
+    "seid_num": 3,
+    "effect_seid": "2937&"
+  },
+  {
+    "seid": 2990,
+    "seid_num": 2,
+    "effect_seid": "2985&"
+  },
+  {
+    "seid": 2991,
+    "seid_num": 2,
+    "effect_seid": "2986&"
+  },
+  {
+    "seid": 2992,
+    "seid_num": 2,
+    "effect_seid": "2987&"
+  },
+  {
+    "seid": 2993,
+    "seid_num": 2,
+    "effect_seid": "2988&"
+  },
+  {
+    "seid": 2999,
+    "seid_num": 2,
+    "effect_seid": "2962&"
+  },
+  {
+    "seid": 3000,
+    "seid_num": 2,
+    "effect_seid": "2966&"
+  },
+  {
+    "seid": 3146,
+    "seid_num": 2,
+    "effect_seid": "3143&"
+  },
+  {
+    "seid": 3146,
+    "seid_num": 3,
+    "effect_seid": "3144&"
+  },
+  {
+    "seid": 3199,
+    "seid_num": 2,
+    "effect_seid": "3191&"
+  },
+  {
+    "seid": 3200,
+    "seid_num": 2,
+    "effect_seid": "3192&"
+  },
+  {
+    "seid": 3201,
+    "seid_num": 2,
+    "effect_seid": "3193&"
+  },
+  {
+    "seid": 3202,
+    "seid_num": 2,
+    "effect_seid": "3194&"
+  },
+  {
+    "seid": 3203,
+    "seid_num": 2,
+    "effect_seid": "3195&"
+  },
+  {
+    "seid": 3204,
+    "seid_num": 2,
+    "effect_seid": "3196&"
+  },
+  {
+    "seid": 3205,
+    "seid_num": 2,
+    "effect_seid": "3197&"
+  },
+  {
+    "seid": 3206,
+    "seid_num": 2,
+    "effect_seid": "3198&"
+  },
+  {
+    "seid": 3214,
+    "seid_num": 5,
+    "effect_seid": "3212&3213"
+  },
+  {
+    "seid": 3218,
+    "seid_num": 2,
+    "effect_seid": "3188&"
+  },
+  {
+    "seid": 3219,
+    "seid_num": 4,
+    "effect_seid": "3211&"
+  },
+  {
+    "seid": 3247,
+    "seid_num": 4,
+    "effect_seid": "247&"
+  },
+  {
+    "seid": 3248,
+    "seid_num": 3,
+    "effect_seid": "126&"
+  },
+  {
+    "seid": 3281,
+    "seid_num": 5,
+    "effect_seid": "3280&"
+  },
+  {
+    "seid": 3367,
+    "seid_num": 2,
+    "effect_seid": "3340&"
+  },
+  {
+    "seid": 3368,
+    "seid_num": 2,
+    "effect_seid": "3341&"
+  },
+  {
+    "seid": 3374,
+    "seid_num": 4,
+    "effect_seid": "3376&"
+  },
+  {
+    "seid": 3377,
+    "seid_num": 4,
+    "effect_seid": "3378&"
+  },
+  {
+    "seid": 3399,
+    "seid_num": 2,
+    "effect_seid": "3280&"
+  },
+  {
+    "seid": 3538,
+    "seid_num": 4,
+    "effect_seid": "1414&"
+  },
+  {
+    "seid": 3539,
+    "seid_num": 4,
+    "effect_seid": "2178&"
+  },
+  {
+    "seid": 3541,
+    "seid_num": 4,
+    "effect_seid": "181&220"
+  },
+  {
+    "seid": 3634,
+    "seid_num": 2,
+    "effect_seid": "3633&"
+  },
+  {
+    "seid": 3672,
+    "seid_num": 3,
+    "effect_seid": "3673&"
+  },
+  {
+    "seid": 3667,
+    "seid_num": 4,
+    "effect_seid": "3666&"
+  },
+  {
+    "seid": 3768,
+    "seid_num": 4,
+    "effect_seid": "3747&"
+  },
+  {
+    "seid": 3769,
+    "seid_num": 4,
+    "effect_seid": "3748&"
+  },
+  {
+    "seid": 3771,
+    "seid_num": 4,
+    "effect_seid": "3762&"
+  },
+  {
+    "seid": 3772,
+    "seid_num": 4,
+    "effect_seid": "3787&"
+  },
+  {
+    "seid": 3773,
+    "seid_num": 4,
+    "effect_seid": "3784&"
+  },
+  {
+    "seid": 3807,
+    "seid_num": 2,
+    "effect_seid": "3805&"
+  },
+  {
+    "seid": 3808,
+    "seid_num": 2,
+    "effect_seid": "3806&"
+  },
+  {
+    "seid": 3816,
+    "seid_num": 2,
+    "effect_seid": "3814&"
+  },
+  {
+    "seid": 3817,
+    "seid_num": 2,
+    "effect_seid": "3815&"
+  },
+  {
+    "seid": 3839,
+    "seid_num": 1,
+    "effect_seid": "3852&"
+  },
+  {
+    "seid": 3921,
+    "seid_num": 2,
+    "effect_seid": "235&"
+  },
+  {
+    "seid": 3922,
+    "seid_num": 2,
+    "effect_seid": "233&"
+  },
+  {
+    "seid": 3926,
+    "seid_num": 4,
+    "effect_seid": "3927&"
+  },
+  {
+    "seid": 3932,
+    "seid_num": 1,
+    "effect_seid": "3942&3943"
+  },
+  {
+    "seid": 3932,
+    "seid_num": 2,
+    "effect_seid": "3931&"
+  },
+  {
+    "seid": 3935,
+    "seid_num": 1,
+    "effect_seid": "3941&3933"
+  },
+  {
+    "seid": 3935,
+    "seid_num": 2,
+    "effect_seid": "3934&"
+  },
+  {
+    "seid": 3945,
+    "seid_num": 3,
+    "effect_seid": "3944&"
+  },
+  {
+    "seid": 3979,
+    "seid_num": 3,
+    "effect_seid": "3981&"
+  },
+  {
+    "seid": 3980,
+    "seid_num": 4,
+    "effect_seid": "129&"
+  },
+  {
+    "seid": 4138,
+    "seid_num": 4,
+    "effect_seid": "1655&"
+  },
+  {
+    "seid": 4139,
+    "seid_num": 3,
+    "effect_seid": "4147&"
+  },
+  {
+    "seid": 4140,
+    "seid_num": 4,
+    "effect_seid": "4148&4149"
+  },
+  {
+    "seid": 4308,
+    "seid_num": 5,
+    "effect_seid": "4305&"
+  },
+  {
+    "seid": 4367,
+    "seid_num": 4,
+    "effect_seid": "4366&"
+  },
+  {
+    "seid": 4368,
+    "seid_num": 3,
+    "effect_seid": "4365&"
+  },
+  {
+    "seid": 4410,
+    "seid_num": 3,
+    "effect_seid": "4408&"
+  },
+  {
+    "seid": 4411,
+    "seid_num": 3,
+    "effect_seid": "4409&"
+  },
+  {
+    "seid": 4470,
+    "seid_num": 2,
+    "effect_seid": "4467&"
+  },
+  {
+    "seid": 4471,
+    "seid_num": 2,
+    "effect_seid": "4468&"
+  },
+  {
+    "seid": 4472,
+    "seid_num": 2,
+    "effect_seid": "4469&"
+  },
+  {
+    "seid": 4473,
+    "seid_num": 1,
+    "effect_seid": "4463&"
+  },
+  {
+    "seid": 4500,
+    "seid_num": 2,
+    "effect_seid": "4501&"
+  },
+  {
+    "seid": 4508,
+    "seid_num": 2,
+    "effect_seid": "4506&"
+  },
+  {
+    "seid": 4509,
+    "seid_num": 2,
+    "effect_seid": "4507&"
+  },
+  {
+    "seid": 4509,
+    "seid_num": 4,
+    "effect_seid": "4515&4516"
+  },
+  {
+    "seid": 4509,
+    "seid_num": 3,
+    "effect_seid": "2937&"
+  },
+  {
+    "seid": 4509,
+    "seid_num": 4,
+    "effect_seid": "4517&"
+  },
+  {
+    "seid": 4550,
+    "seid_num": 2,
+    "effect_seid": "4548&"
+  },
+  {
+    "seid": 4576,
+    "seid_num": 2,
+    "effect_seid": "4560&"
+  },
+  {
+    "seid": 4577,
+    "seid_num": 2,
+    "effect_seid": "4561&"
+  },
+  {
+    "seid": 4578,
+    "seid_num": 2,
+    "effect_seid": "4562&"
+  },
+  {
+    "seid": 4579,
+    "seid_num": 2,
+    "effect_seid": "4563&"
+  },
+  {
+    "seid": 4580,
+    "seid_num": 2,
+    "effect_seid": "4564&"
+  },
+  {
+    "seid": 4581,
+    "seid_num": 2,
+    "effect_seid": "4565&"
+  },
+  {
+    "seid": 4582,
+    "seid_num": 2,
+    "effect_seid": "4566&"
+  },
+  {
+    "seid": 4583,
+    "seid_num": 2,
+    "effect_seid": "4567&"
+  },
+  {
+    "seid": 4584,
+    "seid_num": 2,
+    "effect_seid": "4568&"
+  },
+  {
+    "seid": 4153,
+    "seid_num": 2,
+    "effect_seid": "4594&"
+  },
+  {
+    "seid": 4153,
+    "seid_num": 3,
+    "effect_seid": "4593&"
+  },
+  {
+    "seid": 4595,
+    "seid_num": 2,
+    "effect_seid": "4571&"
+  },
+  {
+    "seid": 4588,
+    "seid_num": 2,
+    "effect_seid": "4575&"
+  },
+  {
+    "seid": 4587,
+    "seid_num": 2,
+    "effect_seid": "4572&"
+  },
+  {
+    "seid": 4586,
+    "seid_num": 2,
+    "effect_seid": "4573&"
+  },
+  {
+    "seid": 4590,
+    "seid_num": 2,
+    "effect_seid": "4574&"
+  }
+]

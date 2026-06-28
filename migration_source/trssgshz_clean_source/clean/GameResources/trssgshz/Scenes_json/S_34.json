@@ -1,0 +1,170 @@
+﻿{
+  "0x77": [
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 101
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 103
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 106
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 104
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 102
+    }
+  ],
+  "0x3d": [
+    {
+      "goodId": 623,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 210,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 168,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 94,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 95,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 97,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 149,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 135,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 104,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 199,
+      "goodLevel": 0
+    }
+  ],
+  "0x3b": [
+    {
+      "actorId": 189,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 445,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 446,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 381,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 382,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 447,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 448,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 427,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 428,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 434,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 435,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 436,
+      "type": 1,
+      "level": 0
+    }
+  ],
+  "0x59": [
+    {
+      "money": 4000,
+      "isEnd": 0,
+      "bonusArr": [
+        {
+          "goodId": 90,
+          "goodLevel": 0
+        },
+        {
+          "goodId": 92,
+          "goodLevel": 0
+        },
+        {
+          "goodId": 98,
+          "goodLevel": 0
+        }
+      ]
+    }
+  ],
+  "0x3a": [
+    {
+      "value": 0,
+      "type": 2,
+      "num": 50000
+    },
+    {
+      "value": 0,
+      "type": 2,
+      "num": 40000
+    },
+    {
+      "value": 0,
+      "type": 2,
+      "num": 45000
+    }
+  ]
+}

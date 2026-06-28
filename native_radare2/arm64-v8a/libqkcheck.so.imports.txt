@@ -1,0 +1,11 @@
+nth vaddr      bind   type lib name
+―――――――――――――――――――――――――――――――――――
+6   0x00000bc0 GLOBAL FUNC     __cxa_finalize
+10  0x00000c00 GLOBAL FUNC     strcat
+12  0x00000c20 GLOBAL FUNC     __stack_chk_fail
+17  0x00000c30 GLOBAL FUNC     strcmp
+18  0x00000c40 GLOBAL FUNC     _Znam
+22  0x00000c70 GLOBAL FUNC     strlen
+28  0x00000c90 GLOBAL FUNC     strcpy
+30  0x00000ca0 GLOBAL FUNC     __cxa_atexit
+31  0x00000cb0 GLOBAL FUNC     _ZdaPv

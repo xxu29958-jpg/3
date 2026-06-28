@@ -1,0 +1,79 @@
+﻿{
+  "0x3b": [
+    {
+      "actorId": 41,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 42,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 43,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 50,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 51,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 49,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 56,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 57,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 69,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 70,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 40,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 60,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 62,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 37,
+      "type": 255,
+      "level": 0
+    }
+  ],
+  "0x6f": [
+    {
+      "goodId": 814
+    }
+  ]
+}

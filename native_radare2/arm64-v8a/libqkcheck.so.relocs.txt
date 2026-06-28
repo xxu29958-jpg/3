@@ -1,0 +1,21 @@
+vaddr      paddr      type   ntype name
+―――――――――――――――――――――――――――――――――――――――
+0x00012d20 0x00002d20 ADD_64 1027   0x00000cc0
+0x00012f68 0x00002f68 SET_64 1026  _ZN7_JNIEnv16CallObjectMethodEP8_jobjectP10_jmethodIDz
+0x00012f70 0x00002f70 SET_64 1026  _ZN7_JNIEnv9NewObjectEP7_jclassP10_jmethodIDz
+0x00012f78 0x00002f78 SET_64 1026  __cxa_finalize
+0x00012f80 0x00002f80 SET_64 1026  _ZN7_JNIEnv22CallStaticObjectMethodEP7_jclassP10_jmethodIDz
+0x00012f88 0x00002f88 SET_64 1026  _ZN7_JNIEnv24CallNonvirtualVoidMethodEP8_jobjectP7_jclassP10_jmethodIDz
+0x00012f90 0x00002f90 SET_64 1026  _Z18getCertificateInfoP7_JNIEnvP8_jobject
+0x00012f98 0x00002f98 SET_64 1026  strcat
+0x00012fa0 0x00002fa0 SET_64 1026  _Z7get_md5P7_JNIEnvPc
+0x00012fa8 0x00002fa8 SET_64 1026  __stack_chk_fail
+0x00012fb0 0x00002fb0 SET_64 1026  strcmp
+0x00012fb8 0x00002fb8 SET_64 1026  _Znam
+0x00012fc0 0x00002fc0 SET_64 1026  _Z18getX509CertificateP7_JNIEnvP8_jobject
+0x00012fc8 0x00002fc8 SET_64 1026  _Z10get_digestP7_JNIEnvP8_jobjectPKc
+0x00012fd0 0x00002fd0 SET_64 1026  strlen
+0x00012fd8 0x00002fd8 SET_64 1026  _ZN7_JNIEnv14CallVoidMethodEP8_jobjectP10_jmethodIDz
+0x00012fe0 0x00002fe0 SET_64 1026  strcpy
+0x00012fe8 0x00002fe8 SET_64 1026  __cxa_atexit
+0x00012ff0 0x00002ff0 SET_64 1026  _ZdaPv

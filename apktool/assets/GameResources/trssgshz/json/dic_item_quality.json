@@ -1,0 +1,38 @@
+[
+    {
+		"quality_id": 1,
+		"name": "一阶",
+		"name_color": "255&255&255",
+		"image_id": 1
+	},
+	{
+		"quality_id": 2,
+		"name": "二阶",
+		"name_color": "255&255&255",
+		"image_id": 2
+	},
+	{
+		"quality_id": 3,
+		"name": "三阶",
+		"name_color": "255&255&255",
+		"image_id": 3
+	},
+	{
+		"quality_id": 4,
+		"name": "四阶",
+		"name_color": "255&255&255",
+		"image_id": 4
+	},
+	{
+		"quality_id": 5,
+		"name": "五阶",
+		"name_color": "255&255&255",
+		"image_id": 5
+	},
+	{
+		"quality_id": 6,
+		"name": "六阶",
+		"name_color": "255&255&255",
+		"image_id": 6
+	}
+]

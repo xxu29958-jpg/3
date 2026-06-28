@@ -1,0 +1,32 @@
+[
+  {
+    "weatherid": 1,
+    "name": "晴",
+    "imgid": 1,
+    "seid": "240&"
+  },
+  {
+    "weatherid": 2,
+    "name": "阴",
+    "imgid": 2,
+    "seid": "239&"
+  },
+  {
+    "weatherid": 3,
+    "name": "雨",
+    "imgid": 3,
+    "seid": "238&"
+  },
+  {
+    "weatherid": 4,
+    "name": "豪雨",
+    "imgid": 4,
+    "seid": "238&"
+  },
+  {
+    "weatherid": 5,
+    "name": "雪",
+    "imgid": 5,
+    "seid": "238&239"
+  }
+]

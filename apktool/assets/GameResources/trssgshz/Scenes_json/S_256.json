@@ -1,0 +1,29 @@
+﻿{
+  "0x3e": [
+    {
+      "actorId": 3121,
+      "weaponGoodId": 326,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 270,
+      "coatGoodLevel": 0,
+      "assitGoodId": 248
+    }
+  ],
+  "0x77": [
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 550
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 548
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 549
+    }
+  ]
+}

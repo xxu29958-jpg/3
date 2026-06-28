@@ -1,0 +1,226 @@
+﻿[
+  {
+    "itid": 0,
+    "itLL": "no",
+    "itname": "第三道具",
+    "itfun": 0,
+    "itpos": 0,
+    "sellid": 0
+  },
+  {
+    "itid": 1,
+    "itLL": "putongjian",
+    "itname": "普通剑 加攻击力",
+    "itfun": 1,
+    "itpos": 1,
+    "sellid": 104
+  },
+  {
+    "itid": 2,
+    "itLL": "teshujian",
+    "itname": "特殊剑 加攻击力",
+    "itfun": 1,
+    "itpos": 1,
+    "sellid": 104
+  },
+  {
+    "itid": 3,
+    "itLL": "putongqiang",
+    "itname": "普通枪 加攻击力",
+    "itfun": 1,
+    "itpos": 1,
+    "sellid": 99
+  },
+  {
+    "itid": 4,
+    "itLL": "teshuqiang",
+    "itname": "特殊枪 加攻击力",
+    "itfun": 1,
+    "itpos": 1,
+    "sellid": 99
+  },
+  {
+    "itid": 5,
+    "itLL": "putonggong",
+    "itname": "普通弓 加攻击力",
+    "itfun": 1,
+    "itpos": 1,
+    "sellid": 103
+  },
+  {
+    "itid": 6,
+    "itLL": "teshugong",
+    "itname": "特殊弓 加攻击力",
+    "itfun": 1,
+    "itpos": 1,
+    "sellid": 103
+  },
+  {
+    "itid": 7,
+    "itLL": "putongdao",
+    "itname": "普通刀 加攻击力",
+    "itfun": 1,
+    "itpos": 1,
+    "sellid": 103
+  },
+  {
+    "itid": 8,
+    "itLL": "teshudao",
+    "itname": "特殊刀 加攻击力",
+    "itfun": 1,
+    "itpos": 1,
+    "sellid": 103
+  },
+  {
+    "itid": 9,
+    "itLL": "putongpaoche",
+    "itname": "普通炮车 加攻击力",
+    "itfun": 1,
+    "itpos": 1,
+    "sellid": 0
+  },
+  {
+    "itid": 10,
+    "itLL": "teshupaoche",
+    "itname": "特殊炮车 加攻击力",
+    "itfun": 1,
+    "itpos": 1,
+    "sellid": 0
+  },
+  {
+    "itid": 11,
+    "itLL": "putonggongnu",
+    "itname": "普通弓弩 加攻击力",
+    "itfun": 1,
+    "itpos": 1,
+    "sellid": 99
+  },
+  {
+    "itid": 12,
+    "itLL": "teshugongnu",
+    "itname": "特殊弓弩 加攻击力",
+    "itfun": 1,
+    "itpos": 1,
+    "sellid": 99
+  },
+  {
+    "itid": 13,
+    "itLL": "putongfutou",
+    "itname": "普通斧头 加攻击力",
+    "itfun": 1,
+    "itpos": 1,
+    "sellid": 0
+  },
+  {
+    "itid": 14,
+    "itLL": "teshufutou",
+    "itname": "特殊斧头 加攻击力",
+    "itfun": 1,
+    "itpos": 1,
+    "sellid": 0
+  },
+  {
+    "itid": 15,
+    "itLL": "putongshan",
+    "itname": "普通扇 加精神力",
+    "itfun": 2,
+    "itpos": 1,
+    "sellid": 100
+  },
+  {
+    "itid": 16,
+    "itLL": "teshushan",
+    "itname": "特殊扇 加精神力",
+    "itfun": 2,
+    "itpos": 1,
+    "sellid": 100
+  },
+  {
+    "itid": 17,
+    "itLL": "putongbaojian",
+    "itname": "普通宝剑 加精神力",
+    "itfun": 2,
+    "itpos": 1,
+    "sellid": 100
+  },
+  {
+    "itid": 18,
+    "itLL": "teshubaojian",
+    "itname": "特殊宝剑 加精神力",
+    "itfun": 2,
+    "itpos": 1,
+    "sellid": 100
+  },
+  {
+    "itid": 19,
+    "itLL": "putongfuchen",
+    "itname": "普通拂尘 加精神力",
+    "itfun": 2,
+    "itpos": 1,
+    "sellid": 0
+  },
+  {
+    "itid": 20,
+    "itLL": "teshufuchen",
+    "itname": "特殊拂尘 加精神力",
+    "itfun": 2,
+    "itpos": 1,
+    "sellid": 0
+  },
+  {
+    "itid": 21,
+    "itLL": "putongkaijia",
+    "itname": "普通铠甲 加防御力",
+    "itfun": 4,
+    "itpos": 2,
+    "sellid": 101
+  },
+  {
+    "itid": 22,
+    "itLL": "teshukaijia",
+    "itname": "特殊铠甲 加防御力",
+    "itfun": 4,
+    "itpos": 2,
+    "sellid": 101
+  },
+  {
+    "itid": 23,
+    "itLL": "putongyifu",
+    "itname": "普通衣服 加防御力",
+    "itfun": 4,
+    "itpos": 2,
+    "sellid": 102
+  },
+  {
+    "itid": 24,
+    "itLL": "teshuyifu",
+    "itname": "特殊衣服 加防御力",
+    "itfun": 4,
+    "itpos": 2,
+    "sellid": 102
+  },
+  {
+    "itid": 25,
+    "itLL": "putongchangpao",
+    "itname": "普通长袍 加防御力",
+    "itfun": 4,
+    "itpos": 2,
+    "sellid": 102
+  },
+  {
+    "itid": 26,
+    "itLL": "teshuchangpao",
+    "itname": "特殊长袍 加防御力",
+    "itfun": 4,
+    "itpos": 2,
+    "sellid": 102
+  },
+  {
+    "itid": 999,
+    "itLL": "xiaohaopin",
+    "itname": "消耗品",
+    "itfun": 0,
+    "itpos": 3,
+    "sellid": 0
+  }
+]

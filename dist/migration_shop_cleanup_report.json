@@ -1,0 +1,51 @@
+{
+  "menu_removed": 0,
+  "menu_removed_names": [],
+  "good_charge_visible_ids": [
+    "trssgshz03",
+    "trssgshz04",
+    "trssgshz05",
+    "trssgshz06",
+    "trssgshz19",
+    "trssgshz07",
+    "trssgshz08",
+    "trssgshz09",
+    "trssgshz10",
+    "trssgshz11",
+    "trssgshz12",
+    "trssgshz13",
+    "trssgshz14",
+    "trssgshz15",
+    "trssgshz16",
+    "trssgshz17",
+    "trssgshz18"
+  ],
+  "buy_charge_ids": [
+    "trssgshz01",
+    "trssgshz02"
+  ],
+  "brawl_stages_removed": 0,
+  "brawl_achievement_types_removed": 0,
+  "brawl_achievements_removed": 0,
+  "migration_shop_product_ids": [
+    "trssgshz01",
+    "trssgshz02",
+    "trssgshz03",
+    "trssgshz04",
+    "trssgshz05",
+    "trssgshz06",
+    "trssgshz07",
+    "trssgshz08",
+    "trssgshz09",
+    "trssgshz10",
+    "trssgshz11",
+    "trssgshz12",
+    "trssgshz13",
+    "trssgshz14",
+    "trssgshz15",
+    "trssgshz16",
+    "trssgshz17",
+    "trssgshz18",
+    "trssgshz19"
+  ]
+}

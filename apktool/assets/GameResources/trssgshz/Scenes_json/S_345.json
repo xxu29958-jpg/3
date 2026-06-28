@@ -1,0 +1,39 @@
+﻿{
+  "0x77": [
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 733
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 734
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 735
+    }
+  ],
+  "0x59": [
+    {
+      "money": 2000,
+      "isEnd": 0,
+      "bonusArr": [
+        {
+          "goodId": 99,
+          "goodLevel": 0
+        },
+        {
+          "goodId": 100,
+          "goodLevel": 0
+        },
+        {
+          "goodId": 101,
+          "goodLevel": 0
+        }
+      ]
+    }
+  ]
+}

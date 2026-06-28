@@ -1,0 +1,71 @@
+<PlistInfoProjectFile>
+  <PropertyGroup Name="AnimationUIEffect" Type="Plist" ID="1f98a2b6-4673-4abf-a79b-5300da23381c" Version="3.10.0.0" />
+  <Content ExportType="Png" SortAlgorithm="MaxRects" PicturePadding="0" AllowRotation="True" AllowAnySize="True" AllowTrim="False" ctype="PlistInfoData">
+    <ImageFiles>
+      <FilePathData Path="AllPic/Effect/blue_1.png" />
+      <FilePathData Path="AllPic/Effect/blue_10.png" />
+      <FilePathData Path="AllPic/Effect/blue_11.png" />
+      <FilePathData Path="AllPic/Effect/blue_12.png" />
+      <FilePathData Path="AllPic/Effect/blue_13.png" />
+      <FilePathData Path="AllPic/Effect/blue_14.png" />
+      <FilePathData Path="AllPic/Effect/blue_15.png" />
+      <FilePathData Path="AllPic/Effect/blue_16.png" />
+      <FilePathData Path="AllPic/Effect/blue_2.png" />
+      <FilePathData Path="AllPic/Effect/blue_3.png" />
+      <FilePathData Path="AllPic/Effect/blue_4.png" />
+      <FilePathData Path="AllPic/Effect/blue_5.png" />
+      <FilePathData Path="AllPic/Effect/blue_6.png" />
+      <FilePathData Path="AllPic/Effect/blue_7.png" />
+      <FilePathData Path="AllPic/Effect/blue_8.png" />
+      <FilePathData Path="AllPic/Effect/blue_9.png" />
+      <FilePathData Path="AllPic/Effect/line_1.png" />
+      <FilePathData Path="AllPic/Effect/line_10.png" />
+      <FilePathData Path="AllPic/Effect/line_11.png" />
+      <FilePathData Path="AllPic/Effect/line_12.png" />
+      <FilePathData Path="AllPic/Effect/line_13.png" />
+      <FilePathData Path="AllPic/Effect/line_14.png" />
+      <FilePathData Path="AllPic/Effect/line_15.png" />
+      <FilePathData Path="AllPic/Effect/line_16.png" />
+      <FilePathData Path="AllPic/Effect/line_17.png" />
+      <FilePathData Path="AllPic/Effect/line_18.png" />
+      <FilePathData Path="AllPic/Effect/line_19.png" />
+      <FilePathData Path="AllPic/Effect/line_2.png" />
+      <FilePathData Path="AllPic/Effect/line_20.png" />
+      <FilePathData Path="AllPic/Effect/line_21.png" />
+      <FilePathData Path="AllPic/Effect/line_22.png" />
+      <FilePathData Path="AllPic/Effect/line_23.png" />
+      <FilePathData Path="AllPic/Effect/line_24.png" />
+      <FilePathData Path="AllPic/Effect/line_25.png" />
+      <FilePathData Path="AllPic/Effect/line_26.png" />
+      <FilePathData Path="AllPic/Effect/line_27.png" />
+      <FilePathData Path="AllPic/Effect/line_28.png" />
+      <FilePathData Path="AllPic/Effect/line_29.png" />
+      <FilePathData Path="AllPic/Effect/line_3.png" />
+      <FilePathData Path="AllPic/Effect/line_30.png" />
+      <FilePathData Path="AllPic/Effect/line_31.png" />
+      <FilePathData Path="AllPic/Effect/line_4.png" />
+      <FilePathData Path="AllPic/Effect/line_5.png" />
+      <FilePathData Path="AllPic/Effect/line_6.png" />
+      <FilePathData Path="AllPic/Effect/line_7.png" />
+      <FilePathData Path="AllPic/Effect/line_8.png" />
+      <FilePathData Path="AllPic/Effect/line_9.png" />
+      <FilePathData Path="AllPic/Effect/yellow_1.png" />
+      <FilePathData Path="AllPic/Effect/yellow_10.png" />
+      <FilePathData Path="AllPic/Effect/yellow_11.png" />
+      <FilePathData Path="AllPic/Effect/yellow_12.png" />
+      <FilePathData Path="AllPic/Effect/yellow_13.png" />
+      <FilePathData Path="AllPic/Effect/yellow_14.png" />
+      <FilePathData Path="AllPic/Effect/yellow_15.png" />
+      <FilePathData Path="AllPic/Effect/yellow_16.png" />
+      <FilePathData Path="AllPic/Effect/yellow_2.png" />
+      <FilePathData Path="AllPic/Effect/yellow_3.png" />
+      <FilePathData Path="AllPic/Effect/yellow_4.png" />
+      <FilePathData Path="AllPic/Effect/yellow_5.png" />
+      <FilePathData Path="AllPic/Effect/yellow_6.png" />
+      <FilePathData Path="AllPic/Effect/yellow_7.png" />
+      <FilePathData Path="AllPic/Effect/yellow_8.png" />
+      <FilePathData Path="AllPic/Effect/yellow_9.png" />
+    </ImageFiles>
+    <MaxSize Width="1024" Height="1024" />
+  </Content>
+</PlistInfoProjectFile>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:paddingBottom="16.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="3.0">
+        <ImageView android:layout_gravity="center" android:id="@id/imageView" android:layout_width="300.0dp" android:layout_height="300.0dp" android:src="@android:color/darker_gray" />
+    </FrameLayout>
+    <LinearLayout android:gravity="bottom" android:orientation="vertical" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:paddingBottom="16.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+        <Button android:id="@id/button" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="选图" />
+        <Button android:id="@id/button2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="确定" />
+    </LinearLayout>
+</LinearLayout>

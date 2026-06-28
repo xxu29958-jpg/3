@@ -1,0 +1,34 @@
+﻿{
+  "0x3b": [
+    {
+      "actorId": 924,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 918,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 919,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 925,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 917,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 926,
+      "type": 255,
+      "level": 0
+    }
+  ]
+}

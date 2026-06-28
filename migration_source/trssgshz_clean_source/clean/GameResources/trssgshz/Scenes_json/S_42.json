@@ -1,0 +1,156 @@
+﻿{
+  "0x77": [
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 101
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 103
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 106
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 104
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 102
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 369
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 210
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 237
+    }
+  ],
+  "0x3b": [
+    {
+      "actorId": 1022,
+      "type": 1,
+      "level": 0
+    }
+  ],
+  "0x6f": [
+    {
+      "goodId": 1906
+    }
+  ],
+  "0x3d": [
+    {
+      "goodId": 95,
+      "goodLevel": 2
+    },
+    {
+      "goodId": 97,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 90,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 200,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 46,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 92,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 83,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 279,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 211,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 103,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 102,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 101,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 99,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 100,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 70,
+      "goodLevel": 0
+    }
+  ],
+  "0x59": [
+    {
+      "money": 5000,
+      "isEnd": 0,
+      "bonusArr": [
+        {
+          "goodId": 89,
+          "goodLevel": 0
+        },
+        {
+          "goodId": 89,
+          "goodLevel": 0
+        },
+        {
+          "goodId": 65536,
+          "goodLevel": 0
+        }
+      ]
+    },
+    {
+      "money": 5000,
+      "isEnd": 0,
+      "bonusArr": [
+        {
+          "goodId": 89,
+          "goodLevel": 0
+        },
+        {
+          "goodId": 89,
+          "goodLevel": 0
+        },
+        {
+          "goodId": 104,
+          "goodLevel": 0
+        }
+      ]
+    }
+  ]
+}

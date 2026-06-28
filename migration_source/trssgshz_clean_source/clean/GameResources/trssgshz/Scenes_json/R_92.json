@@ -1,0 +1,29 @@
+﻿{
+  "0x3b": [
+    {
+      "actorId": 98,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 972,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 971,
+      "type": 255,
+      "level": 0
+    }
+  ],
+  "0x3e": [
+    {
+      "actorId": 98,
+      "weaponGoodId": 37,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 14,
+      "coatGoodLevel": 0,
+      "assitGoodId": 65
+    }
+  ]
+}

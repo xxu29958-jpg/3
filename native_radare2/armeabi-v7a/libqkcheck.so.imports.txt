@@ -1,0 +1,19 @@
+nth vaddr      bind   type   lib name
+―――――――――――――――――――――――――――――――――――――
+1   0x00001310 GLOBAL FUNC       __cxa_finalize
+2   0x00001304 GLOBAL FUNC       __cxa_atexit
+6   0x00001334 GLOBAL FUNC       _Znaj
+7   0x00001340 GLOBAL FUNC       strcpy
+8   0x0000134c GLOBAL FUNC       strcat
+9   0x00001358 GLOBAL FUNC       __aeabi_memcpy
+11  0x00001370 GLOBAL FUNC       _ZdaPv
+12  ---------- GLOBAL FUNC       strlen
+19  0x000013a0 GLOBAL FUNC       __stack_chk_fail
+20  ---------- GLOBAL OBJ        __stack_chk_guard
+23  0x000013b8 GLOBAL FUNC       strcmp
+30  0x00001424 GLOBAL FUNC       abort
+31  0x0000143c GLOBAL FUNC       memcpy
+32  0x000013dc WEAK   FUNC       __gnu_Unwind_Find_exidx
+50  0x0000146c WEAK   NOTYPE     __cxa_begin_cleanup
+51  0x00001478 WEAK   NOTYPE     __cxa_type_match
+53  ---------- WEAK   NOTYPE     __cxa_call_unexpected

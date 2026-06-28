@@ -1,0 +1,627 @@
+[
+  {
+    "bid": 1,
+    "bidpk": 2,
+    "hart": 125
+  },
+  {
+    "bid": 6,
+    "bidpk": 10,
+    "hart": 125
+  },
+  {
+    "bid": 6,
+    "bidpk": 9,
+    "hart": 150
+  },
+  {
+    "bid": 6,
+    "bidpk": 34,
+    "hart": 150
+  },
+  {
+    "bid": 6,
+    "bidpk": 5,
+    "hart": 125
+  },
+  {
+    "bid": 6,
+    "bidpk": 29,
+    "hart": 125
+  },
+  {
+    "bid": 6,
+    "bidpk": 21,
+    "hart": 125
+  },
+  {
+    "bid": 7,
+    "bidpk": 4,
+    "hart": 125
+  },
+  {
+    "bid": 7,
+    "bidpk": 3,
+    "hart": 150
+  },
+  {
+    "bid": 7,
+    "bidpk": 15,
+    "hart": 125
+  },
+  {
+    "bid": 7,
+    "bidpk": 23,
+    "hart": 125
+  },
+  {
+    "bid": 7,
+    "bidpk": 28,
+    "hart": 150
+  },
+  {
+    "bid": 4,
+    "bidpk": 6,
+    "hart": 125
+  },
+  {
+    "bid": 3,
+    "bidpk": 6,
+    "hart": 150
+  },
+  {
+    "bid": 3,
+    "bidpk": 7,
+    "hart": 75
+  },
+  {
+    "bid": 8,
+    "bidpk": 10,
+    "hart": 125
+  },
+  {
+    "bid": 8,
+    "bidpk": 9,
+    "hart": 125
+  },
+  {
+    "bid": 8,
+    "bidpk": 32,
+    "hart": 125
+  },
+  {
+    "bid": 10,
+    "bidpk": 4,
+    "hart": 125
+  },
+  {
+    "bid": 10,
+    "bidpk": 3,
+    "hart": 125
+  },
+  {
+    "bid": 10,
+    "bidpk": 15,
+    "hart": 125
+  },
+  {
+    "bid": 10,
+    "bidpk": 23,
+    "hart": 125
+  },
+  {
+    "bid": 10,
+    "bidpk": 28,
+    "hart": 125
+  },
+  {
+    "bid": 5,
+    "bidpk": 4,
+    "hart": 125
+  },
+  {
+    "bid": 5,
+    "bidpk": 3,
+    "hart": 125
+  },
+  {
+    "bid": 5,
+    "bidpk": 15,
+    "hart": 125
+  },
+  {
+    "bid": 5,
+    "bidpk": 23,
+    "hart": 125
+  },
+  {
+    "bid": 5,
+    "bidpk": 28,
+    "hart": 125
+  },
+  {
+    "bid": 15,
+    "bidpk": 6,
+    "hart": 125
+  },
+  {
+    "bid": 45,
+    "bidpk": 6,
+    "hart": 125
+  },
+  {
+    "bid": 34,
+    "bidpk": 6,
+    "hart": 75
+  },
+  {
+    "bid": 34,
+    "bidpk": 4,
+    "hart": 120
+  },
+  {
+    "bid": 34,
+    "bidpk": 3,
+    "hart": 120
+  },
+  {
+    "bid": 34,
+    "bidpk": 15,
+    "hart": 120
+  },
+  {
+    "bid": 34,
+    "bidpk": 23,
+    "hart": 120
+  },
+  {
+    "bid": 34,
+    "bidpk": 27,
+    "hart": 120
+  },
+  {
+    "bid": 34,
+    "bidpk": 7,
+    "hart": 120
+  },
+  {
+    "bid": 14,
+    "bidpk": 9,
+    "hart": 125
+  },
+  {
+    "bid": 14,
+    "bidpk": 10,
+    "hart": 125
+  },
+  {
+    "bid": 14,
+    "bidpk": 34,
+    "hart": 125
+  },
+  {
+    "bid": 28,
+    "bidpk": 6,
+    "hart": 150
+  },
+  {
+    "bid": 28,
+    "bidpk": 7,
+    "hart": 75
+  },
+  {
+    "bid": 29,
+    "bidpk": 4,
+    "hart": 125
+  },
+  {
+    "bid": 29,
+    "bidpk": 3,
+    "hart": 125
+  },
+  {
+    "bid": 29,
+    "bidpk": 15,
+    "hart": 125
+  },
+  {
+    "bid": 29,
+    "bidpk": 23,
+    "hart": 125
+  },
+  {
+    "bid": 24,
+    "bidpk": 6,
+    "hart": 125
+  },
+  {
+    "bid": 19,
+    "bidpk": 6,
+    "hart": 125
+  },
+  {
+    "bid": 20,
+    "bidpk": 6,
+    "hart": 125
+  },
+  {
+    "bid": 22,
+    "bidpk": 6,
+    "hart": 125
+  },
+  {
+    "bid": 21,
+    "bidpk": 3,
+    "hart": 120
+  },
+  {
+    "bid": 21,
+    "bidpk": 4,
+    "hart": 120
+  },
+  {
+    "bid": 21,
+    "bidpk": 15,
+    "hart": 120
+  },
+  {
+    "bid": 21,
+    "bidpk": 24,
+    "hart": 120
+  },
+  {
+    "bid": 21,
+    "bidpk": 28,
+    "hart": 120
+  },
+  {
+    "bid": 21,
+    "bidpk": 6,
+    "hart": 120
+  },
+  {
+    "bid": 29,
+    "bidpk": 20,
+    "hart": 125
+  },
+  {
+    "bid": 29,
+    "bidpk": 22,
+    "hart": 125
+  },
+  {
+    "bid": 29,
+    "bidpk": 19,
+    "hart": 125
+  },
+  {
+    "bid": 29,
+    "bidpk": 44,
+    "hart": 125
+  },
+  {
+    "bid": 29,
+    "bidpk": 45,
+    "hart": 125
+  },
+  {
+    "bid": 5,
+    "bidpk": 20,
+    "hart": 125
+  },
+  {
+    "bid": 5,
+    "bidpk": 22,
+    "hart": 125
+  },
+  {
+    "bid": 5,
+    "bidpk": 19,
+    "hart": 125
+  },
+  {
+    "bid": 5,
+    "bidpk": 44,
+    "hart": 125
+  },
+  {
+    "bid": 5,
+    "bidpk": 45,
+    "hart": 125
+  },
+  {
+    "bid": 7,
+    "bidpk": 19,
+    "hart": 125
+  },
+  {
+    "bid": 7,
+    "bidpk": 21,
+    "hart": 125
+  },
+  {
+    "bid": 7,
+    "bidpk": 20,
+    "hart": 125
+  },
+  {
+    "bid": 7,
+    "bidpk": 22,
+    "hart": 125
+  },
+  {
+    "bid": 7,
+    "bidpk": 44,
+    "hart": 125
+  },
+  {
+    "bid": 7,
+    "bidpk": 45,
+    "hart": 125
+  },
+  {
+    "bid": 10,
+    "bidpk": 19,
+    "hart": 125
+  },
+  {
+    "bid": 10,
+    "bidpk": 44,
+    "hart": 125
+  },
+  {
+    "bid": 10,
+    "bidpk": 45,
+    "hart": 125
+  },
+  {
+    "bid": 10,
+    "bidpk": 20,
+    "hart": 125
+  },
+  {
+    "bid": 10,
+    "bidpk": 22,
+    "hart": 125
+  },
+  {
+    "bid": 10,
+    "bidpk": 21,
+    "hart": 125
+  },
+  {
+    "bid": 9,
+    "bidpk": 19,
+    "hart": 125
+  },
+  {
+    "bid": 9,
+    "bidpk": 44,
+    "hart": 125
+  },
+  {
+    "bid": 9,
+    "bidpk": 20,
+    "hart": 125
+  },
+  {
+    "bid": 9,
+    "bidpk": 22,
+    "hart": 125
+  },
+  {
+    "bid": 9,
+    "bidpk": 21,
+    "hart": 125
+  },
+  {
+    "bid": 9,
+    "bidpk": 3,
+    "hart": 125
+  },
+  {
+    "bid": 9,
+    "bidpk": 4,
+    "hart": 125
+  },
+  {
+    "bid": 9,
+    "bidpk": 5,
+    "hart": 125
+  },
+  {
+    "bid": 9,
+    "bidpk": 15,
+    "hart": 125
+  },
+  {
+    "bid": 9,
+    "bidpk": 23,
+    "hart": 125
+  },
+  {
+    "bid": 9,
+    "bidpk": 24,
+    "hart": 125
+  },
+  {
+    "bid": 9,
+    "bidpk": 45,
+    "hart": 125
+  },
+  {
+    "bid": 46,
+    "bidpk": 10,
+    "hart": 125
+  },
+  {
+    "bid": 46,
+    "bidpk": 9,
+    "hart": 125
+  },
+  {
+    "bid": 46,
+    "bidpk": 34,
+    "hart": 125
+  },
+  {
+    "bid": 46,
+    "bidpk": 5,
+    "hart": 125
+  },
+  {
+    "bid": 46,
+    "bidpk": 29,
+    "hart": 125
+  },
+  {
+    "bid": 4,
+    "bidpk": 46,
+    "hart": 110
+  },
+  {
+    "bid": 3,
+    "bidpk": 46,
+    "hart": 110
+  },
+  {
+    "bid": 5,
+    "bidpk": 46,
+    "hart": 110
+  },
+  {
+    "bid": 28,
+    "bidpk": 46,
+    "hart": 110
+  },
+  {
+    "bid": 29,
+    "bidpk": 46,
+    "hart": 110
+  },
+  {
+    "bid": 5,
+    "bidpk": 52,
+    "hart": 125
+  },
+  {
+    "bid": 7,
+    "bidpk": 52,
+    "hart": 125
+  },
+  {
+    "bid": 9,
+    "bidpk": 52,
+    "hart": 125
+  },
+  {
+    "bid": 10,
+    "bidpk": 52,
+    "hart": 125
+  },
+  {
+    "bid": 29,
+    "bidpk": 52,
+    "hart": 125
+  },
+  {
+    "bid": 52,
+    "bidpk": 1,
+    "hart": 110
+  },
+  {
+    "bid": 52,
+    "bidpk": 2,
+    "hart": 110
+  },
+  {
+    "bid": 52,
+    "bidpk": 3,
+    "hart": 110
+  },
+  {
+    "bid": 52,
+    "bidpk": 4,
+    "hart": 110
+  },
+  {
+    "bid": 52,
+    "bidpk": 5,
+    "hart": 110
+  },
+  {
+    "bid": 52,
+    "bidpk": 6,
+    "hart": 110
+  },
+  {
+    "bid": 52,
+    "bidpk": 7,
+    "hart": 110
+  },
+  {
+    "bid": 52,
+    "bidpk": 8,
+    "hart": 110
+  },
+  {
+    "bid": 52,
+    "bidpk": 9,
+    "hart": 110
+  },
+  {
+    "bid": 52,
+    "bidpk": 10,
+    "hart": 110
+  },
+  {
+    "bid": 52,
+    "bidpk": 15,
+    "hart": 110
+  },
+  {
+    "bid": 52,
+    "bidpk": 27,
+    "hart": 110
+  },
+  {
+    "bid": 52,
+    "bidpk": 28,
+    "hart": 110
+  },
+  {
+    "bid": 52,
+    "bidpk": 29,
+    "hart": 110
+  },
+  {
+    "bid": 52,
+    "bidpk": 32,
+    "hart": 110
+  },
+  {
+    "bid": 57,
+    "bidpk": 4,
+    "hart": 125
+  },
+  {
+    "bid": 57,
+    "bidpk": 3,
+    "hart": 125
+  },
+  {
+    "bid": 57,
+    "bidpk": 15,
+    "hart": 125
+  },
+  {
+    "bid": 57,
+    "bidpk": 23,
+    "hart": 125
+  },
+  {
+    "bid": 57,
+    "bidpk": 28,
+    "hart": 125
+  }
+]

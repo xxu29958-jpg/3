@@ -1,0 +1,337 @@
+[
+  {
+    "product_id": "trssgshz01",
+    "legacy_charge_id": "trssgshz01",
+    "kind": "unlock_shop",
+    "title": "购买游戏",
+    "legacy_title": "同人圣三国蜀汉传-购买游戏",
+    "price_fen": 1800,
+    "price_yuan": 18.0,
+    "image": "goldmall_pic_yuanbao_3.png",
+    "legacy_ios_product_ids": [],
+    "fulfillment": {
+      "type": "unlock_game"
+    },
+    "source": "trpay.json"
+  },
+  {
+    "product_id": "trssgshz02",
+    "legacy_charge_id": "trssgshz02",
+    "kind": "unlock_shop",
+    "title": "购买关卡锁",
+    "legacy_title": "同人圣三国蜀汉传-购买关卡锁",
+    "price_fen": 1800,
+    "price_yuan": 18.0,
+    "image": "goldmall_pic_yuanbao_3.png",
+    "legacy_ios_product_ids": [
+      "com.bantu.trssgshz.gks"
+    ],
+    "fulfillment": {
+      "type": "unlock_stage_lock"
+    },
+    "source": "trpay.json"
+  },
+  {
+    "product_id": "trssgshz03",
+    "legacy_charge_id": "trssgshz03",
+    "kind": "item_shop",
+    "title": "购买元宝x188",
+    "legacy_title": "同人圣三国蜀汉传-购买元宝x188",
+    "price_fen": 1200,
+    "price_yuan": 12.0,
+    "image": "goldmall_pic_yuanbao_3.png",
+    "legacy_ios_product_ids": [
+      "com.bantu.trssgshz.yb188"
+    ],
+    "fulfillment": {
+      "type": "currency",
+      "currency": "yuanbao",
+      "amount": 188
+    },
+    "source": "trpay.json"
+  },
+  {
+    "product_id": "trssgshz04",
+    "legacy_charge_id": "trssgshz04",
+    "kind": "item_shop",
+    "title": "购买元宝x50",
+    "legacy_title": "同人圣三国蜀汉传-购买元宝x50",
+    "price_fen": 600,
+    "price_yuan": 6.0,
+    "image": "goldmall_pic_yuanbao_1.png",
+    "legacy_ios_product_ids": [
+      "com.bantu.trssgshz.yb50"
+    ],
+    "fulfillment": {
+      "type": "currency",
+      "currency": "yuanbao",
+      "amount": 50
+    },
+    "source": "trpay.json"
+  },
+  {
+    "product_id": "trssgshz05",
+    "legacy_charge_id": "trssgshz05",
+    "kind": "item_shop",
+    "title": "购买元宝x298",
+    "legacy_title": "同人圣三国蜀汉传-购买元宝x298",
+    "price_fen": 3000,
+    "price_yuan": 30.0,
+    "image": "goldmall_pic_yuanbao_2.png",
+    "legacy_ios_product_ids": [
+      "com.bantu.trssgshz.yb298"
+    ],
+    "fulfillment": {
+      "type": "currency",
+      "currency": "yuanbao",
+      "amount": 298
+    },
+    "source": "trpay.json"
+  },
+  {
+    "product_id": "trssgshz06",
+    "legacy_charge_id": "trssgshz06",
+    "kind": "item_shop",
+    "title": "购买元宝x1088",
+    "legacy_title": "同人圣三国蜀汉传-购买元宝x1088",
+    "price_fen": 9800,
+    "price_yuan": 98.0,
+    "image": "goldmall_pic_yuanbao_4.png",
+    "legacy_ios_product_ids": [
+      "com.bantu.trssgshz.yb1088"
+    ],
+    "fulfillment": {
+      "type": "currency",
+      "currency": "yuanbao",
+      "amount": 1088
+    },
+    "source": "trpay.json"
+  },
+  {
+    "product_id": "trssgshz07",
+    "legacy_charge_id": "trssgshz07",
+    "kind": "item_shop",
+    "title": "购买元宝x3988",
+    "legacy_title": "同人圣三国蜀汉传-购买元宝x3988",
+    "price_fen": 32800,
+    "price_yuan": 328.0,
+    "image": "goldmall_pic_yuanbao_6.png",
+    "legacy_ios_product_ids": [
+      "com.bantu.trssgshz.yb3988"
+    ],
+    "fulfillment": {
+      "type": "currency",
+      "currency": "yuanbao",
+      "amount": 3988
+    },
+    "source": "trpay.json"
+  },
+  {
+    "product_id": "trssgshz08",
+    "legacy_charge_id": "trssgshz08",
+    "kind": "item_shop",
+    "title": "购买元宝x8888",
+    "legacy_title": "同人圣三国蜀汉传-购买元宝x8888",
+    "price_fen": 64800,
+    "price_yuan": 648.0,
+    "image": "goldmall_pic_yuanbao_7.png",
+    "legacy_ios_product_ids": [
+      "com.bantu.trssgshz.yb8888"
+    ],
+    "fulfillment": {
+      "type": "currency",
+      "currency": "yuanbao",
+      "amount": 8888
+    },
+    "source": "trpay.json"
+  },
+  {
+    "product_id": "trssgshz09",
+    "legacy_charge_id": "trssgshz09",
+    "kind": "item_shop",
+    "title": "新手果子礼盒",
+    "legacy_title": "新手果子礼盒",
+    "price_fen": 1800,
+    "price_yuan": 18.0,
+    "image": "goldmall_pic_yuanbao_3.png",
+    "legacy_ios_product_ids": [
+      "com.bantu.trssgshz.gks"
+    ],
+    "fulfillment": {
+      "type": "bundle"
+    },
+    "source": "trpay.json"
+  },
+  {
+    "product_id": "trssgshz10",
+    "legacy_charge_id": "trssgshz10",
+    "kind": "item_shop",
+    "title": "新手冲关礼盒",
+    "legacy_title": "新手冲关礼盒",
+    "price_fen": 2800,
+    "price_yuan": 28.0,
+    "image": "goldmall_pic_yuanbao_3.png",
+    "legacy_ios_product_ids": [
+      "com.bantu.trssgshz.gks"
+    ],
+    "fulfillment": {
+      "type": "bundle"
+    },
+    "source": "trpay.json"
+  },
+  {
+    "product_id": "trssgshz11",
+    "legacy_charge_id": "trssgshz11",
+    "kind": "item_shop",
+    "title": "刘备专属套装",
+    "legacy_title": "刘备专属套装",
+    "price_fen": 8800,
+    "price_yuan": 88.0,
+    "image": "goldmall_pic_yuanbao_3.png",
+    "legacy_ios_product_ids": [
+      "com.bantu.trssgshz.gks"
+    ],
+    "fulfillment": {
+      "type": "exclusive_equipment_bundle"
+    },
+    "source": "trpay.json"
+  },
+  {
+    "product_id": "trssgshz12",
+    "legacy_charge_id": "trssgshz12",
+    "kind": "item_shop",
+    "title": "关羽专属套装",
+    "legacy_title": "关羽专属套装",
+    "price_fen": 8800,
+    "price_yuan": 88.0,
+    "image": "goldmall_pic_yuanbao_3.png",
+    "legacy_ios_product_ids": [
+      "com.bantu.trssgshz.gks"
+    ],
+    "fulfillment": {
+      "type": "exclusive_equipment_bundle"
+    },
+    "source": "trpay.json"
+  },
+  {
+    "product_id": "trssgshz13",
+    "legacy_charge_id": "trssgshz13",
+    "kind": "item_shop",
+    "title": "张飞专属套装",
+    "legacy_title": "张飞专属套装",
+    "price_fen": 8800,
+    "price_yuan": 88.0,
+    "image": "goldmall_pic_yuanbao_3.png",
+    "legacy_ios_product_ids": [
+      "com.bantu.trssgshz.gks"
+    ],
+    "fulfillment": {
+      "type": "exclusive_equipment_bundle"
+    },
+    "source": "trpay.json"
+  },
+  {
+    "product_id": "trssgshz14",
+    "legacy_charge_id": "trssgshz14",
+    "kind": "item_shop",
+    "title": "赵云专属套装",
+    "legacy_title": "赵云专属套装",
+    "price_fen": 8800,
+    "price_yuan": 88.0,
+    "image": "goldmall_pic_yuanbao_3.png",
+    "legacy_ios_product_ids": [
+      "com.bantu.trssgshz.gks"
+    ],
+    "fulfillment": {
+      "type": "exclusive_equipment_bundle"
+    },
+    "source": "trpay.json"
+  },
+  {
+    "product_id": "trssgshz15",
+    "legacy_charge_id": "trssgshz15",
+    "kind": "item_shop",
+    "title": "马超专属套装",
+    "legacy_title": "马超专属套装",
+    "price_fen": 8800,
+    "price_yuan": 88.0,
+    "image": "goldmall_pic_yuanbao_3.png",
+    "legacy_ios_product_ids": [
+      "com.bantu.trssgshz.gks"
+    ],
+    "fulfillment": {
+      "type": "exclusive_equipment_bundle"
+    },
+    "source": "trpay.json"
+  },
+  {
+    "product_id": "trssgshz16",
+    "legacy_charge_id": "trssgshz16",
+    "kind": "item_shop",
+    "title": "黄忠专属套装",
+    "legacy_title": "黄忠专属套装",
+    "price_fen": 8800,
+    "price_yuan": 88.0,
+    "image": "goldmall_pic_yuanbao_3.png",
+    "legacy_ios_product_ids": [
+      "com.bantu.trssgshz.gks"
+    ],
+    "fulfillment": {
+      "type": "exclusive_equipment_bundle"
+    },
+    "source": "trpay.json"
+  },
+  {
+    "product_id": "trssgshz17",
+    "legacy_charge_id": "trssgshz17",
+    "kind": "item_shop",
+    "title": "姜维专属套装",
+    "legacy_title": "姜维专属套装",
+    "price_fen": 8800,
+    "price_yuan": 88.0,
+    "image": "goldmall_pic_yuanbao_3.png",
+    "legacy_ios_product_ids": [
+      "com.bantu.trssgshz.gks"
+    ],
+    "fulfillment": {
+      "type": "exclusive_equipment_bundle"
+    },
+    "source": "trpay.json"
+  },
+  {
+    "product_id": "trssgshz18",
+    "legacy_charge_id": "trssgshz18",
+    "kind": "item_shop",
+    "title": "貂蝉专属套装",
+    "legacy_title": "貂蝉专属套装",
+    "price_fen": 8800,
+    "price_yuan": 88.0,
+    "image": "goldmall_pic_yuanbao_3.png",
+    "legacy_ios_product_ids": [
+      "com.bantu.trssgshz.gks"
+    ],
+    "fulfillment": {
+      "type": "exclusive_equipment_bundle"
+    },
+    "source": "trpay.json"
+  },
+  {
+    "product_id": "trssgshz19",
+    "legacy_charge_id": "trssgshz19",
+    "kind": "item_shop",
+    "title": "购买元宝x2288",
+    "legacy_title": "同人圣三国蜀汉传-购买元宝x2288",
+    "price_fen": 19800,
+    "price_yuan": 198.0,
+    "image": "goldmall_pic_yuanbao_5.png",
+    "legacy_ios_product_ids": [
+      "com.bantu.trssgshz.yb2288"
+    ],
+    "fulfillment": {
+      "type": "currency",
+      "currency": "yuanbao",
+      "amount": 2288
+    },
+    "source": "trpay.json"
+  }
+]

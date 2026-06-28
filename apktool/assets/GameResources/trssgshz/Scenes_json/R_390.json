@@ -1,0 +1,187 @@
+﻿{
+  "0x91": [
+    {
+      "actorId": 1,
+      "type": 0,
+      "level": 89
+    },
+    {
+      "actorId": 2,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 3,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 4,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 5,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 6,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 7,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 8,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 9,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 14,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 15,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 16,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 17,
+      "type": 0,
+      "level": 0
+    }
+  ],
+  "0x77": [
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 841
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 842
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 843
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 844
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 845
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 846
+    }
+  ],
+  "0x3d": [
+    {
+      "goodId": 216,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 242,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 227,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 217,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 240,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 205,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 218,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 241,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 228,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 219,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 246,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 267,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 221,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 247,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1291,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 223,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 243,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 229,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 284,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 285,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 286,
+      "goodLevel": 0
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+﻿[
+  {
+    "charge_id": "trssgshz01",
+    "shop_kind": "unlock_shop",
+    "subject": "同人圣三国蜀汉传-购买游戏",
+    "price_fen": 1800,
+    "price_yuan": 18.0,
+    "source": "trpay.json"
+  },
+  {
+    "charge_id": "trssgshz02",
+    "shop_kind": "unlock_shop",
+    "subject": "同人圣三国蜀汉传-购买关卡锁",
+    "price_fen": 1800,
+    "price_yuan": 18.0,
+    "source": "trpay.json"
+  },
+  {
+    "charge_id": "trssgshz03",
+    "shop_kind": "item_shop",
+    "subject": "同人圣三国蜀汉传-购买元宝x188",
+    "price_fen": 1200,
+    "price_yuan": 12.0,
+    "source": "trpay.json"
+  },
+  {
+    "charge_id": "trssgshz04",
+    "shop_kind": "item_shop",
+    "subject": "同人圣三国蜀汉传-购买元宝x50",
+    "price_fen": 600,
+    "price_yuan": 6.0,
+    "source": "trpay.json"
+  },
+  {
+    "charge_id": "trssgshz05",
+    "shop_kind": "item_shop",
+    "subject": "同人圣三国蜀汉传-购买元宝x298",
+    "price_fen": 3000,
+    "price_yuan": 30.0,
+    "source": "trpay.json"
+  },
+  {
+    "charge_id": "trssgshz06",
+    "shop_kind": "item_shop",
+    "subject": "同人圣三国蜀汉传-购买元宝x1088",
+    "price_fen": 9800,
+    "price_yuan": 98.0,
+    "source": "trpay.json"
+  },
+  {
+    "charge_id": "trssgshz07",
+    "shop_kind": "item_shop",
+    "subject": "同人圣三国蜀汉传-购买元宝x3988",
+    "price_fen": 32800,
+    "price_yuan": 328.0,
+    "source": "trpay.json"
+  },
+  {
+    "charge_id": "trssgshz08",
+    "shop_kind": "item_shop",
+    "subject": "同人圣三国蜀汉传-购买元宝x8888",
+    "price_fen": 64800,
+    "price_yuan": 648.0,
+    "source": "trpay.json"
+  },
+  {
+    "charge_id": "trssgshz09",
+    "shop_kind": "item_shop",
+    "subject": "新手果子礼盒",
+    "price_fen": 1800,
+    "price_yuan": 18.0,
+    "source": "trpay.json"
+  },
+  {
+    "charge_id": "trssgshz10",
+    "shop_kind": "item_shop",
+    "subject": "新手冲关礼盒",
+    "price_fen": 2800,
+    "price_yuan": 28.0,
+    "source": "trpay.json"
+  },
+  {
+    "charge_id": "trssgshz11",
+    "shop_kind": "item_shop",
+    "subject": "刘备专属套装",
+    "price_fen": 8800,
+    "price_yuan": 88.0,
+    "source": "trpay.json"
+  },
+  {
+    "charge_id": "trssgshz12",
+    "shop_kind": "item_shop",
+    "subject": "关羽专属套装",
+    "price_fen": 8800,
+    "price_yuan": 88.0,
+    "source": "trpay.json"
+  },
+  {
+    "charge_id": "trssgshz13",
+    "shop_kind": "item_shop",
+    "subject": "张飞专属套装",
+    "price_fen": 8800,
+    "price_yuan": 88.0,
+    "source": "trpay.json"
+  },
+  {
+    "charge_id": "trssgshz14",
+    "shop_kind": "item_shop",
+    "subject": "赵云专属套装",
+    "price_fen": 8800,
+    "price_yuan": 88.0,
+    "source": "trpay.json"
+  },
+  {
+    "charge_id": "trssgshz15",
+    "shop_kind": "item_shop",
+    "subject": "马超专属套装",
+    "price_fen": 8800,
+    "price_yuan": 88.0,
+    "source": "trpay.json"
+  },
+  {
+    "charge_id": "trssgshz16",
+    "shop_kind": "item_shop",
+    "subject": "黄忠专属套装",
+    "price_fen": 8800,
+    "price_yuan": 88.0,
+    "source": "trpay.json"
+  },
+  {
+    "charge_id": "trssgshz17",
+    "shop_kind": "item_shop",
+    "subject": "姜维专属套装",
+    "price_fen": 8800,
+    "price_yuan": 88.0,
+    "source": "trpay.json"
+  },
+  {
+    "charge_id": "trssgshz18",
+    "shop_kind": "item_shop",
+    "subject": "貂蝉专属套装",
+    "price_fen": 8800,
+    "price_yuan": 88.0,
+    "source": "trpay.json"
+  },
+  {
+    "charge_id": "trssgshz19",
+    "shop_kind": "item_shop",
+    "subject": "同人圣三国蜀汉传-购买元宝x2288",
+    "price_fen": 19800,
+    "price_yuan": 198.0,
+    "source": "trpay.json"
+  }
+]

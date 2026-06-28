@@ -1,0 +1,11 @@
+libFairGuard.so
+libc++_shared.so
+libOpenSLES.so
+libGLESv2.so
+liblog.so
+libandroid.so
+libEGL.so
+libdl.so
+libstdc++.so
+libm.so
+libc.so

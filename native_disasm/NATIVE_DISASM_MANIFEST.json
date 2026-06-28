@@ -1,0 +1,559 @@
+{
+  "input_root": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib",
+  "output_root": "E:/trssgshz_reverse_repo/native_disasm",
+  "libraries": [
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/arm64-v8a/libBugly.so",
+      "abi": "arm64-v8a",
+      "machine": "EM_AARCH64",
+      "elf_class": 64,
+      "entry": 24384,
+      "size": 190656,
+      "outputs": {
+        "asm": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libBugly.so.asm",
+        "symbols": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libBugly.so.symbols.csv",
+        "strings": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libBugly.so.strings.txt"
+      },
+      "symbols": 325,
+      "strings": 1243,
+      "scope": "segments",
+      "executable_regions": [
+        {
+          "name": "PT_LOAD[0]",
+          "address": 0,
+          "size": 183312,
+          "instructions": 45828
+        }
+      ],
+      "executable_sections": [],
+      "declared_executable_sections": [
+        {
+          "name": ".plt",
+          "address": 22736,
+          "size": 1648
+        },
+        {
+          "name": ".text",
+          "address": 24384,
+          "size": 115440
+        }
+      ],
+      "total_instructions": 45828,
+      "total_executable_bytes": 183312
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/arm64-v8a/libBugly_Native.so",
+      "abi": "arm64-v8a",
+      "machine": "EM_AARCH64",
+      "elf_class": 64,
+      "entry": 34080,
+      "size": 195200,
+      "outputs": {
+        "asm": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libBugly_Native.so.asm",
+        "symbols": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libBugly_Native.so.symbols.csv",
+        "strings": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libBugly_Native.so.strings.txt"
+      },
+      "symbols": 345,
+      "strings": 1216,
+      "scope": "segments",
+      "executable_regions": [
+        {
+          "name": "PT_LOAD[0]",
+          "address": 0,
+          "size": 186304,
+          "instructions": 46576
+        }
+      ],
+      "executable_sections": [],
+      "declared_executable_sections": [
+        {
+          "name": ".plt",
+          "address": 30496,
+          "size": 3584
+        },
+        {
+          "name": ".text",
+          "address": 34080,
+          "size": 115524
+        }
+      ],
+      "total_instructions": 46576,
+      "total_executable_bytes": 186304
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/arm64-v8a/libc++_shared.so",
+      "abi": "arm64-v8a",
+      "machine": "EM_AARCH64",
+      "elf_class": 64,
+      "entry": 263392,
+      "size": 976832,
+      "outputs": {
+        "asm": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libc++_shared.so.asm",
+        "symbols": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libc++_shared.so.symbols.csv",
+        "strings": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libc++_shared.so.strings.txt"
+      },
+      "symbols": 2363,
+      "strings": 2915,
+      "scope": "segments",
+      "executable_regions": [
+        {
+          "name": "PT_LOAD[0]",
+          "address": 0,
+          "size": 947776,
+          "instructions": 236944
+        }
+      ],
+      "executable_sections": [],
+      "declared_executable_sections": [
+        {
+          "name": ".plt",
+          "address": 255904,
+          "size": 7488
+        },
+        {
+          "name": ".text",
+          "address": 263392,
+          "size": 525048
+        }
+      ],
+      "total_instructions": 236944,
+      "total_executable_bytes": 947776
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/arm64-v8a/libFairGuard.so",
+      "abi": "arm64-v8a",
+      "machine": "EM_AARCH64",
+      "elf_class": 64,
+      "entry": 65024,
+      "size": 5345456,
+      "outputs": {
+        "asm": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libFairGuard.so.asm",
+        "symbols": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libFairGuard.so.symbols.csv",
+        "strings": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libFairGuard.so.strings.txt"
+      },
+      "symbols": 26,
+      "strings": 7833,
+      "scope": "segments",
+      "executable_regions": [
+        {
+          "name": "PT_LOAD[0]",
+          "address": 0,
+          "size": 5313000,
+          "instructions": 1328250
+        }
+      ],
+      "executable_sections": [],
+      "declared_executable_sections": [
+        {
+          "name": ".plt",
+          "address": 5156128,
+          "size": 192
+        },
+        {
+          "name": ".text",
+          "address": 400,
+          "size": 16
+        }
+      ],
+      "total_instructions": 1328250,
+      "total_executable_bytes": 5313000
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/arm64-v8a/libMyGame.so",
+      "abi": "arm64-v8a",
+      "machine": "EM_AARCH64",
+      "elf_class": 64,
+      "entry": 65024,
+      "size": 31756528,
+      "outputs": {
+        "asm": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libMyGame.so.asm",
+        "symbols": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libMyGame.so.symbols.csv",
+        "strings": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libMyGame.so.strings.txt"
+      },
+      "symbols": 119,
+      "strings": 157681,
+      "scope": "segments",
+      "executable_regions": [
+        {
+          "name": "PT_LOAD[0]",
+          "address": 0,
+          "size": 31724008,
+          "instructions": 7931002
+        }
+      ],
+      "executable_sections": [],
+      "declared_executable_sections": [
+        {
+          "name": ".plt",
+          "address": 31567136,
+          "size": 192
+        },
+        {
+          "name": ".text",
+          "address": 456,
+          "size": 16
+        }
+      ],
+      "total_instructions": 7931002,
+      "total_executable_bytes": 31724008
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/arm64-v8a/libNetHTProtect.so",
+      "abi": "arm64-v8a",
+      "machine": "EM_AARCH64",
+      "elf_class": 64,
+      "entry": 279776,
+      "size": 4030928,
+      "outputs": {
+        "asm": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libNetHTProtect.so.asm",
+        "symbols": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libNetHTProtect.so.symbols.csv",
+        "strings": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libNetHTProtect.so.strings.txt"
+      },
+      "symbols": 1837,
+      "strings": 6533,
+      "scope": "segments",
+      "executable_regions": [
+        {
+          "name": "PT_LOAD[0]",
+          "address": 0,
+          "size": 3951564,
+          "instructions": 987891
+        }
+      ],
+      "executable_sections": [],
+      "declared_executable_sections": [
+        {
+          "name": ".plt",
+          "address": 272320,
+          "size": 7440
+        },
+        {
+          "name": ".text",
+          "address": 279776,
+          "size": 2929148
+        }
+      ],
+      "total_instructions": 987891,
+      "total_executable_bytes": 3951564
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/arm64-v8a/libqkcheck.so",
+      "abi": "arm64-v8a",
+      "machine": "EM_AARCH64",
+      "elf_class": 64,
+      "entry": 3264,
+      "size": 14016,
+      "outputs": {
+        "asm": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libqkcheck.so.asm",
+        "symbols": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libqkcheck.so.symbols.csv",
+        "strings": "E:/trssgshz_reverse_repo/native_disasm/arm64-v8a/libqkcheck.so.strings.txt"
+      },
+      "symbols": 29,
+      "strings": 96,
+      "scope": "segments",
+      "executable_regions": [
+        {
+          "name": "PT_LOAD[0]",
+          "address": 0,
+          "size": 8824,
+          "instructions": 2206
+        }
+      ],
+      "executable_sections": [],
+      "declared_executable_sections": [
+        {
+          "name": ".plt",
+          "address": 2944,
+          "size": 320
+        },
+        {
+          "name": ".text",
+          "address": 3264,
+          "size": 4040
+        }
+      ],
+      "total_instructions": 2206,
+      "total_executable_bytes": 8824
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/armeabi-v7a/libBugly.so",
+      "abi": "armeabi-v7a",
+      "machine": "EM_ARM",
+      "elf_class": 32,
+      "entry": 0,
+      "size": 165628,
+      "outputs": {
+        "asm": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libBugly.so.asm",
+        "symbols": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libBugly.so.symbols.csv",
+        "strings": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libBugly.so.strings.txt"
+      },
+      "symbols": 384,
+      "strings": 2019,
+      "scope": "segments",
+      "executable_regions": [
+        {
+          "name": "PT_LOAD[2]",
+          "address": 0,
+          "size": 158779,
+          "instructions": 75550
+        }
+      ],
+      "executable_sections": [],
+      "declared_executable_sections": [
+        {
+          "name": ".plt",
+          "address": 19292,
+          "size": 1244
+        },
+        {
+          "name": ".text",
+          "address": 20536,
+          "size": 110440
+        }
+      ],
+      "total_instructions": 75550,
+      "total_executable_bytes": 158779
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/armeabi-v7a/libBugly_Native.so",
+      "abi": "armeabi-v7a",
+      "machine": "EM_ARM",
+      "elf_class": 32,
+      "entry": 0,
+      "size": 182320,
+      "outputs": {
+        "asm": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libBugly_Native.so.asm",
+        "symbols": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libBugly_Native.so.symbols.csv",
+        "strings": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libBugly_Native.so.strings.txt"
+      },
+      "symbols": 401,
+      "strings": 2230,
+      "scope": "segments",
+      "executable_regions": [
+        {
+          "name": "PT_LOAD[1]",
+          "address": 0,
+          "size": 176916,
+          "instructions": 84051
+        }
+      ],
+      "executable_sections": [],
+      "declared_executable_sections": [
+        {
+          "name": ".plt",
+          "address": 24508,
+          "size": 3488
+        },
+        {
+          "name": ".text",
+          "address": 27996,
+          "size": 117220
+        }
+      ],
+      "total_instructions": 84051,
+      "total_executable_bytes": 176916
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/armeabi-v7a/libc++_shared.so",
+      "abi": "armeabi-v7a",
+      "machine": "EM_ARM",
+      "elf_class": 32,
+      "entry": 0,
+      "size": 661056,
+      "outputs": {
+        "asm": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libc++_shared.so.asm",
+        "symbols": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libc++_shared.so.symbols.csv",
+        "strings": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libc++_shared.so.strings.txt"
+      },
+      "symbols": 2394,
+      "strings": 5045,
+      "scope": "segments",
+      "executable_regions": [
+        {
+          "name": "PT_LOAD[1]",
+          "address": 0,
+          "size": 640898,
+          "instructions": 280380
+        }
+      ],
+      "executable_sections": [],
+      "declared_executable_sections": [
+        {
+          "name": ".plt",
+          "address": 202144,
+          "size": 12704
+        },
+        {
+          "name": ".text",
+          "address": 214848,
+          "size": 333424
+        }
+      ],
+      "total_instructions": 280380,
+      "total_executable_bytes": 640898
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/armeabi-v7a/libFairGuard.so",
+      "abi": "armeabi-v7a",
+      "machine": "EM_ARM",
+      "elf_class": 32,
+      "entry": 0,
+      "size": 2866672,
+      "outputs": {
+        "asm": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libFairGuard.so.asm",
+        "symbols": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libFairGuard.so.symbols.csv",
+        "strings": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libFairGuard.so.strings.txt"
+      },
+      "symbols": 12,
+      "strings": 6942,
+      "scope": "segments",
+      "executable_regions": [
+        {
+          "name": "PT_LOAD[2]",
+          "address": 0,
+          "size": 2831728,
+          "instructions": 1361041
+        }
+      ],
+      "executable_sections": [],
+      "declared_executable_sections": [
+        {
+          "name": ".plt",
+          "address": 2771180,
+          "size": 200
+        },
+        {
+          "name": ".text",
+          "address": 340,
+          "size": 16
+        }
+      ],
+      "total_instructions": 1361041,
+      "total_executable_bytes": 2831728
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/armeabi-v7a/libMyGame.so",
+      "abi": "armeabi-v7a",
+      "machine": "EM_ARM",
+      "elf_class": 32,
+      "entry": 0,
+      "size": 21958200,
+      "outputs": {
+        "asm": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libMyGame.so.asm",
+        "symbols": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libMyGame.so.symbols.csv",
+        "strings": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libMyGame.so.strings.txt"
+      },
+      "symbols": 59,
+      "strings": 145395,
+      "scope": "segments",
+      "executable_regions": [
+        {
+          "name": "PT_LOAD[2]",
+          "address": 0,
+          "size": 21923184,
+          "instructions": 10466763
+        }
+      ],
+      "executable_sections": [],
+      "declared_executable_sections": [
+        {
+          "name": ".plt",
+          "address": 21862636,
+          "size": 200
+        },
+        {
+          "name": ".text",
+          "address": 372,
+          "size": 16
+        }
+      ],
+      "total_instructions": 10466763,
+      "total_executable_bytes": 21923184
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/armeabi-v7a/libNetHTProtect.so",
+      "abi": "armeabi-v7a",
+      "machine": "EM_ARM",
+      "elf_class": 32,
+      "entry": 0,
+      "size": 2683712,
+      "outputs": {
+        "asm": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libNetHTProtect.so.asm",
+        "symbols": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libNetHTProtect.so.symbols.csv",
+        "strings": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libNetHTProtect.so.strings.txt"
+      },
+      "symbols": 1850,
+      "strings": 16671,
+      "scope": "segments",
+      "executable_regions": [
+        {
+          "name": "PT_LOAD[1]",
+          "address": 0,
+          "size": 2633484,
+          "instructions": 1043993
+        }
+      ],
+      "executable_sections": [],
+      "declared_executable_sections": [
+        {
+          "name": ".plt",
+          "address": 183636,
+          "size": 11432
+        },
+        {
+          "name": ".text",
+          "address": 195072,
+          "size": 1998668
+        }
+      ],
+      "total_instructions": 1043993,
+      "total_executable_bytes": 2633484
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/armeabi-v7a/libqkcheck.so",
+      "abi": "armeabi-v7a",
+      "machine": "EM_ARM",
+      "elf_class": 32,
+      "entry": 0,
+      "size": 17888,
+      "outputs": {
+        "asm": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libqkcheck.so.asm",
+        "symbols": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libqkcheck.so.symbols.csv",
+        "strings": "E:/trssgshz_reverse_repo/native_disasm/armeabi-v7a/libqkcheck.so.strings.txt"
+      },
+      "symbols": 75,
+      "strings": 249,
+      "scope": "segments",
+      "executable_regions": [
+        {
+          "name": "PT_LOAD[1]",
+          "address": 0,
+          "size": 14494,
+          "instructions": 6849
+        }
+      ],
+      "executable_sections": [],
+      "declared_executable_sections": [
+        {
+          "name": ".plt",
+          "address": 4848,
+          "size": 536
+        },
+        {
+          "name": ".text",
+          "address": 5384,
+          "size": 8120
+        }
+      ],
+      "total_instructions": 6849,
+      "total_executable_bytes": 14494
+    }
+  ],
+  "failures": [],
+  "scope": "segments",
+  "arm_default": "thumb",
+  "library_count": 14,
+  "failure_count": 0,
+  "total_instructions": 23897324,
+  "total_executable_bytes": 70694271
+}

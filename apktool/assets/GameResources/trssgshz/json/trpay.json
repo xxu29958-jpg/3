@@ -1,0 +1,339 @@
+﻿[
+	{
+		"charge_id": "trssgshz01",
+		"subject": "同人圣三国蜀汉传-购买游戏",
+		"body": "",
+		"price": 1800,
+		"img": "goldmall_pic_yuanbao_3.png",
+		"channel": [{
+			"channel_id": 1,
+			"discount": 100
+		}, {
+			"channel_id": 2,
+			"discount": 100
+		}]
+	},
+		{
+		"charge_id": "trssgshz02",
+		"subject": "同人圣三国蜀汉传-购买关卡锁",
+		"body": "",
+		"price": 1800,
+		"img": "goldmall_pic_yuanbao_3.png",
+		"channel": [{
+			"channel_id": 1,
+			"discount": 100
+		}, {
+			"channel_id": 8,
+			"ios_productID":"com.bantu.trssgshz.gks",
+			"discount": 100
+		}]
+	},
+		{
+		"charge_id": "trssgshz03",
+		"subject": "同人圣三国蜀汉传-购买元宝x188",
+		"body": "",
+		"price": 1200,
+		"img": "goldmall_pic_yuanbao_3.png",
+		"channel": [{
+			"channel_id": 1,
+			"discount": 100
+		}, {
+			"channel_id": 2,
+			"discount": 100
+		},{
+			"channel_id": 8,
+			"ios_productID":"com.bantu.trssgshz.yb188",
+			"discount": 100
+		}]
+	},
+		{
+		"charge_id": "trssgshz04",
+		"subject": "同人圣三国蜀汉传-购买元宝x50",
+		"body": "",
+		"price": 600,
+		"img": "goldmall_pic_yuanbao_1.png",
+		"channel": [{
+			"channel_id": 1,
+			"discount": 100
+		}, {
+			"channel_id": 2,
+			"discount": 100
+		}, {
+			"channel_id": 8,
+			"ios_productID":"com.bantu.trssgshz.yb50",
+			"discount": 100
+		}]
+	},
+		{
+		"charge_id": "trssgshz05",
+		"subject": "同人圣三国蜀汉传-购买元宝x298",
+		"body": "",
+		"price": 3000,
+		"img": "goldmall_pic_yuanbao_2.png",
+		"channel": [{
+			"channel_id": 1,
+			"discount": 100
+		}, {
+			"channel_id": 2,
+			"discount": 100
+		},{
+			"channel_id": 8,
+			"ios_productID":"com.bantu.trssgshz.yb298",
+			"discount": 100
+		}]
+	},
+		{
+		"charge_id": "trssgshz06",
+		"subject": "同人圣三国蜀汉传-购买元宝x1088",
+		"body": "",
+		"price": 9800,
+		"img": "goldmall_pic_yuanbao_4.png",
+		"channel": [{
+			"channel_id": 1,
+			"discount": 100
+		}, {
+			"channel_id": 2,
+			"discount": 100
+		},{
+			"channel_id": 8,
+			"ios_productID":"com.bantu.trssgshz.yb1088",
+			"discount": 100
+		}]
+	},
+		{
+		"charge_id": "trssgshz07",
+		"subject": "同人圣三国蜀汉传-购买元宝x3988",
+		"body": "",
+		"price": 32800,
+		"img": "goldmall_pic_yuanbao_6.png",
+		"channel": [{
+			"channel_id": 1,
+			"discount": 100
+		}, {
+			"channel_id": 2,
+			"discount": 100
+		},{
+			"channel_id": 8,
+			"ios_productID":"com.bantu.trssgshz.yb3988",
+			"discount": 100
+		}]
+	},
+	
+				{
+		"charge_id": "trssgshz08",
+		"subject": "同人圣三国蜀汉传-购买元宝x8888",
+		"body": "",
+		"price": 64800,
+		"img": "goldmall_pic_yuanbao_7.png",
+		"channel": [{
+			"channel_id": 1,
+			"discount": 100
+		}, {
+			"channel_id": 2,
+			"discount": 100
+		}, {
+			"channel_id": 8,
+			"ios_productID":"com.bantu.trssgshz.yb8888",
+			"discount": 100
+		}]
+	},
+		{
+		"charge_id": "trssgshz09",
+		"subject": "新手果子礼盒",
+		"body": "",
+		"price": 1800,
+		"img": "goldmall_pic_yuanbao_3.png",
+		"channel": [{
+			"channel_id": 1,
+			"discount": 100
+		}, {
+			"channel_id": 2,
+			"discount": 100
+		}, {
+			"channel_id": 8,
+			"ios_productID":"com.bantu.trssgshz.gks",
+			"discount": 100
+		}]
+	},
+		{
+		"charge_id": "trssgshz10",
+		"subject": "新手冲关礼盒",
+		"body": "",
+		"price": 2800,
+		"img": "goldmall_pic_yuanbao_3.png",
+		"channel": [{
+			"channel_id": 1,
+			"discount": 100
+		}, {
+			"channel_id": 2,
+			"discount": 100
+		}, {
+			"channel_id": 8,
+			"ios_productID":"com.bantu.trssgshz.gks",
+			"discount": 100
+		}]
+	},
+		{
+		"charge_id": "trssgshz11",
+		"subject": "刘备专属套装",
+		"body": "",
+		"price": 8800,
+		"img": "goldmall_pic_yuanbao_3.png",
+		"channel": [{
+			"channel_id": 1,
+			"discount": 100
+		}, {
+			"channel_id": 2,
+			"discount": 100
+		}, {
+			"channel_id": 8,
+			"ios_productID":"com.bantu.trssgshz.gks",
+			"discount": 100
+		}]
+	},
+		{
+		"charge_id": "trssgshz12",
+		"subject": "关羽专属套装",
+		"body": "",
+		"price": 8800,
+		"img": "goldmall_pic_yuanbao_3.png",
+		"channel": [{
+			"channel_id": 1,
+			"discount": 100
+		}, {
+			"channel_id": 2,
+			"discount": 100
+		}, {
+			"channel_id": 8,
+			"ios_productID":"com.bantu.trssgshz.gks",
+			"discount": 100
+		}]
+	},
+		{
+		"charge_id": "trssgshz13",
+		"subject": "张飞专属套装",
+		"body": "",
+		"price": 8800,
+		"img": "goldmall_pic_yuanbao_3.png",
+		"channel": [{
+			"channel_id": 1,
+			"discount": 100
+		}, {
+			"channel_id": 2,
+			"discount": 100
+		}, {
+			"channel_id": 8,
+			"ios_productID":"com.bantu.trssgshz.gks",
+			"discount": 100
+		}]
+	},
+		{
+		"charge_id": "trssgshz14",
+		"subject": "赵云专属套装",
+		"body": "",
+		"price": 8800,
+		"img": "goldmall_pic_yuanbao_3.png",
+		"channel": [{
+			"channel_id": 1,
+			"discount": 100
+		}, {
+			"channel_id": 2,
+			"discount": 100
+		}, {
+			"channel_id": 8,
+			"ios_productID":"com.bantu.trssgshz.gks",
+			"discount": 100
+		}]
+	},
+		{
+		"charge_id": "trssgshz15",
+		"subject": "马超专属套装",
+		"body": "",
+		"price": 8800,
+		"img": "goldmall_pic_yuanbao_3.png",
+		"channel": [{
+			"channel_id": 1,
+			"discount": 100
+		}, {
+			"channel_id": 2,
+			"discount": 100
+		}, {
+			"channel_id": 8,
+			"ios_productID":"com.bantu.trssgshz.gks",
+			"discount": 100
+		}]
+	},
+		{
+		"charge_id": "trssgshz16",
+		"subject": "黄忠专属套装",
+		"body": "",
+		"price": 8800,
+		"img": "goldmall_pic_yuanbao_3.png",
+		"channel": [{
+			"channel_id": 1,
+			"discount": 100
+		}, {
+			"channel_id": 2,
+			"discount": 100
+		}, {
+			"channel_id": 8,
+			"ios_productID":"com.bantu.trssgshz.gks",
+			"discount": 100
+		}]
+	},
+		{
+		"charge_id": "trssgshz17",
+		"subject": "姜维专属套装",
+		"body": "",
+		"price": 8800,
+		"img": "goldmall_pic_yuanbao_3.png",
+		"channel": [{
+			"channel_id": 1,
+			"discount": 100
+		}, {
+			"channel_id": 2,
+			"discount": 100
+		}, {
+			"channel_id": 8,
+			"ios_productID":"com.bantu.trssgshz.gks",
+			"discount": 100
+		}]
+	},
+		{
+		"charge_id": "trssgshz18",
+		"subject": "貂蝉专属套装",
+		"body": "",
+		"price": 8800,
+		"img": "goldmall_pic_yuanbao_3.png",
+		"channel": [{
+			"channel_id": 1,
+			"discount": 100
+		}, {
+			"channel_id": 2,
+			"discount": 100
+		}, {
+			"channel_id": 8,
+			"ios_productID":"com.bantu.trssgshz.gks",
+			"discount": 100
+		}]
+	},
+	
+				{
+		"charge_id": "trssgshz19",
+		"subject": "同人圣三国蜀汉传-购买元宝x2288",
+		"body": "",
+		"price": 19800,
+		"img": "goldmall_pic_yuanbao_5.png",
+		"channel": [{
+			"channel_id": 1,
+			"discount": 100
+		}, {
+			"channel_id": 2,
+			"discount": 100
+		}, {
+			"channel_id": 8,
+			"ios_productID":"com.bantu.trssgshz.yb2288",
+			"discount": 100
+		}]
+	}					
+]

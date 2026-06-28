@@ -1,0 +1,36 @@
+﻿{
+  "0x77": [
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 662
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 663
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 664
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 665
+    }
+  ],
+  "0x3b": [
+    {
+      "actorId": 1,
+      "type": 0,
+      "level": 89
+    },
+    {
+      "actorId": 2,
+      "type": 0,
+      "level": 89
+    }
+  ]
+}

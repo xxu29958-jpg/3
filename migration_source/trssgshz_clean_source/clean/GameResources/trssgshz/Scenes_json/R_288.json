@@ -1,0 +1,68 @@
+﻿{
+  "0x3b": [
+    {
+      "actorId": 1,
+      "type": 0,
+      "level": 89
+    },
+    {
+      "actorId": 2,
+      "type": 0,
+      "level": 89
+    },
+    {
+      "actorId": 3,
+      "type": 0,
+      "level": 89
+    },
+    {
+      "actorId": 5,
+      "type": 0,
+      "level": 89
+    },
+    {
+      "actorId": 6,
+      "type": 0,
+      "level": 89
+    },
+    {
+      "actorId": 8,
+      "type": 0,
+      "level": 89
+    },
+    {
+      "actorId": 4,
+      "type": 0,
+      "level": 89
+    },
+    {
+      "actorId": 7,
+      "type": 0,
+      "level": 89
+    },
+    {
+      "actorId": 21,
+      "type": 0,
+      "level": 89
+    },
+    {
+      "actorId": 29,
+      "type": 0,
+      "level": 89
+    }
+  ],
+  "0x3d": [
+    {
+      "goodId": 90,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 112,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 114,
+      "goodLevel": 0
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+version: 3.0.2
+apkFileName: 同人圣三国蜀汉传.apk (1).1
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 24
+  targetSdkVersion: 31
+versionInfo:
+  versionCode: 5212
+  versionName: 100.21.2
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- jpg
+- mp3
+- png

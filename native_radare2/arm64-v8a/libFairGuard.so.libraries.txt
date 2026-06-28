@@ -1,0 +1,6 @@
+liblog.so
+libdl.so
+libz.so
+libstdc++.so
+libm.so
+libc.so

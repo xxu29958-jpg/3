@@ -1,0 +1,85 @@
+﻿{
+  "0x77": [
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 594
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 595
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 596
+    }
+  ],
+  "0x3d": [
+    {
+      "goodId": 88,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 89,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 90,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 91,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 92,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 93,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 94,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 95,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 31,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 32,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 33,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 36,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 40,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 42,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 45,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 52,
+      "goodLevel": 0
+    }
+  ]
+}

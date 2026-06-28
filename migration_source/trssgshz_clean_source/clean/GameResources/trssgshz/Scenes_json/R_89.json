@@ -1,0 +1,1109 @@
+﻿{
+  "0x3b": [
+    {
+      "actorId": 1000,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 1001,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 1002,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 1003,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 1004,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 1005,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 1006,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 1007,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 1008,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 1010,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 1011,
+      "type": 0,
+      "level": 0
+    }
+  ],
+  "0x3e": [
+    {
+      "actorId": 1000,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 2
+    },
+    {
+      "actorId": 1001,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 2
+    },
+    {
+      "actorId": 1002,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 2
+    },
+    {
+      "actorId": 1003,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 2
+    },
+    {
+      "actorId": 1004,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 2
+    },
+    {
+      "actorId": 1005,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 2
+    },
+    {
+      "actorId": 1006,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 2
+    },
+    {
+      "actorId": 1007,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 2
+    },
+    {
+      "actorId": 1008,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 2
+    },
+    {
+      "actorId": 1010,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 2
+    },
+    {
+      "actorId": 1011,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 2
+    }
+  ],
+  "0x3d": [
+    {
+      "goodId": 2370,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 2369,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 2451,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 901,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 861,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 862,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 334,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 206,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 216,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 147,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 217,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 52,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 218,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 57,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 219,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 53,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 220,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 155,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 221,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 186,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 222,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 56,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 223,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 224,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 225,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 240,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 174,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 175,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 176,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 177,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 178,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 241,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 242,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 577,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 578,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 569,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 570,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 571,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 572,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 573,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 243,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 244,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 266,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 335,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 336,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 337,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 338,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 339,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 245,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 277,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 246,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 255,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 247,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 258,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 248,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 105,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 104,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 112,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 333,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 299,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 390,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 656,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 284,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 271,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 286,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 272,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 285,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 273,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 254,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 253,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 302,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 257,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 250,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 259,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 251,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 260,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 282,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 261,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 354,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 363,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 265,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 564,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 690,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 851,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 685,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 264,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 701,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 238,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 744,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 235,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 679,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 226,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 588,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 581,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 262,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 596,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 863,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 894,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 504,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 2124,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 2125,
+      "goodLevel": 0
+    }
+  ],
+  "0x77": [
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 324
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 325
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 326
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 327
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 328
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 329
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 330
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 331
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 332
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 333
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 403
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 404
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 358
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 405
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 359
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 406
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 360
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 407
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 361
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 408
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 362
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 409
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 650
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 651
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 652
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 653
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 654
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 655
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 656
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 657
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 658
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 659
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 660
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 661
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 666
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 667
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 668
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 669
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 670
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 671
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 672
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 470
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 471
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 472
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 473
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 474
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 475
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 476
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 477
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 478
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 479
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 480
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 673
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 674
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 675
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 676
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 677
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 678
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 679
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 680
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 681
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 682
+    }
+  ],
+  "0x90": [
+    {
+      "goodId": 174,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 175,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 176,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 177,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 178,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 577,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 578,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 569,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 570,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 571,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 572,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 573,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 174,
+      "goodLevel": 0,
+      "goodNum": 2
+    },
+    {
+      "goodId": 175,
+      "goodLevel": 0,
+      "goodNum": 2
+    },
+    {
+      "goodId": 176,
+      "goodLevel": 0,
+      "goodNum": 2
+    },
+    {
+      "goodId": 177,
+      "goodLevel": 0,
+      "goodNum": 2
+    },
+    {
+      "goodId": 178,
+      "goodLevel": 0,
+      "goodNum": 2
+    },
+    {
+      "goodId": 217,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 174,
+      "goodLevel": 0,
+      "goodNum": 3
+    },
+    {
+      "goodId": 175,
+      "goodLevel": 0,
+      "goodNum": 3
+    },
+    {
+      "goodId": 176,
+      "goodLevel": 0,
+      "goodNum": 3
+    },
+    {
+      "goodId": 177,
+      "goodLevel": 0,
+      "goodNum": 3
+    },
+    {
+      "goodId": 178,
+      "goodLevel": 0,
+      "goodNum": 3
+    },
+    {
+      "goodId": 219,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 174,
+      "goodLevel": 0,
+      "goodNum": 4
+    },
+    {
+      "goodId": 175,
+      "goodLevel": 0,
+      "goodNum": 4
+    },
+    {
+      "goodId": 176,
+      "goodLevel": 0,
+      "goodNum": 4
+    },
+    {
+      "goodId": 177,
+      "goodLevel": 0,
+      "goodNum": 4
+    },
+    {
+      "goodId": 178,
+      "goodLevel": 0,
+      "goodNum": 4
+    },
+    {
+      "goodId": 221,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 174,
+      "goodLevel": 0,
+      "goodNum": 5
+    },
+    {
+      "goodId": 175,
+      "goodLevel": 0,
+      "goodNum": 5
+    },
+    {
+      "goodId": 176,
+      "goodLevel": 0,
+      "goodNum": 5
+    },
+    {
+      "goodId": 177,
+      "goodLevel": 0,
+      "goodNum": 5
+    },
+    {
+      "goodId": 178,
+      "goodLevel": 0,
+      "goodNum": 5
+    },
+    {
+      "goodId": 223,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 334,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 208,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 209,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 210,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 211,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 212,
+      "goodLevel": 0,
+      "goodNum": 1
+    },
+    {
+      "goodId": 174,
+      "goodLevel": 0,
+      "goodNum": 6
+    },
+    {
+      "goodId": 175,
+      "goodLevel": 0,
+      "goodNum": 6
+    },
+    {
+      "goodId": 176,
+      "goodLevel": 0,
+      "goodNum": 6
+    },
+    {
+      "goodId": 177,
+      "goodLevel": 0,
+      "goodNum": 6
+    },
+    {
+      "goodId": 178,
+      "goodLevel": 0,
+      "goodNum": 6
+    },
+    {
+      "goodId": 225,
+      "goodLevel": 0,
+      "goodNum": 1
+    }
+  ]
+}

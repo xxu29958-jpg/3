@@ -1,0 +1,6 @@
+libm.so
+liblog.so
+libjnigraphics.so
+libstdc++.so
+libc.so
+libdl.so

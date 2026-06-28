@@ -1,0 +1,141 @@
+﻿{
+  "0x3b": [
+    {
+      "actorId": 1,
+      "type": 0,
+      "level": 1
+    },
+    {
+      "actorId": 2,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 3,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 5,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 6,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 8,
+      "type": 1,
+      "level": 0
+    }
+  ],
+  "0x91": [
+    {
+      "actorId": 3,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 5,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 6,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 8,
+      "type": 0,
+      "level": 0
+    }
+  ],
+  "0x3e": [
+    {
+      "actorId": 5,
+      "weaponGoodId": 44,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 16,
+      "coatGoodLevel": 0,
+      "assitGoodId": 68
+    },
+    {
+      "actorId": 6,
+      "weaponGoodId": 45,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 17,
+      "coatGoodLevel": 0,
+      "assitGoodId": 75
+    },
+    {
+      "actorId": 8,
+      "weaponGoodId": 47,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 18,
+      "coatGoodLevel": 0,
+      "assitGoodId": 76
+    }
+  ],
+  "0x3d": [
+    {
+      "goodId": 31,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 36,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 40,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 31,
+      "goodLevel": 3
+    },
+    {
+      "goodId": 36,
+      "goodLevel": 6
+    },
+    {
+      "goodId": 40,
+      "goodLevel": 9
+    },
+    {
+      "goodId": 174,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 114,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 1534,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 1646,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 2224,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 2130,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 730,
+      "goodLevel": 1
+    }
+  ],
+  "0x6f": [
+    {
+      "goodId": 31
+    }
+  ]
+}

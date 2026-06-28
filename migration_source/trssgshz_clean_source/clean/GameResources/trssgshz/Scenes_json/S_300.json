@@ -1,0 +1,27 @@
+﻿{
+  "0x3d": [
+    {
+      "goodId": 177,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 178,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 89,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 148,
+      "goodLevel": 0
+    }
+  ],
+  "0x77": [
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 625
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+﻿[
+  {
+    "sxid": 1,
+    "display": "C",
+    "effect": 1,
+    "up_grade": 70,
+    "down_grade": 0,
+    "skip_grade": 50
+  },
+  {
+    "sxid": 2,
+    "display": "B",
+    "effect": 2,
+    "up_grade": 85,
+    "down_grade": 50,
+    "skip_grade": 50
+  },
+  {
+    "sxid": 3,
+    "display": "A",
+    "effect": 3,
+    "up_grade": 95,
+    "down_grade": 70,
+    "skip_grade": 50
+  },
+  {
+    "sxid": 4,
+    "display": "S",
+    "effect": 4,
+    "up_grade": 130,
+    "down_grade": 85,
+    "skip_grade": 50
+  },
+  {
+    "sxid": 5,
+    "display": "X",
+    "effect": 5,
+    "up_grade": 150,
+    "down_grade": 95,
+    "skip_grade": 50
+  },
+  {
+    "sxid": 6,
+    "display": "X+",
+    "effect": 6,
+    "up_grade": 10000,
+    "down_grade": 150,
+    "skip_grade": 10000
+  }
+]

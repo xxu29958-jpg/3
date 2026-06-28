@@ -1,0 +1,362 @@
+[
+  {
+    "product_id": 1,
+    "good_id": 1,
+    "name": "熟铜剑",
+    "num": 1,
+    "price": 100,
+    "gk_id": "0#20",
+    "sort": 7
+  },
+  {
+    "product_id": 2,
+    "good_id": 2,
+    "name": "青霜剑",
+    "num": 1,
+    "price": 100,
+    "gk_id": "21#40",
+    "sort": 7
+  },
+  {
+    "product_id": 3,
+    "good_id": 3,
+    "name": "龙渊剑",
+    "num": 1,
+    "price": 100,
+    "gk_id": "41#500",
+    "sort": 7
+  },
+  {
+    "product_id": 4,
+    "good_id": 4,
+    "name": "点钢矛",
+    "num": 1,
+    "price": 100,
+    "gk_id": "0#20",
+    "sort": 7
+  },
+  {
+    "product_id": 5,
+    "good_id": 5,
+    "name": "亮银枪",
+    "num": 1,
+    "price": 100,
+    "gk_id": "21#40",
+    "sort": 7
+  },
+  {
+    "product_id": 6,
+    "good_id": 6,
+    "name": "虎头枪",
+    "num": 1,
+    "price": 100,
+    "gk_id": "41#500",
+    "sort": 7
+  },
+  {
+    "product_id": 7,
+    "good_id": 7,
+    "name": "桦木弓",
+    "num": 1,
+    "price": 100,
+    "gk_id": "0#20",
+    "sort": 7
+  },
+  {
+    "product_id": 8,
+    "good_id": 8,
+    "name": "铁胎弓",
+    "num": 1,
+    "price": 100,
+    "gk_id": "21#40",
+    "sort": 7
+  },
+  {
+    "product_id": 9,
+    "good_id": 9,
+    "name": "宝雕弓",
+    "num": 1,
+    "price": 100,
+    "gk_id": "41#500",
+    "sort": 7
+  },
+  {
+    "product_id": 10,
+    "good_id": 10,
+    "name": "环首刀",
+    "num": 1,
+    "price": 100,
+    "gk_id": "0#20",
+    "sort": 7
+  },
+  {
+    "product_id": 11,
+    "good_id": 11,
+    "name": "眉尖刀",
+    "num": 1,
+    "price": 100,
+    "gk_id": "21#40",
+    "sort": 7
+  },
+  {
+    "product_id": 12,
+    "good_id": 12,
+    "name": "凤嘴刀",
+    "num": 1,
+    "price": 100,
+    "gk_id": "41#500",
+    "sort": 7
+  },
+  {
+    "product_id": 13,
+    "good_id": 16,
+    "name": "擘张弩",
+    "num": 1,
+    "price": 100,
+    "gk_id": "0#20",
+    "sort": 7
+  },
+  {
+    "product_id": 14,
+    "good_id": 17,
+    "name": "蹶张弩",
+    "num": 1,
+    "price": 100,
+    "gk_id": "21#40",
+    "sort": 7
+  },
+  {
+    "product_id": 15,
+    "good_id": 18,
+    "name": "腰引弩",
+    "num": 1,
+    "price": 100,
+    "gk_id": "41#500",
+    "sort": 7
+  },
+  {
+    "product_id": 16,
+    "good_id": 22,
+    "name": "青竹扇",
+    "num": 1,
+    "price": 100,
+    "gk_id": "0#20",
+    "sort": 7
+  },
+  {
+    "product_id": 17,
+    "good_id": 23,
+    "name": "红绫扇",
+    "num": 1,
+    "price": 100,
+    "gk_id": "21#40",
+    "sort": 7
+  },
+  {
+    "product_id": 18,
+    "good_id": 24,
+    "name": "鹤羽扇",
+    "num": 1,
+    "price": 100,
+    "gk_id": "41#500",
+    "sort": 7
+  },
+  {
+    "product_id": 19,
+    "good_id": 25,
+    "name": "桃木剑",
+    "num": 1,
+    "price": 100,
+    "gk_id": "0#20",
+    "sort": 7
+  },
+  {
+    "product_id": 20,
+    "good_id": 26,
+    "name": "松纹剑",
+    "num": 1,
+    "price": 100,
+    "gk_id": "21#40",
+    "sort": 7
+  },
+  {
+    "product_id": 21,
+    "good_id": 27,
+    "name": "文士剑",
+    "num": 1,
+    "price": 100,
+    "gk_id": "41#500",
+    "sort": 7
+  },
+  {
+    "product_id": 22,
+    "good_id": 58,
+    "name": "硬皮甲",
+    "num": 1,
+    "price": 100,
+    "gk_id": "0#20",
+    "sort": 7
+  },
+  {
+    "product_id": 23,
+    "good_id": 59,
+    "name": "鱼鳞铠",
+    "num": 1,
+    "price": 100,
+    "gk_id": "21#40",
+    "sort": 7
+  },
+  {
+    "product_id": 24,
+    "good_id": 60,
+    "name": "明光铠",
+    "num": 1,
+    "price": 100,
+    "gk_id": "41#500",
+    "sort": 7
+  },
+  {
+    "product_id": 25,
+    "good_id": 61,
+    "name": "麻布衣",
+    "num": 1,
+    "price": 100,
+    "gk_id": "0#20",
+    "sort": 7
+  },
+  {
+    "product_id": 26,
+    "good_id": 62,
+    "name": "兽皮袄",
+    "num": 1,
+    "price": 100,
+    "gk_id": "21#40",
+    "sort": 7
+  },
+  {
+    "product_id": 27,
+    "good_id": 63,
+    "name": "战斗服",
+    "num": 1,
+    "price": 100,
+    "gk_id": "41#500",
+    "sort": 7
+  },
+  {
+    "product_id": 28,
+    "good_id": 64,
+    "name": "褐布袍",
+    "num": 1,
+    "price": 100,
+    "gk_id": "0#20",
+    "sort": 7
+  },
+  {
+    "product_id": 29,
+    "good_id": 65,
+    "name": "绫罗袍",
+    "num": 1,
+    "price": 100,
+    "gk_id": "21#40",
+    "sort": 7
+  },
+  {
+    "product_id": 30,
+    "good_id": 66,
+    "name": "蜀锦袍",
+    "num": 1,
+    "price": 100,
+    "gk_id": "41#500",
+    "sort": 7
+  },
+  {
+    "product_id": 31,
+    "good_id": 88,
+    "name": "豆",
+    "num": 1,
+    "price": 100,
+    "gk_id": "0#500",
+    "sort": 7
+  },
+  {
+    "product_id": 32,
+    "good_id": 89,
+    "name": "麦",
+    "num": 1,
+    "price": 200,
+    "gk_id": "8#500",
+    "sort": 7
+  },
+  {
+    "product_id": 33,
+    "good_id": 90,
+    "name": "米",
+    "num": 1,
+    "price": 300,
+    "gk_id": "37#500",
+    "sort": 7
+  },
+  {
+    "product_id": 34,
+    "good_id": 91,
+    "name": "山泉水",
+    "num": 1,
+    "price": 200,
+    "gk_id": "37#500",
+    "sort": 7
+  },
+  {
+    "product_id": 35,
+    "good_id": 93,
+    "name": "解毒散",
+    "num": 1,
+    "price": 300,
+    "gk_id": "2&6&8#500",
+    "sort": 7
+  },
+  {
+    "product_id": 36,
+    "good_id": 94,
+    "name": "正气丸",
+    "num": 1,
+    "price": 300,
+    "gk_id": "9#500",
+    "sort": 7
+  },
+  {
+    "product_id": 37,
+    "good_id": 95,
+    "name": "活血草",
+    "num": 1,
+    "price": 300,
+    "gk_id": "2&8#500",
+    "sort": 7
+  },
+  {
+    "product_id": 38,
+    "good_id": 96,
+    "name": "醒脑丸",
+    "num": 1,
+    "price": 300,
+    "gk_id": "9#500",
+    "sort": 7
+  },
+  {
+    "product_id": 39,
+    "good_id": 97,
+    "name": "碧灵丹",
+    "num": 1,
+    "price": 300,
+    "gk_id": "62#122",
+    "sort": 7
+  },
+  {
+    "product_id": 40,
+    "good_id": 98,
+    "name": "兵符",
+    "num": 1,
+    "price": 500,
+    "gk_id": "12#22&28#66&129&362",
+    "sort": 7
+  }
+]

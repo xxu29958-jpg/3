@@ -1,0 +1,44 @@
+﻿[
+  {
+    //不分服务器，不分游戏
+    "ChannelCodeGF": "10000",
+    "ChannelCodeTapTap": "10005",
+    "ChannelCodeiOS": "10004",
+    "ChannelCodeHW": "10001",
+    "ChannelCodeQuick": "10006",
+    "ChannelCodeGoogle": "10002",
+    "ChannelCodeFB": "10003",
+    "ChannelCodeDouyin": "10007",
+    "ChannelCodeGDT": "10008",
+    "ChannelCodeGB": "10009",
+    "ChannelCodeIOS_OS": "10010",
+    "dl": "4", //当乐 以下均为quick子渠道
+    "qihoo": "12", //360
+    "mi": "15", //小米
+    "baidu": "14", //百度
+    "g.baidu": "14", //百度
+    "mzw": "16", //拇指玩
+    "vivo": "17", //vivo
+    "nearme.gamecenter": "23", //OPPO
+    "huawei": "24", //huawei
+    "m4399": "27", //4399手机游戏
+    "lenovo": "29", //联想
+    "yyb": "32", //应用宝
+    "coolpad": "43", //酷派
+    "mz": "70", //魅族
+    "bilibili": "114", //B站 
+    "nubia": "200", //努比亚
+    "x7sy": "259", //小七手游 
+    "yxf": "306", //安久科技（游戏FAN）
+    "samsung": "445", //三星 
+    "lhh": "634", //乐嗨嗨游戏(B)
+    "papa": "140", //papa 悟饭游戏
+    "papa2": "1382", //papa AB游戏
+    "ql":"1382",//papa AB游戏（换了主体）
+    "qqyx": "1404", //圈圈游戏
+    "honor":"2376",//荣耀
+    "uc": "8006", //uc单机 九游
+    "wdj": "8006", //豌豆荚 九游
+    "aligames": "8006"//阿里游戏 九游
+  }
+]

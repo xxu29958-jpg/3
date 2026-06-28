@@ -1,0 +1,94 @@
+.class public final Lcom/xiaomi/gamecenter/channel/frs/f;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lcom/xiaomi/gamecenter/channel/frs/g;
+
+
+# instance fields
+.field private synthetic a:I
+
+
+# direct methods
+.method constructor <init>(I)V
+    .locals 0
+
+    iput p1, p0, Lcom/xiaomi/gamecenter/channel/frs/f;->a:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/util/Map;)Lcom/xiaomi/gamecenter/channel/frs/a;
+    .locals 4
+
+    new-instance v0, Lcom/xiaomi/gamecenter/channel/frs/a;
+
+    invoke-direct {v0}, Lcom/xiaomi/gamecenter/channel/frs/a;-><init>()V
+
+    invoke-interface {p1}, Ljava/util/Map;->entrySet()Ljava/util/Set;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :cond_0
+    :goto_0
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/util/Map$Entry;
+
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/Integer;
+
+    invoke-virtual {v2}, Ljava/lang/Integer;->intValue()I
+
+    move-result v2
+
+    iget v3, p0, Lcom/xiaomi/gamecenter/channel/frs/f;->a:I
+
+    if-eq v2, v3, :cond_0
+
+    new-instance v2, Lcom/xiaomi/gamecenter/channel/frs/b;
+
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ljava/lang/Integer;
+
+    invoke-virtual {v3}, Ljava/lang/Integer;->intValue()I
+
+    move-result v3
+
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/nio/ByteBuffer;
+
+    invoke-direct {v2, v3, v1}, Lcom/xiaomi/gamecenter/channel/frs/b;-><init>(ILjava/nio/ByteBuffer;)V
+
+    invoke-virtual {v0, v2}, Lcom/xiaomi/gamecenter/channel/frs/a;->a(Lcom/xiaomi/gamecenter/channel/frs/b;)V
+
+    goto :goto_0
+
+    :cond_1
+    return-object v0
+.end method

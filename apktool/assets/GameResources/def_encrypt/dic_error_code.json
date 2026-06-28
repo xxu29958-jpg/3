@@ -1,0 +1,1658 @@
+[
+  {
+    "id": 0,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "操作成功",
+    "originalMsg": "操作成功",
+    "showType": 0
+  },
+  {
+    "id": 10001,
+    "errorType": 0,
+    "errorHandle": 1,
+    "tipMsg": "登录失败，请重试或联系客服",
+    "originalMsg": "系统错误",
+    "showType": 0
+  },
+  {
+    "id": 10002,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "请求参数解析错误",
+    "showType": 0
+  },
+  {
+    "id": 10003,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "请求外部连接失败",
+    "showType": 0
+  },
+  {
+    "id": 10004,
+    "errorType": 0,
+    "errorHandle": 1,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "Token生成失败",
+    "showType": 0
+  },
+  {
+    "id": 10005,
+    "errorType": 0,
+    "errorHandle": 1,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "Token更新失败",
+    "showType": 0
+  },
+  {
+    "id": 10006,
+    "errorType": 0,
+    "errorHandle": 1,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "Token保存失败",
+    "showType": 0
+  },
+  {
+    "id": 10007,
+    "errorType": 0,
+    "errorHandle": 1,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "Token为空",
+    "showType": 0
+  },
+  {
+    "id": 10008,
+    "errorType": 0,
+    "errorHandle": 1,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "Token格式错误",
+    "showType": 0
+  },
+  {
+    "id": 10009,
+    "errorType": 0,
+    "errorHandle": 1,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "Token验证失败",
+    "showType": 0
+  },
+  {
+    "id": 10010,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "Json.marshal出错",
+    "showType": 0
+  },
+  {
+    "id": 10011,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "Json.unmarshal出错",
+    "showType": 0
+  },
+  {
+    "id": 10012,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "Base64编码出错",
+    "showType": 0
+  },
+  {
+    "id": 10013,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "Base64解码出错",
+    "showType": 0
+  },
+  {
+    "id": 10014,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "AES-CBC加密出错",
+    "showType": 0
+  },
+  {
+    "id": 10015,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "AES-CBC解密出错",
+    "showType": 0
+  },
+  {
+    "id": 10016,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "MgoDBId出错",
+    "showType": 0
+  },
+  {
+    "id": 10017,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "MgoDB出错",
+    "showType": 0
+  },
+  {
+    "id": 10018,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "MgoDB插入出错",
+    "showType": 0
+  },
+  {
+    "id": 10019,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "MgoDB保存出错",
+    "showType": 0
+  },
+  {
+    "id": 10020,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "时间转换出错",
+    "showType": 0
+  },
+  {
+    "id": 10021,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "类型转换出错",
+    "showType": 0
+  },
+  {
+    "id": 10022,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "包签名验证失败",
+    "showType": 0
+  },
+  {
+    "id": 10023,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "Redis获取出错",
+    "showType": 0
+  },
+  {
+    "id": 10024,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "Redis保存出错",
+    "showType": 0
+  },
+  {
+    "id": 10025,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "quick渠道码配置不存在",
+    "showType": 0
+  },
+  {
+    "id": 10026,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "签名验证失败",
+    "showType": 0
+  },
+  {
+    "id": 10027,
+    "errorType": 0,
+    "errorHandle": 2,
+    "tipMsg": "服务器维护中,请查看公告",
+    "originalMsg": "服务器维护中",
+    "showType": 0
+  },
+  {
+    "id": 10028,
+    "errorType": 1,
+    "errorHandle": 1,
+    "tipMsg": "数据异常，请联系游戏管理员",
+    "originalMsg": "破解检测异常",
+    "showType": 0
+  },
+  {
+    "id": 20001,
+    "errorType": 1,
+    "errorHandle": 1,
+    "tipMsg": "登录失败，请重试或联系客服",
+    "originalMsg": "登录失败",
+    "showType": 0
+  },
+  {
+    "id": 20002,
+    "errorType": 1,
+    "errorHandle": 1,
+    "tipMsg": "登录失败，请重试或联系客服",
+    "originalMsg": "Quick登录验证失败",
+    "showType": 0
+  },
+  {
+    "id": 20003,
+    "errorType": 1,
+    "errorHandle": 1,
+    "tipMsg": "登录失败，请重试或联系客服",
+    "originalMsg": "QuickCodeDic不存在",
+    "showType": 0
+  },
+  {
+    "id": 20004,
+    "errorType": 1,
+    "errorHandle": 1,
+    "tipMsg": "登录失败，请重试或联系客服",
+    "originalMsg": "Quick请求失败",
+    "showType": 0
+  },
+  {
+    "id": 20005,
+    "errorType": 1,
+    "errorHandle": 1,
+    "tipMsg": "登录失败，请重试或联系客服",
+    "originalMsg": "Quick请求返回状态错误",
+    "showType": 0
+  },
+  {
+    "id": 20101,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "玩家不存在",
+    "originalMsg": "玩家不存在",
+    "showType": 2
+  },
+  {
+    "id": 20102,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "玩家背包不存在",
+    "originalMsg": "玩家背包不存在",
+    "showType": 2
+  },
+  {
+    "id": 20103,
+    "errorType": 1,
+    "errorHandle": 1,
+    "tipMsg": "账号异常，请联系客服",
+    "originalMsg": "玩家账号被封",
+    "showType": 0
+  },
+  {
+    "id": 20104,
+    "errorType": 1,
+    "errorHandle": 1,
+    "tipMsg": "账号异常，请联系客服",
+    "originalMsg": "玩家状态异常",
+    "showType": 0
+  },
+  {
+    "id": 20105,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "玩家昵称修改时间未到",
+    "originalMsg": "玩家昵称修改时间未到",
+    "showType": 0
+  },
+  {
+    "id": 20106,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "玩家昵称为空",
+    "originalMsg": "玩家昵称为空",
+    "showType": 0
+  },
+  {
+    "id": 20107,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "玩家昵称不可存在敏感词",
+    "originalMsg": "玩家昵称不可存在违禁词",
+    "showType": 0
+  },
+  {
+    "id": 20108,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "玩家昵称超过长度限制",
+    "originalMsg": "玩家昵称超过长度限制",
+    "showType": 0
+  },
+  {
+    "id": 20109,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "玩家昵称包含特殊符号",
+    "originalMsg": "玩家昵称包含特殊符号",
+    "showType": 0
+  },
+  {
+    "id": 20110,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "玩家昵称已存在",
+    "originalMsg": "玩家昵称已存在",
+    "showType": 0
+  },
+  {
+    "id": 20111,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "道具错误，请联系客服",
+    "originalMsg": "玩家背包道具不存在",
+    "showType": 0
+  },
+  {
+    "id": 20112,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "自定义武将名称不合法",
+    "originalMsg": "自定义武将名称不合法",
+    "showType": 0
+  },
+  {
+    "id": 20201,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "vip活动错误",
+    "originalMsg": "vip配置不存在",
+    "showType": 0
+  },
+  {
+    "id": 20202,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "vip活动错误",
+    "originalMsg": "vip规则配置不存在",
+    "showType": 0
+  },
+  {
+    "id": 20203,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "vip活动错误",
+    "originalMsg": "vip奖励领取时间配置错误",
+    "showType": 0
+  },
+  {
+    "id": 20204,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "vip奖励领取异常",
+    "originalMsg": "vip奖励领取异常",
+    "showType": 2
+  },
+  {
+    "id": 20205,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "vip固定奖励添加日志失败",
+    "originalMsg": "vip固定奖励添加日志失败",
+    "showType": 2
+  },
+  {
+    "id": 20206,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "vip周期奖励添加日志失败",
+    "originalMsg": "vip周期奖励添加日志失败",
+    "showType": 2
+  },
+  {
+    "id": 20207,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "vip记录日志失败",
+    "originalMsg": "vip记录日志失败",
+    "showType": 2
+  },
+  {
+    "id": 20301,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "排行榜活动错误",
+    "originalMsg": "排行榜配置不存在",
+    "showType": 0
+  },
+  {
+    "id": 20302,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "排行榜活动错误",
+    "originalMsg": "排行榜可变配置不一致",
+    "showType": 0
+  },
+  {
+    "id": 20303,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "排行榜活动错误",
+    "originalMsg": "排行榜配置时间不一致",
+    "showType": 0
+  },
+  {
+    "id": 20401,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "道具错误，请联系客服",
+    "originalMsg": "道具不存在",
+    "showType": 0
+  },
+  {
+    "id": 20402,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "元宝数量不足",
+    "originalMsg": "元宝数量不足",
+    "showType": 0
+  },
+  {
+    "id": 20403,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "道具错误，请联系客服",
+    "originalMsg": "道具缓存不存在",
+    "showType": 0
+  },
+  {
+    "id": 20404,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "道具错误，请联系客服",
+    "originalMsg": "游戏道具缓存不存在",
+    "showType": 0
+  },
+  {
+    "id": 20501,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "QuickMD5Key不存在",
+    "originalMsg": "QuickMD5Key不存在",
+    "showType": 2
+  },
+  {
+    "id": 20502,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "QuickCallbackKey不存在",
+    "originalMsg": "QuickCallbackKey不存在",
+    "showType": 2
+  },
+  {
+    "id": 20503,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "QuickMD5校验失败",
+    "originalMsg": "QuickMD5校验失败",
+    "showType": 2
+  },
+  {
+    "id": 20504,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "解析QuickXNL失败",
+    "originalMsg": "解析QuickXNL失败",
+    "showType": 2
+  },
+  {
+    "id": 20505,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "商城类型错误",
+    "originalMsg": "商城类型错误",
+    "showType": 2
+  },
+  {
+    "id": 20506,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "计费点不存在",
+    "originalMsg": "计费点不存在",
+    "showType": 2
+  },
+  {
+    "id": 20507,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "商品价格错误",
+    "originalMsg": "商品价格错误",
+    "showType": 2
+  },
+  {
+    "id": 20508,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "创建订单失败",
+    "originalMsg": "创建订单失败",
+    "showType": 0
+  },
+  {
+    "id": 20509,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "订单不存在",
+    "originalMsg": "订单不存在",
+    "showType": 0
+  },
+  {
+    "id": 20510,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "订单支付失败",
+    "originalMsg": "订单支付失败",
+    "showType": 0
+  },
+  {
+    "id": 20511,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "等待订单支付",
+    "originalMsg": "等待订单支付",
+    "showType": 0
+  },
+  {
+    "id": 20512,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "订单状态错误",
+    "originalMsg": "订单状态错误",
+    "showType": 0
+  },
+  {
+    "id": 20513,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "订单已完成",
+    "originalMsg": "订单已完成",
+    "showType": 0
+  },
+  {
+    "id": 20601,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "存档不存在",
+    "originalMsg": "存档不存在",
+    "showType": 0
+  },
+  {
+    "id": 20602,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "存档背包不存在",
+    "originalMsg": "存档背包不存在",
+    "showType": 0
+  },
+  {
+    "id": 20603,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "临时背包不存在",
+    "originalMsg": "临时背包不存在",
+    "showType": 2
+  },
+  {
+    "id": 20604,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "临时背包道具不存在",
+    "originalMsg": "临时背包道具不存在",
+    "showType": 2
+  },
+  {
+    "id": 20605,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "临时背包道具不足",
+    "originalMsg": "临时背包道具不足",
+    "showType": 2
+  },
+  {
+    "id": 20606,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "临时存档不存在",
+    "originalMsg": "临时存档不存在",
+    "showType": 2
+  },
+  {
+    "id": 20607,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "扣除临时背包道具错误",
+    "originalMsg": "扣除临时背包道具错误",
+    "showType": 2
+  },
+  {
+    "id": 20608,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "禁止兼容存档",
+    "originalMsg": "禁止兼容存档",
+    "showType": 2
+  },
+  {
+    "id": 20609,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "服务器繁忙",
+    "originalMsg": "服务器繁忙",
+    "showType": 0
+  },
+  {
+    "id": 20701,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "背包不存在",
+    "originalMsg": "背包不存在",
+    "showType": 0
+  },
+  {
+    "id": 20702,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "兼容背包不存在",
+    "originalMsg": "兼容背包不存在",
+    "showType": 0
+  },
+  {
+    "id": 20801,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "邮件不存在",
+    "originalMsg": "邮件不存在",
+    "showType": 2
+  },
+  {
+    "id": 20802,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "邮件用户验证失败",
+    "originalMsg": "邮件用户验证失败",
+    "showType": 2
+  },
+  {
+    "id": 20803,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "邮件渠道验证失败",
+    "originalMsg": "邮件渠道验证失败",
+    "showType": 2
+  },
+  {
+    "id": 20804,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "邮件已领取",
+    "originalMsg": "邮件已领取",
+    "showType": 2
+  },
+  {
+    "id": 20805,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "邮件已过期",
+    "originalMsg": "邮件已过期",
+    "showType": 2
+  },
+  {
+    "id": 20806,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "发送邮件失败",
+    "originalMsg": "发送邮件失败",
+    "showType": 2
+  },
+  {
+    "id": 20901,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "CDK不存在",
+    "originalMsg": "CDK不存在",
+    "showType": 0
+  },
+  {
+    "id": 20902,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "CDK记录已存在",
+    "originalMsg": "CDK记录已存在",
+    "showType": 0
+  },
+  {
+    "id": 20903,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "CDK类型错误",
+    "originalMsg": "CDK类型错误",
+    "showType": 0
+  },
+  {
+    "id": 20904,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "CDK使用次数超过上限",
+    "originalMsg": "CDK使用次数超过上限",
+    "showType": 0
+  },
+  {
+    "id": 20905,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "CDK渠道不存在",
+    "originalMsg": "CDK渠道不存在",
+    "showType": 0
+  },
+  {
+    "id": 20906,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "该活动已领取CDK",
+    "originalMsg": "该活动已领取CDK",
+    "showType": 0
+  },
+  {
+    "id": 20907,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "CDK使用时间不正确",
+    "originalMsg": "CDK使用时间不正确",
+    "showType": 0
+  },
+  {
+    "id": 21001,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "商城菜单不存在",
+    "originalMsg": "商城菜单不存在",
+    "showType": 0
+  },
+  {
+    "id": 21002,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "商城菜单未开启",
+    "originalMsg": "商城菜单未开启",
+    "showType": 0
+  },
+  {
+    "id": 21003,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "商城商品不存在",
+    "originalMsg": "商城商品不存在",
+    "showType": 0
+  },
+  {
+    "id": 21004,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "商城商品vip等级限制",
+    "originalMsg": "商城商品vip等级限制",
+    "showType": 0
+  },
+  {
+    "id": 21005,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "商品限购",
+    "originalMsg": "商品限购",
+    "showType": 0
+  },
+  {
+    "id": 21006,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "购买商品元宝不足",
+    "originalMsg": "购买商品元宝不足",
+    "showType": 0
+  },
+  {
+    "id": 21007,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "购买商品金币不足",
+    "originalMsg": "购买商品金币不足",
+    "showType": 0
+  },
+  {
+    "id": 21008,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "购买商品积分不足",
+    "originalMsg": "购买商品积分不足",
+    "showType": 0
+  },
+  {
+    "id": 21009,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "购买积分商品未上架",
+    "originalMsg": "购买积分商品未上架",
+    "showType": 0
+  },
+  {
+    "id": 21010,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "代币不足",
+    "originalMsg": "代币不足",
+    "showType": 0
+  },
+  {
+    "id": 21101,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "转盘不存在",
+    "originalMsg": "转盘不存在",
+    "showType": 0
+  },
+  {
+    "id": 21102,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "转盘类型不存在",
+    "originalMsg": "转盘类型不存在",
+    "showType": 0
+  },
+  {
+    "id": 21103,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "购买转盘元宝不足",
+    "originalMsg": "购买转盘元宝不足",
+    "showType": 0
+  },
+  {
+    "id": 21104,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "签到不存在",
+    "originalMsg": "签到不存在",
+    "showType": 0
+  },
+  {
+    "id": 21105,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "今日已签到",
+    "originalMsg": "今日已签到",
+    "showType": 0
+  },
+  {
+    "id": 21106,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "签到未开启",
+    "originalMsg": "签到未开启",
+    "showType": 0
+  },
+  {
+    "id": 21107,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "今天不是签到日",
+    "originalMsg": "今天不是签到日",
+    "showType": 0
+  },
+  {
+    "id": 21108,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "今天没有签到",
+    "originalMsg": "今天没有签到",
+    "showType": 0
+  },
+  {
+    "id": 21109,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "补签次数不足",
+    "originalMsg": "补签次数不足",
+    "showType": 0
+  },
+  {
+    "id": 21110,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "无法补签",
+    "originalMsg": "无法补签",
+    "showType": 0
+  },
+  {
+    "id": 21111,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "累计充值活动不存在",
+    "originalMsg": "累计充值活动不存在",
+    "showType": 0
+  },
+  {
+    "id": 21112,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "累计充值活动未开启",
+    "originalMsg": "累计充值活动未开启",
+    "showType": 0
+  },
+  {
+    "id": 21113,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "累计充值活动已关闭",
+    "originalMsg": "累计充值活动已关闭",
+    "showType": 0
+  },
+  {
+    "id": 21114,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "累计充值活动已领取",
+    "originalMsg": "累计充值活动已领取",
+    "showType": 0
+  },
+  {
+    "id": 21115,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "累计充值活动未达到领取条件",
+    "originalMsg": "累计充值活动未达到领取条件",
+    "showType": 0
+  },
+  {
+    "id": 21116,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "单笔充值活动不存在",
+    "originalMsg": "单笔充值活动不存在",
+    "showType": 0
+  },
+  {
+    "id": 21117,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "单笔充值活动未达到领取条件",
+    "originalMsg": "单笔充值活动未达到领取条件",
+    "showType": 0
+  },
+  {
+    "id": 21118,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "单笔充值活动已达到领取上限",
+    "originalMsg": "单笔充值活动已达到领取上限",
+    "showType": 0
+  },
+  {
+    "id": 21119,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "单笔充值活动奖励不存在",
+    "originalMsg": "单笔充值活动奖励不存在",
+    "showType": 0
+  },
+  {
+    "id": 21120,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "活动错误，请联系客服",
+    "originalMsg": "活动类型不存在",
+    "showType": 0
+  },
+  {
+    "id": 21121,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "签到日期错误",
+    "originalMsg": "签到日期错误",
+    "showType": 0
+  },
+  {
+    "id": 21122,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "已达到参与上限",
+    "originalMsg": "已达到参与上限",
+    "showType": 0
+  },
+  {
+    "id": 21123,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "幸运转盘活动错误",
+    "originalMsg": "转盘配置错误",
+    "showType": 0
+  },
+  {
+    "id": 21201,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "武将不存在",
+    "originalMsg": "武将不存在",
+    "showType": 0
+  },
+  {
+    "id": 21202,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "取下装备失败",
+    "originalMsg": "取下装备失败",
+    "showType": 0
+  },
+  {
+    "id": 21203,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "穿戴装备失败",
+    "originalMsg": "穿戴装备失败",
+    "showType": 0
+  },
+  {
+    "id": 21204,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "道具已穿戴",
+    "originalMsg": "道具已穿戴",
+    "showType": 0
+  },
+  {
+    "id": 21205,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "活动错误请联系客服",
+    "originalMsg": "配置不存在",
+    "showType": 0
+  },
+  {
+    "id": 21301,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "脚本指令不存在",
+    "originalMsg": "脚本指令不存在",
+    "showType": 0
+  },
+  {
+    "id": 21302,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "指令道具验证失败",
+    "originalMsg": "指令道具验证失败",
+    "showType": 0
+  },
+  {
+    "id": 21303,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "金币数量不足",
+    "originalMsg": "金币数量不足",
+    "showType": 0
+  },
+  {
+    "id": 21304,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "道具绑定武将失败",
+    "originalMsg": "道具绑定武将失败",
+    "showType": 0
+  },
+  {
+    "id": 21305,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "道具取消绑定武将失败",
+    "originalMsg": "道具取消绑定武将失败",
+    "showType": 0
+  },
+  {
+    "id": 21306,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "道具数量不足",
+    "originalMsg": "道具数量不足",
+    "showType": 0
+  },
+  {
+    "id": 21307,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "道具不存在",
+    "originalMsg": "道具不存在",
+    "showType": 0
+  },
+  {
+    "id": 21308,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "道具类型验证失败",
+    "originalMsg": "指令添加道具类型验证失败",
+    "showType": 0
+  },
+  {
+    "id": 21401,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "成就已存在",
+    "originalMsg": "成就已存在",
+    "showType": 0
+  },
+  {
+    "id": 21402,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "成就日志不存在",
+    "originalMsg": "成就日志不存在",
+    "showType": 0
+  },
+  {
+    "id": 21403,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "成就错误，请联系客服",
+    "originalMsg": "成就配置不存在",
+    "showType": 0
+  },
+  {
+    "id": 21404,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "成就已领取",
+    "originalMsg": "成就已领取",
+    "showType": 0
+  },
+  {
+    "id": 21501,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "合成错误，请联系客服",
+    "originalMsg": "合成配置不存在",
+    "showType": 0
+  },
+  {
+    "id": 21502,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "合成次数达到上限",
+    "originalMsg": "合成次数达到上限",
+    "showType": 0
+  },
+  {
+    "id": 21503,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "金币数量不足",
+    "originalMsg": "金币数量不足",
+    "showType": 0
+  },
+  {
+    "id": 21504,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "道具数量不足",
+    "originalMsg": "道具数量不足",
+    "showType": 0
+  },
+  {
+    "id": 21505,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "合成道具异常",
+    "originalMsg": "合成道具配置异常",
+    "showType": 0
+  },
+  {
+    "id": 21601,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "符文错误，请联系客服",
+    "originalMsg": "符文缓存配置不存在",
+    "showType": 0
+  },
+  {
+    "id": 21701,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "菜单配置不存在",
+    "originalMsg": "菜单配置不存在",
+    "showType": 0
+  },
+  {
+    "id": 21801,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "功勋配置不存在",
+    "originalMsg": "功勋配置不存在",
+    "showType": 0
+  },
+  {
+    "id": 21802,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "功勋数量不足",
+    "originalMsg": "功勋数量不足",
+    "showType": 0
+  },
+  {
+    "id": 21901,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "定制道具不存在",
+    "originalMsg": "定制道具不存在",
+    "showType": 2
+  },
+  {
+    "id": 22001,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "外传已领取",
+    "originalMsg": "外传已领取",
+    "showType": 0
+  },
+  {
+    "id": 22002,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "外传奖励不存在",
+    "originalMsg": "外传奖励不存在",
+    "showType": 0
+  },
+  {
+    "id": 23001,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "重复请求",
+    "originalMsg": "重复请求",
+    "showType": 0
+  },
+  {
+    "id": 23002,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "存档数据过大,请联系管理员",
+    "originalMsg": "存档数据过大,请联系管理员",
+    "showType": 0
+  },
+  {
+    "id": 24001,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "版本不存在",
+    "originalMsg": "版本不存在",
+    "showType": 2
+  },
+  {
+    "id": 24002,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "版本不一致",
+    "originalMsg": "版本不一致",
+    "showType": 0
+  },
+  {
+    "id": 24003,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "版本密钥校验不存在",
+    "originalMsg": "版本密钥校验不存在",
+    "showType": 0
+  },
+  {
+    "id": 25001,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "附魔位置不正确",
+    "originalMsg": "附魔位置不正确",
+    "showType": 0
+  },
+  {
+    "id": 25002,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "附魔道具不存在",
+    "originalMsg": "附魔道具不存在",
+    "showType": 0
+  },
+  {
+    "id": 25003,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "附魔错误，请联系客服",
+    "originalMsg": "附魔道具配置异常",
+    "showType": 0
+  },
+  {
+    "id": 25004,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "附魔道具数量不足",
+    "originalMsg": "附魔道具数量不足",
+    "showType": 0
+  },
+  {
+    "id": 26001,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "基金已领取",
+    "originalMsg": "基金已领取",
+    "showType": 0
+  },
+  {
+    "id": 27001,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "模式奖励已领取",
+    "originalMsg": "模式奖励已领取",
+    "showType": 0
+  },
+  {
+    "id": 27002,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "模式配置不存在",
+    "originalMsg": "模式配置不存在",
+    "showType": 0
+  },
+  {
+    "id": 27003,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "模式领取失败",
+    "originalMsg": "模式领取失败",
+    "showType": 0
+  },
+  {
+    "id": 28001,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "剧本配置不存在",
+    "originalMsg": "剧本配置不存在",
+    "showType": 0
+  },
+  {
+    "id": 29001,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "常数表不存在",
+    "originalMsg": "常数表不存在",
+    "showType": 0
+  },
+  {
+    "id": 30001,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "玩家内购信息不存在",
+    "originalMsg": "玩家内购信息不存在",
+    "showType": 2
+  },
+  {
+    "id": 30002,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "老用户不存在",
+    "originalMsg": "老用户不存在",
+    "showType": 2
+  },
+  {
+    "id": 30003,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "老礼包不存在",
+    "originalMsg": "老礼包不存在",
+    "showType": 2
+  },
+  {
+    "id": 30004,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "解析内购信息失败",
+    "originalMsg": "解析内购信息失败",
+    "showType": 0
+  },
+  {
+    "id": 30005,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "游戏错误，请联系客服",
+    "originalMsg": "游戏配置不存在",
+    "showType": 0
+  },
+  {
+    "id": 30006,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "礼包错误，请联系客服",
+    "originalMsg": "礼包配置不存在",
+    "showType": 0
+  },
+  {
+    "id": 30007,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "游戏错误，请联系客服",
+    "originalMsg": "统一配置不存在",
+    "showType": 0
+  },
+  {
+    "id": 30008,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "限时礼包活动已过期",
+    "originalMsg": "限时礼包活动已过期",
+    "showType": 0
+  },
+  {
+    "id": 30009,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "限时礼包活动未开启",
+    "originalMsg": "限时礼包活动未开启",
+    "showType": 0
+  },
+  {
+    "id": 30010,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "限时礼包不存在",
+    "originalMsg": "限时礼包不存在",
+    "showType": 2
+  },
+  {
+    "id": 30011,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "限时礼包日志不存在",
+    "originalMsg": "限时礼包日志不存在",
+    "showType": 2
+  },
+  {
+    "id": 30012,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "月签活动未开启",
+    "originalMsg": "月签活动未开启",
+    "showType": 0
+  },
+  {
+    "id": 30013,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "签到错误，请联系客服",
+    "originalMsg": "月签配置不存在",
+    "showType": 0
+  },
+  {
+    "id": 30014,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "月签日志不存在",
+    "originalMsg": "月签日志不存在",
+    "showType": 2
+  },
+  {
+    "id": 30015,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "月签状态异常",
+    "originalMsg": "月签状态异常",
+    "showType": 0
+  },
+  {
+    "id": 30016,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "月签次数异常",
+    "originalMsg": "月签次数异常",
+    "showType": 0
+  },
+  {
+    "id": 30017,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "月签未签到",
+    "originalMsg": "月签未签到",
+    "showType": 0
+  },
+  {
+    "id": 30018,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "内购商城不存在",
+    "originalMsg": "内购商城不存在",
+    "showType": 2
+  },
+  {
+    "id": 30019,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "转盘活动不存在",
+    "originalMsg": "转盘活动不存在",
+    "showType": 2
+  },
+  {
+    "id": 30020,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "转盘活动未开启",
+    "originalMsg": "转盘活动未开启",
+    "showType": 0
+  },
+  {
+    "id": 30021,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "转盘次数不足",
+    "originalMsg": "转盘次数不足",
+    "showType": 0
+  },
+  {
+    "id": 30022,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "月卡错误，请联系客服",
+    "originalMsg": "月卡配置不存在",
+    "showType": 0
+  },
+  {
+    "id": 30023,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "月卡日志不存在",
+    "originalMsg": "月卡日志不存在",
+    "showType": 2
+  },
+  {
+    "id": 30024,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "创建邮件Id失败",
+    "originalMsg": "创建邮件Id失败",
+    "showType": 2
+  },
+  {
+    "id": 30025,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "发送邮件失败",
+    "originalMsg": "发送邮件失败",
+    "showType": 2
+  },
+  {
+    "id": 30026,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "成就不存在",
+    "originalMsg": "成就不存在",
+    "showType": 2
+  },
+  {
+    "id": 30027,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "签到错误，请联系客服",
+    "originalMsg": "七日签到配置不存在",
+    "showType": 0
+  },
+  {
+    "id": 30028,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "订单没有成功充值",
+    "originalMsg": "订单没有成功充值",
+    "showType": 2
+  },
+  {
+    "id": 30029,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "没有订单记录",
+    "originalMsg": "没有订单记录",
+    "showType": 2
+  },
+  {
+    "id": 30300,
+    "errorType": 1,
+    "errorHandle": 1,
+    "tipMsg": "请前往商店下载新版本",
+    "originalMsg": "跨版本，请前往新版本玩游戏！",
+    "showType": 0
+  },
+  {
+    "id": 30100,
+    "errorType": 1,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "通用错误",
+    "showType": 0
+  },
+  {
+    "id": 40001,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "创建OssSTS客户端失败",
+    "showType": 0
+  },
+  {
+    "id": 40002,
+    "errorType": 0,
+    "errorHandle": 0,
+    "tipMsg": "服务器内部错误，请联系客服",
+    "originalMsg": "创建AssumeRole请求失败",
+    "showType": 0
+  }
+]

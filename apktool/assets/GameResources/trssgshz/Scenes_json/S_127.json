@@ -1,0 +1,83 @@
+﻿{
+  "0x3d": [
+    {
+      "goodId": 72,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 71,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 70,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 69,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 68,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 67,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 57,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 56,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 55,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 54,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 101,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 99,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 838,
+      "goodLevel": 0
+    }
+  ],
+  "0x77": [
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 316
+    }
+  ],
+  "0x59": [
+    {
+      "money": 5000,
+      "isEnd": 0,
+      "bonusArr": [
+        {
+          "goodId": 65536,
+          "goodLevel": 0
+        },
+        {
+          "goodId": 65536,
+          "goodLevel": 0
+        },
+        {
+          "goodId": 65536,
+          "goodLevel": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "module_gk_id": 1,
+    "gk_name": "清风山之战",
+    "module_type": 1,
+    "replay": 0,
+    "picture": 1,
+    "condition_info_id": "1&",
+    "snapshot": 1
+  },
+  {
+    "module_gk_id": 2,
+    "gk_name": "青州之战",
+    "module_type": 1,
+    "replay": 0,
+    "picture": 2,
+    "condition_info_id": "2&",
+    "snapshot": 1
+  }
+]

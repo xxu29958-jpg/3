@@ -1,0 +1,146 @@
+﻿{
+  "0x3b": [
+    {
+      "actorId": 483,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 567,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 361,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 360,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 359,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 405,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 404,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 403,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 429,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 428,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 427,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 567,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 483,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 359,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 360,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 361,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 403,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 404,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 405,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 427,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 428,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 429,
+      "type": 1,
+      "level": 0
+    }
+  ],
+  "0x77": [
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 740
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 741
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 742
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 743
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 744
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 745
+    }
+  ]
+}

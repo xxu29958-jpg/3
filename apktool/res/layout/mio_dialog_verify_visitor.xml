@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:background="@drawable/mio_bg_corner_white" android:paddingLeft="@dimen/view_dimen_80" android:paddingRight="@dimen/view_dimen_80" android:layout_width="@dimen/view_dimen_980" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/text_font_size_51" android:textStyle="bold" android:textColor="@color/color_black" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/view_dimen_80" android:text="非实名注册玩家将进入游客模式" />
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:background="@color/translucent_background" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/view_dimen_66">
+        <ImageView android:background="@drawable/mio_text_dot_black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/view_dimen_24" />
+        <TextView android:textSize="@dimen/text_font_size_42" android:textColor="@color/text_color_black_60" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/view_dimen_18" android:text="游客模式15天内累计游戏时长不得超过60分钟。超时将不能登录游戏" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:background="@color/translucent_background" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/view_dimen_30">
+        <ImageView android:background="@drawable/mio_text_dot_black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/view_dimen_24" />
+        <TextView android:textSize="@dimen/text_font_size_42" android:textColor="@color/text_color_black_60" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/view_dimen_18" android:text="游客模式无法进行支付" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/view_dimen_72" android:layout_marginBottom="@dimen/view_dimen_72">
+        <TextView android:textSize="@dimen/text_font_size_48" android:textColor="@color/color_payment_dialog_cancel_blue_nor" android:gravity="center" android:id="@id/mio_dialog_verify_visitor_verify" android:background="@drawable/mio_selector_dialog_cancel_blue_line" android:layout_width="@dimen/view_dimen_390" android:layout_height="@dimen/view_dimen_120" android:text="返回实名注册" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/text_font_size_48" android:textColor="@color/color_white" android:gravity="center" android:id="@id/mio_dialog_verify_visitor_visitor" android:background="@drawable/mio_selector_dialog_cancel_blue" android:layout_width="@dimen/view_dimen_390" android:layout_height="@dimen/view_dimen_120" android:layout_marginLeft="@dimen/view_dimen_40" android:text="进入游客模式" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

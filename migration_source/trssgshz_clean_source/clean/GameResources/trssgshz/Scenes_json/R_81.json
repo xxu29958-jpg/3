@@ -1,0 +1,131 @@
+﻿{
+  "0x3b": [
+    {
+      "actorId": 1000,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1001,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1002,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1003,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1004,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1005,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1006,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 1007,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 6,
+      "type": 0,
+      "level": 29
+    },
+    {
+      "actorId": 66,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 147,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 139,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 908,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 907,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 911,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 904,
+      "type": 0,
+      "level": 0
+    }
+  ],
+  "0x3e": [
+    {
+      "actorId": 6,
+      "weaponGoodId": 54,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 13,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1173
+    },
+    {
+      "actorId": 66,
+      "weaponGoodId": 41,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 15,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1175
+    },
+    {
+      "actorId": 139,
+      "weaponGoodId": 46,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 14,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1180
+    }
+  ],
+  "0x3d": [
+    {
+      "goodId": 88,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 89,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 91,
+      "goodLevel": 0
+    }
+  ],
+  "0x3a": [
+    {
+      "value": 0,
+      "type": 1,
+      "num": 2000
+    }
+  ]
+}

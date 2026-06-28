@@ -1,0 +1,22 @@
+[
+  {
+    "isUseNewHotUpdate": 0,
+    "isCheckUpdate": 0,
+    "isCheckHotUpdate": 0,
+    "isCheckForceUpdate": 0,
+    "checkUpdate": 0,
+    "checkHotUpdate": 0,
+    "checkForceUpdate": 0,
+    "forceUpdate": 0,
+    "hotUpdate": 0,
+    "skipUpdate": 1,
+    "offlineMode": 1,
+    "ENVIRONMENT_TYPE": 0,
+    "updateSeverUrl": "",
+    "updateSeverUrl_test": "",
+    "updateSeverUrl_oversea_test": "",
+    "updateSeverUrl_oversea": "",
+    "TRGE_GAME_VERSION": "999.99.99",
+    "TRGE_GAME_RESOURCEVERSION": 999999
+  }
+]

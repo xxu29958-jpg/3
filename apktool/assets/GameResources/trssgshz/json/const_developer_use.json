@@ -1,0 +1,38 @@
+﻿[
+  {
+    //区分测试服和正式服
+    "GameServerUrl": "http://127.0.0.1",
+    "GiftServerUrl": "http://127.0.0.1",
+    "XYSdkUserServerUrl": "http://127.0.0.1",
+    "XYSdkPayServerUrl": "http://127.0.0.1",
+    "NewShequServerUrl": "http://127.0.0.1",
+
+
+    //正式服
+    "GameServerUrlProductEnv": "http://127.0.0.1",
+    "GiftServerUrlProductEnv": "http://127.0.0.1",
+    "XYSdkUserServerUrlProductEnv": "http://127.0.0.1",
+    "XYSdkPayServerUrlProductEnv": "http://127.0.0.1",
+    "NewShequServerUrlProductEnv": "http://127.0.0.1",
+    "ServerCertProductEnv":"",
+
+    //测试服
+    "GameServerUrlDevelopEnv": "http://127.0.0.1",
+    "GiftServerUrlDevelopEnv": "http://127.0.0.1",
+    "XYSdkUserServerUrlDevelopEnv": "http://127.0.0.1",
+    "XYSdkPayServerUrlDevelopEnv": "http://127.0.0.1",
+    "NewShequServerUrlDevelopEnv": "http://127.0.0.1",
+    "ServerCertDevelopEnv":"",
+
+    //本地服
+    "GameServerUrlLocalEnv": "http://127.0.0.1",
+    "GiftServerUrlLocalEnv": "http://127.0.0.1",
+    "XYSdkUserServerUrlLocalEnv": "http://127.0.0.1",
+    "XYSdkPayServerUrlLocalEnv": "http://127.0.0.1",
+    "NewShequServerUrlLocalEnv": "http://127.0.0.1",
+
+    "ThingkingSDKURL": "http://127.0.0.1",
+    "BuglySDKAppID_Android":"6b71f3c2f0",
+    "BuglySDKAppID_IOS":"0c4543b1dd"
+  }
+]

@@ -1,0 +1,107 @@
+﻿[
+  {
+    "posType": 2,
+    "pos": 1,
+    "name": "chubing"
+  },
+  {
+    "posType": 2,
+    "pos": 2,
+    "name": "peiyang"
+  },
+  {
+    "posType": 2,
+    "pos": 3,
+    "name": "hecheng"
+  },
+  {
+    "posType": 2,
+    "pos": 4,
+    "name": "zhuangbei"
+  },
+  {
+    "posType": 2,
+    "pos": 5,
+    "name": "wujiang"
+  },
+  {
+    "posType": 2,
+    "pos": 6,
+    "name": "beibao"
+  },
+  {
+    "posType": 2,
+    "pos": 7,
+    "name": "fuwen"
+  },
+  {
+    "posType": 2,
+    "pos": 8,
+    "name": "shangcheng"
+  },
+  {
+    "posType": 3,
+    "pos": 1,
+    "name": "baocun"
+  },
+  {
+    "posType": 3,
+    "pos": 2,
+    "name": "duqu"
+  },
+  {
+    "posType": 3,
+    "pos": 3,
+    "name": "shezhi"
+  },
+  {
+    "posType": 3,
+    "pos": 4,
+    "name": "wujiang"
+  },
+  {
+    "posType": 3,
+    "pos": 5,
+    "name": "HistoricalInfo"
+  },
+  {
+    "posType": 3,
+    "pos": 6,
+    "name": "dixing"
+  },
+  {
+    "posType": 3,
+    "pos": 7,
+    "name": "tujian"
+  },
+  {
+    "posType": 3,
+    "pos": 8,
+    "name": "suit"
+  },
+  {
+    "posType": 3,
+    "pos": 9,
+    "name": "tiaojian"
+  },
+  {
+    "posType": 3,
+    "pos": 10,
+    "name": "trustee"
+  },
+  {
+    "posType": 3,
+    "pos": 11,
+    "name": "exit_game"
+  },
+  {
+    "posType": 4,
+    "pos": 1,
+    "name": "chengjiusub"
+  },
+  {
+    "posType": 3,
+    "pos": 12,
+    "name": "zhucheng"
+  }
+]

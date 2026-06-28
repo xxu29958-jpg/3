@@ -1,0 +1,30 @@
+﻿{
+  "0x3d": [
+    {
+      "goodId": 90,
+      "goodLevel": 0
+    }
+  ],
+  "0x3b": [
+    {
+      "actorId": 61,
+      "type": 0,
+      "level": 29
+    }
+  ],
+  "0x3e": [
+    {
+      "actorId": 61,
+      "weaponGoodId": 35,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 21,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1248
+    }
+  ],
+  "0x6f": [
+    {
+      "goodId": 814
+    }
+  ]
+}

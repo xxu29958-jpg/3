@@ -1,0 +1,29 @@
+[
+  {
+    "GameServerUrl": "",
+    "GiftServerUrl": "",
+    "XYSdkUserServerUrl": "",
+    "XYSdkPayServerUrl": "",
+    "NewShequServerUrl": "",
+    "GameServerUrlProductEnv": "",
+    "GiftServerUrlProductEnv": "",
+    "XYSdkUserServerUrlProductEnv": "",
+    "XYSdkPayServerUrlProductEnv": "",
+    "NewShequServerUrlProductEnv": "",
+    "ServerCertProductEnv": "",
+    "GameServerUrlDevelopEnv": "",
+    "GiftServerUrlDevelopEnv": "",
+    "XYSdkUserServerUrlDevelopEnv": "",
+    "XYSdkPayServerUrlDevelopEnv": "",
+    "NewShequServerUrlDevelopEnv": "",
+    "ServerCertDevelopEnv": "",
+    "GameServerUrlLocalEnv": "",
+    "GiftServerUrlLocalEnv": "",
+    "XYSdkUserServerUrlLocalEnv": "",
+    "XYSdkPayServerUrlLocalEnv": "",
+    "NewShequServerUrlLocalEnv": "",
+    "ThingkingSDKURL": "",
+    "BuglySDKAppID_Android": "",
+    "BuglySDKAppID_IOS": ""
+  }
+]

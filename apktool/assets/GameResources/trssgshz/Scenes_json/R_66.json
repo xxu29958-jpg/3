@@ -1,0 +1,417 @@
+﻿{
+  "0x3d": [
+    {
+      "goodId": 1913,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1914,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1915,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1916,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1917,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1918,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1919,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1920,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1921,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1922,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1923,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1924,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1925,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1926,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1927,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1928,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1929,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1930,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1931,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1932,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 1933,
+      "goodLevel": 0
+    }
+  ],
+  "0x77": [
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 216
+    }
+  ],
+  "0x3b": [
+    {
+      "actorId": 23,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 5,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 18,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 21,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 27,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 22,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 209,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 20,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 28,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 29,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 2,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 4,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 8,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 10,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 11,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 12,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 14,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 16,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 17,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 20,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 34,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 31,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 35,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 33,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 15,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 36,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 22,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 27,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 28,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 29,
+      "type": 1,
+      "level": 0
+    }
+  ],
+  "0x3e": [
+    {
+      "actorId": 2,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 4,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 8,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 10,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 11,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 12,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 14,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 16,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 22,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 21,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 20,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 17,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 15,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 28,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 29,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 27,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 34,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 31,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 36,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 35,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 33,
+      "weaponGoodId": 2,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 2,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    }
+  ]
+}

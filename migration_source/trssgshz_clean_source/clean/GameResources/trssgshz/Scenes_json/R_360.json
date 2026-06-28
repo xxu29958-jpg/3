@@ -1,0 +1,185 @@
+﻿{
+  "0x91": [
+    {
+      "actorId": 1,
+      "type": 0,
+      "level": 89
+    },
+    {
+      "actorId": 2,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 3,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 4,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 5,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 6,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 7,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 8,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 9,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 10,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 11,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 12,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 18,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 16,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 17,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 13,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 19,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 14,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 27,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 15,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 22,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 23,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 28,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 29,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 20,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 21,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 24,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 30,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 31,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 35,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 36,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 33,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 338,
+      "type": 0,
+      "level": 0
+    }
+  ],
+  "0x3e": [
+    {
+      "actorId": 30,
+      "weaponGoodId": 1,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 1,
+      "coatGoodLevel": 0,
+      "assitGoodId": 66
+    }
+  ],
+  "0x3d": [
+    {
+      "goodId": 179,
+      "goodLevel": 0
+    }
+  ]
+}

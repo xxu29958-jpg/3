@@ -1,0 +1,188 @@
+﻿{
+  "0x77": [
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 101
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 103
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 106
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 104
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 102
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 105
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 119
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 202
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 224
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 365
+    }
+  ],
+  "0x3d": [
+    {
+      "goodId": 334,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 104,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 38,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 504,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 84,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 17,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 81,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 89,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 90,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 101,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 91,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 74,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 70,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 26,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 11,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 59,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 62,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 65,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 2,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 5,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 23,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 85,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 102,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 99,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 103,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 94,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 46,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 333,
+      "goodLevel": 0
+    }
+  ],
+  "0x59": [
+    {
+      "money": 1000,
+      "isEnd": 0,
+      "bonusArr": [
+        {
+          "goodId": 98,
+          "goodLevel": 0
+        },
+        {
+          "goodId": 104,
+          "goodLevel": 0
+        },
+        {
+          "goodId": 104,
+          "goodLevel": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/text_color_black_20" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/mio_bg_corner_white" android:paddingLeft="@dimen/view_dimen_64" android:paddingTop="@dimen/view_dimen_56" android:paddingRight="@dimen/view_dimen_64" android:paddingBottom="@dimen/view_dimen_56" android:layout_width="@dimen/view_dimen_980" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/view_dimen_64" android:paddingVertical="@dimen/view_dimen_56">
+        <ImageView android:id="@id/pay_fail_img" android:layout_width="@dimen/view_dimen_212" android:layout_height="@dimen/view_dimen_138" android:layout_marginTop="@dimen/view_dimen_44" android:layout_marginBottom="@dimen/view_dimen_54" android:src="@drawable/mio_real_name_pay_fail" />
+        <TextView android:textSize="@dimen/text_font_size_54" android:textStyle="bold" android:gravity="center" android:id="@id/pay_fail_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/view_dimen_20" android:text="@string/verify_pay_fail" />
+        <TextView android:textSize="@dimen/text_font_size_42" android:textColor="@color/text_color_black_40" android:gravity="center" android:id="@id/pay_fail_text_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/view_dimen_48" android:lineSpacingExtra="@dimen/view_dimen_20" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="@dimen/view_dimen_120">
+            <Button android:textSize="@dimen/text_font_size_54" android:textColor="@color/color_payment_dialog_cancel_blue_nor" android:gravity="center" android:id="@id/pay_fail_cancel_btn" android:background="@drawable/mio_selector_dialog_cancel_blue_line" android:layout_width="@dimen/view_dimen_390" android:layout_height="match_parent" android:layout_marginRight="@dimen/view_dimen_60" android:text="@string/btn_cancel" android:layout_weight="1.0" />
+            <Button android:textSize="@dimen/text_font_size_54" android:textColor="@android:color/white" android:gravity="center" android:id="@id/pay_fail_ok_btn" android:background="@drawable/mio_selector_dialog_cancel_blue" android:layout_width="@dimen/view_dimen_390" android:layout_height="match_parent" android:text="@string/btn_ok" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

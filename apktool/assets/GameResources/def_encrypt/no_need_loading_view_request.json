@@ -1,0 +1,14 @@
+[
+	{
+        "route":"forceCloseDHttpManagerWaitingView-disable"
+    },
+    {
+        "route":"/heartbeat"
+    },
+	{
+        "route":"/redDot/get"
+    },
+	{
+        "route":"/heartbeat/push"
+    }
+]

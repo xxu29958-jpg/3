@@ -1,0 +1,45 @@
+﻿{
+  "0x3b": [
+    {
+      "actorId": 519,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 520,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 521,
+      "type": 1,
+      "level": 0
+    }
+  ],
+  "0x3d": [
+    {
+      "goodId": 178,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 177,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 97,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 52,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 68,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 153,
+      "goodLevel": 0
+    }
+  ]
+}

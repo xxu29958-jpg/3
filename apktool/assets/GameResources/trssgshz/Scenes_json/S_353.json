@@ -1,0 +1,41 @@
+﻿{
+  "0x91": [
+    {
+      "actorId": 529,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 530,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 531,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 532,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 520,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 373,
+      "type": 255,
+      "level": 0
+    }
+  ],
+  "0x77": [
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 810
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+nth  vaddr      bind   type   lib name
+――――――――――――――――――――――――――――――――――――――
+1    ---------- LOCAL  NOTYPE
+2    ---------- LOCAL  NOTYPE
+8    ---------- LOCAL  NOTYPE
+9    ---------- LOCAL  NOTYPE
+10   ---------- LOCAL  NOTYPE
+11   ---------- GLOBAL FUNC       sigaction
+12   ---------- GLOBAL OBJ        environ
+13   ---------- GLOBAL FUNC       sigprocmask
+14   ---------- GLOBAL FUNC       dl_unwind_find_exidx
+15   ---------- GLOBAL FUNC       dladdr
+16   ---------- GLOBAL FUNC       bsd_signal
+19   ---------- LOCAL  NOTYPE
+21   ---------- LOCAL  NOTYPE
+1023 ---------- LOCAL  NOTYPE
+1025 ---------- LOCAL  NOTYPE
+1026 ---------- LOCAL  NOTYPE
+1027 ---------- LOCAL  NOTYPE
+1034 ---------- LOCAL  NOTYPE
+1039 ---------- LOCAL  NOTYPE
+1045 ---------- LOCAL  NOTYPE
+1057 ---------- LOCAL  NOTYPE
+1058 ---------- LOCAL  NOTYPE
+1060 ---------- LOCAL  NOTYPE

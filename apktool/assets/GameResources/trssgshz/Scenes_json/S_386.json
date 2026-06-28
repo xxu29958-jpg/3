@@ -1,0 +1,71 @@
+﻿{
+  "0x3b": [
+    {
+      "actorId": 4401,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 4401,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 4402,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 4402,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 4403,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 4403,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 4408,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 4407,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 4406,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 4404,
+      "type": 1,
+      "level": 0
+    },
+    {
+      "actorId": 4405,
+      "type": 1,
+      "level": 0
+    }
+  ],
+  "0x77": [
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 831
+    },
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 834
+    }
+  ]
+}

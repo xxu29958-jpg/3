@@ -1,0 +1,463 @@
+{
+  "tool": "radare2",
+  "radare2": "E:/trssgshz_reverse_tools/radare2-6.1.8-w64/radare2-6.1.8-w64/bin/radare2.exe",
+  "rabin2": "E:/trssgshz_reverse_tools/radare2-6.1.8-w64/radare2-6.1.8-w64/bin/rabin2.exe",
+  "rasm2": "E:/trssgshz_reverse_tools/radare2-6.1.8-w64/radare2-6.1.8-w64/bin/rasm2.exe",
+  "chunk_size": 1048576,
+  "arm_default": "thumb",
+  "input_root": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib",
+  "output_root": "E:/trssgshz_reverse_repo/native_radare2",
+  "library_count": 14,
+  "failure_count": 0,
+  "libraries": [
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/arm64-v8a/libBugly.so",
+      "abi": "arm64-v8a",
+      "size": 190656,
+      "segments": [
+        {
+          "index": 0,
+          "offset": 0,
+          "vaddr": 0,
+          "filesz": 183312,
+          "memsz": 183312,
+          "flags": 5
+        }
+      ],
+      "rabin2": {
+        "outputs": {
+          "info": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libBugly.so.info.txt",
+          "sections": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libBugly.so.sections.txt",
+          "imports": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libBugly.so.imports.txt",
+          "exports": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libBugly.so.exports.txt",
+          "symbols": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libBugly.so.symbols.txt",
+          "strings": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libBugly.so.strings.txt",
+          "libraries": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libBugly.so.libraries.txt",
+          "relocs": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libBugly.so.relocs.txt"
+        },
+        "errors": {}
+      },
+      "disasm": {
+        "asm": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libBugly.so.asm",
+        "errors": []
+      }
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/arm64-v8a/libBugly_Native.so",
+      "abi": "arm64-v8a",
+      "size": 195200,
+      "segments": [
+        {
+          "index": 0,
+          "offset": 0,
+          "vaddr": 0,
+          "filesz": 186304,
+          "memsz": 186304,
+          "flags": 5
+        }
+      ],
+      "rabin2": {
+        "outputs": {
+          "info": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libBugly_Native.so.info.txt",
+          "sections": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libBugly_Native.so.sections.txt",
+          "imports": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libBugly_Native.so.imports.txt",
+          "exports": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libBugly_Native.so.exports.txt",
+          "symbols": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libBugly_Native.so.symbols.txt",
+          "strings": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libBugly_Native.so.strings.txt",
+          "libraries": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libBugly_Native.so.libraries.txt",
+          "relocs": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libBugly_Native.so.relocs.txt"
+        },
+        "errors": {}
+      },
+      "disasm": {
+        "asm": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libBugly_Native.so.asm",
+        "errors": []
+      }
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/arm64-v8a/libc++_shared.so",
+      "abi": "arm64-v8a",
+      "size": 976832,
+      "segments": [
+        {
+          "index": 0,
+          "offset": 0,
+          "vaddr": 0,
+          "filesz": 947776,
+          "memsz": 947776,
+          "flags": 5
+        }
+      ],
+      "rabin2": {
+        "outputs": {
+          "info": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libc++_shared.so.info.txt",
+          "sections": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libc++_shared.so.sections.txt",
+          "imports": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libc++_shared.so.imports.txt",
+          "exports": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libc++_shared.so.exports.txt",
+          "symbols": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libc++_shared.so.symbols.txt",
+          "strings": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libc++_shared.so.strings.txt",
+          "libraries": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libc++_shared.so.libraries.txt",
+          "relocs": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libc++_shared.so.relocs.txt"
+        },
+        "errors": {}
+      },
+      "disasm": {
+        "asm": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libc++_shared.so.asm",
+        "errors": []
+      }
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/arm64-v8a/libFairGuard.so",
+      "abi": "arm64-v8a",
+      "size": 5345456,
+      "segments": [
+        {
+          "index": 0,
+          "offset": 0,
+          "vaddr": 0,
+          "filesz": 5313000,
+          "memsz": 5313000,
+          "flags": 5
+        }
+      ],
+      "rabin2": {
+        "outputs": {
+          "info": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libFairGuard.so.info.txt",
+          "sections": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libFairGuard.so.sections.txt",
+          "imports": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libFairGuard.so.imports.txt",
+          "exports": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libFairGuard.so.exports.txt",
+          "symbols": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libFairGuard.so.symbols.txt",
+          "strings": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libFairGuard.so.strings.txt",
+          "libraries": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libFairGuard.so.libraries.txt",
+          "relocs": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libFairGuard.so.relocs.txt"
+        },
+        "errors": {}
+      },
+      "disasm": {
+        "asm": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libFairGuard.so.asm",
+        "errors": []
+      }
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/arm64-v8a/libMyGame.so",
+      "abi": "arm64-v8a",
+      "size": 31756528,
+      "segments": [
+        {
+          "index": 0,
+          "offset": 0,
+          "vaddr": 0,
+          "filesz": 31724008,
+          "memsz": 31724008,
+          "flags": 5
+        }
+      ],
+      "rabin2": {
+        "outputs": {
+          "info": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libMyGame.so.info.txt",
+          "sections": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libMyGame.so.sections.txt",
+          "imports": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libMyGame.so.imports.txt",
+          "exports": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libMyGame.so.exports.txt",
+          "symbols": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libMyGame.so.symbols.txt",
+          "strings": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libMyGame.so.strings.txt",
+          "libraries": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libMyGame.so.libraries.txt",
+          "relocs": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libMyGame.so.relocs.txt"
+        },
+        "errors": {}
+      },
+      "disasm": {
+        "asm": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libMyGame.so.asm",
+        "errors": []
+      }
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/arm64-v8a/libNetHTProtect.so",
+      "abi": "arm64-v8a",
+      "size": 4030928,
+      "segments": [
+        {
+          "index": 0,
+          "offset": 0,
+          "vaddr": 0,
+          "filesz": 3951564,
+          "memsz": 3951564,
+          "flags": 5
+        }
+      ],
+      "rabin2": {
+        "outputs": {
+          "info": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libNetHTProtect.so.info.txt",
+          "sections": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libNetHTProtect.so.sections.txt",
+          "imports": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libNetHTProtect.so.imports.txt",
+          "exports": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libNetHTProtect.so.exports.txt",
+          "symbols": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libNetHTProtect.so.symbols.txt",
+          "strings": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libNetHTProtect.so.strings.txt",
+          "libraries": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libNetHTProtect.so.libraries.txt",
+          "relocs": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libNetHTProtect.so.relocs.txt"
+        },
+        "errors": {}
+      },
+      "disasm": {
+        "asm": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libNetHTProtect.so.asm",
+        "errors": []
+      }
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/arm64-v8a/libqkcheck.so",
+      "abi": "arm64-v8a",
+      "size": 14016,
+      "segments": [
+        {
+          "index": 0,
+          "offset": 0,
+          "vaddr": 0,
+          "filesz": 8824,
+          "memsz": 8824,
+          "flags": 5
+        }
+      ],
+      "rabin2": {
+        "outputs": {
+          "info": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libqkcheck.so.info.txt",
+          "sections": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libqkcheck.so.sections.txt",
+          "imports": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libqkcheck.so.imports.txt",
+          "exports": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libqkcheck.so.exports.txt",
+          "symbols": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libqkcheck.so.symbols.txt",
+          "strings": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libqkcheck.so.strings.txt",
+          "libraries": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libqkcheck.so.libraries.txt",
+          "relocs": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libqkcheck.so.relocs.txt"
+        },
+        "errors": {}
+      },
+      "disasm": {
+        "asm": "E:/trssgshz_reverse_repo/native_radare2/arm64-v8a/libqkcheck.so.asm",
+        "errors": []
+      }
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/armeabi-v7a/libBugly.so",
+      "abi": "armeabi-v7a",
+      "size": 165628,
+      "segments": [
+        {
+          "index": 2,
+          "offset": 0,
+          "vaddr": 0,
+          "filesz": 158779,
+          "memsz": 158779,
+          "flags": 5
+        }
+      ],
+      "rabin2": {
+        "outputs": {
+          "info": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libBugly.so.info.txt",
+          "sections": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libBugly.so.sections.txt",
+          "imports": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libBugly.so.imports.txt",
+          "exports": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libBugly.so.exports.txt",
+          "symbols": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libBugly.so.symbols.txt",
+          "strings": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libBugly.so.strings.txt",
+          "libraries": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libBugly.so.libraries.txt",
+          "relocs": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libBugly.so.relocs.txt"
+        },
+        "errors": {}
+      },
+      "disasm": {
+        "asm": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libBugly.so.asm",
+        "errors": []
+      }
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/armeabi-v7a/libBugly_Native.so",
+      "abi": "armeabi-v7a",
+      "size": 182320,
+      "segments": [
+        {
+          "index": 1,
+          "offset": 0,
+          "vaddr": 0,
+          "filesz": 176916,
+          "memsz": 176916,
+          "flags": 5
+        }
+      ],
+      "rabin2": {
+        "outputs": {
+          "info": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libBugly_Native.so.info.txt",
+          "sections": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libBugly_Native.so.sections.txt",
+          "imports": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libBugly_Native.so.imports.txt",
+          "exports": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libBugly_Native.so.exports.txt",
+          "symbols": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libBugly_Native.so.symbols.txt",
+          "strings": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libBugly_Native.so.strings.txt",
+          "libraries": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libBugly_Native.so.libraries.txt",
+          "relocs": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libBugly_Native.so.relocs.txt"
+        },
+        "errors": {}
+      },
+      "disasm": {
+        "asm": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libBugly_Native.so.asm",
+        "errors": []
+      }
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/armeabi-v7a/libc++_shared.so",
+      "abi": "armeabi-v7a",
+      "size": 661056,
+      "segments": [
+        {
+          "index": 1,
+          "offset": 0,
+          "vaddr": 0,
+          "filesz": 640898,
+          "memsz": 640898,
+          "flags": 5
+        }
+      ],
+      "rabin2": {
+        "outputs": {
+          "info": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libc++_shared.so.info.txt",
+          "sections": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libc++_shared.so.sections.txt",
+          "imports": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libc++_shared.so.imports.txt",
+          "exports": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libc++_shared.so.exports.txt",
+          "symbols": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libc++_shared.so.symbols.txt",
+          "strings": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libc++_shared.so.strings.txt",
+          "libraries": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libc++_shared.so.libraries.txt",
+          "relocs": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libc++_shared.so.relocs.txt"
+        },
+        "errors": {}
+      },
+      "disasm": {
+        "asm": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libc++_shared.so.asm",
+        "errors": []
+      }
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/armeabi-v7a/libFairGuard.so",
+      "abi": "armeabi-v7a",
+      "size": 2866672,
+      "segments": [
+        {
+          "index": 2,
+          "offset": 0,
+          "vaddr": 0,
+          "filesz": 2831728,
+          "memsz": 2831728,
+          "flags": 5
+        }
+      ],
+      "rabin2": {
+        "outputs": {
+          "info": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libFairGuard.so.info.txt",
+          "sections": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libFairGuard.so.sections.txt",
+          "imports": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libFairGuard.so.imports.txt",
+          "exports": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libFairGuard.so.exports.txt",
+          "symbols": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libFairGuard.so.symbols.txt",
+          "strings": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libFairGuard.so.strings.txt",
+          "libraries": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libFairGuard.so.libraries.txt",
+          "relocs": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libFairGuard.so.relocs.txt"
+        },
+        "errors": {}
+      },
+      "disasm": {
+        "asm": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libFairGuard.so.asm",
+        "errors": []
+      }
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/armeabi-v7a/libMyGame.so",
+      "abi": "armeabi-v7a",
+      "size": 21958200,
+      "segments": [
+        {
+          "index": 2,
+          "offset": 0,
+          "vaddr": 0,
+          "filesz": 21923184,
+          "memsz": 21923184,
+          "flags": 5
+        }
+      ],
+      "rabin2": {
+        "outputs": {
+          "info": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libMyGame.so.info.txt",
+          "sections": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libMyGame.so.sections.txt",
+          "imports": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libMyGame.so.imports.txt",
+          "exports": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libMyGame.so.exports.txt",
+          "symbols": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libMyGame.so.symbols.txt",
+          "strings": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libMyGame.so.strings.txt",
+          "libraries": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libMyGame.so.libraries.txt",
+          "relocs": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libMyGame.so.relocs.txt"
+        },
+        "errors": {}
+      },
+      "disasm": {
+        "asm": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libMyGame.so.asm",
+        "errors": []
+      }
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/armeabi-v7a/libNetHTProtect.so",
+      "abi": "armeabi-v7a",
+      "size": 2683712,
+      "segments": [
+        {
+          "index": 1,
+          "offset": 0,
+          "vaddr": 0,
+          "filesz": 2633484,
+          "memsz": 2633484,
+          "flags": 5
+        }
+      ],
+      "rabin2": {
+        "outputs": {
+          "info": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libNetHTProtect.so.info.txt",
+          "sections": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libNetHTProtect.so.sections.txt",
+          "imports": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libNetHTProtect.so.imports.txt",
+          "exports": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libNetHTProtect.so.exports.txt",
+          "symbols": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libNetHTProtect.so.symbols.txt",
+          "strings": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libNetHTProtect.so.strings.txt",
+          "libraries": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libNetHTProtect.so.libraries.txt",
+          "relocs": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libNetHTProtect.so.relocs.txt"
+        },
+        "errors": {}
+      },
+      "disasm": {
+        "asm": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libNetHTProtect.so.asm",
+        "errors": []
+      }
+    },
+    {
+      "input": "E:/trssgshz_reverse_repo/decrypted_full_apk/lib/armeabi-v7a/libqkcheck.so",
+      "abi": "armeabi-v7a",
+      "size": 17888,
+      "segments": [
+        {
+          "index": 1,
+          "offset": 0,
+          "vaddr": 0,
+          "filesz": 14494,
+          "memsz": 14494,
+          "flags": 5
+        }
+      ],
+      "rabin2": {
+        "outputs": {
+          "info": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libqkcheck.so.info.txt",
+          "sections": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libqkcheck.so.sections.txt",
+          "imports": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libqkcheck.so.imports.txt",
+          "exports": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libqkcheck.so.exports.txt",
+          "symbols": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libqkcheck.so.symbols.txt",
+          "strings": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libqkcheck.so.strings.txt",
+          "libraries": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libqkcheck.so.libraries.txt",
+          "relocs": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libqkcheck.so.relocs.txt"
+        },
+        "errors": {}
+      },
+      "disasm": {
+        "asm": "E:/trssgshz_reverse_repo/native_radare2/armeabi-v7a/libqkcheck.so.asm",
+        "errors": []
+      }
+    }
+  ],
+  "failures": []
+}

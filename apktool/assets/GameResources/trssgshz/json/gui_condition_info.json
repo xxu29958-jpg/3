@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "condition_type": 1,
+    "condition": "104&106",
+    "condition_expend": "1&1",
+    "info": "0&",
+    "popup": 0
+  },
+  {
+    "id": 2,
+    "condition_type": 2,
+    "condition": "106&104",
+    "condition_expend": "1000&2",
+    "info": "0&",
+    "popup": 0
+  }
+]

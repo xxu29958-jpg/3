@@ -1,0 +1,249 @@
+0x00000140 Android
+0x0000014c r16-beta2
+0x0000018c 4414007
+0x000006b1 __cxa_finalize
+0x000006c5 libc.so
+0x000006cd libqkcheck.so
+0x000006db __cxa_atexit
+0x000006e8 Java_com_game_apkverify_Check_getAPKCharacteristic
+0x0000071b _Z18getX509CertificateP7_JNIEnvP8_jobject
+0x00000745 _Z10get_digestP7_JNIEnvP8_jobjectPKc
+0x0000076a _Znaj
+0x00000770 LIBC_O
+0x00000777 libstdc++.so
+0x00000784 strcpy
+0x0000078b strcat
+0x00000792 __aeabi_memcpy
+0x000007a1 _Z7get_md5P7_JNIEnvPc
+0x000007b7 _ZdaPv
+0x000007be strlen
+0x000007c5 __aeabi_unwind_cpp_pr1
+0x000007dc Java_com_game_apkverify_Check_getSignInfo
+0x00000806 _Z18getCertificateInfoP7_JNIEnvP8_jobject
+0x00000830 __aeabi_unwind_cpp_pr0
+0x00000847 _ZN7_JNIEnv16CallObjectMethodEP8_jobjectP10_jmethodIDz
+0x0000087e _ZN7_JNIEnv22CallStaticObjectMethodEP7_jclassP10_jmethodIDz
+0x000008ba __stack_chk_fail
+0x000008cb __stack_chk_guard
+0x000008dd _ZN7_JNIEnv9NewObjectEP7_jclassP10_jmethodIDz
+0x0000090b _Z10check_sha1PcPKc
+0x0000091f strcmp
+0x00000926 _Z15deal_check_failP7_JNIEnvP8_jobject
+0x0000094d _ZN7_JNIEnv24CallNonvirtualVoidMethodEP8_jobjectP7_jclassP10_jmethodIDz
+0x00000995 _ZN7_JNIEnv14CallVoidMethodEP8_jobjectP10_jmethodIDz
+0x000009ca __bss_start
+0x000009db _edata
+0x000009e2 abort
+0x000009e8 memcpy
+0x000009ef __gnu_Unwind_Find_exidx
+0x00000a07 __aeabi_unwind_cpp_pr2
+0x00000a1e __gnu_Unwind_Restore_VFP_D
+0x00000a39 __gnu_Unwind_Restore_VFP
+0x00000a52 __gnu_Unwind_Restore_VFP_D_16_to_31
+0x00000a76 __gnu_Unwind_Restore_WMMXD
+0x00000a91 __gnu_Unwind_Restore_WMMXC
+0x00000aac restore_core_regs
+0x00000abe _Unwind_GetCFA
+0x00000acd __gnu_Unwind_RaiseException
+0x00000ae9 __gnu_Unwind_ForcedUnwind
+0x00000b03 __gnu_Unwind_Resume
+0x00000b17 __gnu_Unwind_Resume_or_Rethrow
+0x00000b36 _Unwind_Complete
+0x00000b47 _Unwind_DeleteException
+0x00000b5f _Unwind_VRS_Get
+0x00000b6f _Unwind_VRS_Set
+0x00000b7f __gnu_Unwind_Backtrace
+0x00000b96 __cxa_begin_cleanup
+0x00000baa __cxa_type_match
+0x00000bbb __gnu_unwind_execute
+0x00000bd0 __cxa_call_unexpected
+0x00000be6 _Unwind_VRS_Pop
+0x00000bf6 __gnu_Unwind_Save_VFP_D
+0x00000c0e __gnu_Unwind_Save_VFP
+0x00000c24 __gnu_Unwind_Save_VFP_D_16_to_31
+0x00000c45 __gnu_Unwind_Save_WMMXD
+0x00000c5d __gnu_Unwind_Save_WMMXC
+0x00000c75 __restore_core_regs
+0x00000c89 ___Unwind_RaiseException
+0x00000ca2 _Unwind_RaiseException
+0x00000cb9 ___Unwind_Resume
+0x00000cca _Unwind_Resume
+0x00000cd9 ___Unwind_Resume_or_Rethrow
+0x00000cf5 _Unwind_Resume_or_Rethrow
+0x00000d0f ___Unwind_ForcedUnwind
+0x00000d26 _Unwind_ForcedUnwind
+0x00000d3b ___Unwind_Backtrace
+0x00000d4f _Unwind_Backtrace
+0x00000d61 __gnu_unwind_frame
+0x00000d74 _Unwind_GetRegionStart
+0x00000d8b _Unwind_GetLanguageSpecificData
+0x00000dab _Unwind_GetDataRelBase
+0x00000dc2 _Unwind_GetTextRelBase
+0x00000dd9 libm.so
+0x00000de1 liblog.so
+0x00000deb libjnigraphics.so
+0x00000dfd libdl.so
+0x00001561 F hAF
+0x00001581 G(D!0
+0x000015a9 I(D!"yD
+0x000015b4  hAFRF
+0x000015c1 G F)F
+0x00001617 F h<K<
+0x0000162b F F)F
+0x00001635 F h1F
+0x0000163f G h6I
+0x00001645 iyD F
+0x0000164d F h3J)F3K
+0x00001659 azD{D F
+0x00001663 F hAF
+0x00001671 F F)F2F
+0x0000167d F h)J*
+0x00001689 `zD F
+0x00001691 F FAFKF
+0x0000169d F h)F
+0x000016a7 G hAF
+0x000016b5 F hAF
+0x00001710 getEncoded
+0x0000172c ([B)[B
+0x00001734 0123456789ABCDEF
+0x000017eb F hYF
+0x00001805 ` FCF
+0x0000180d FGHYFxD
+0x0000181d F h1F
+0x00001829 F h@JAK
+0x00001833 PzD{D F
+0x0000183d F F1F*F
+0x0000184a  hQFCF
+0x00001859 F FYF
+0x00001861 F F*F
+0x00001869 F hIF
+0x00001887 F FYF
+0x00001893 F FYF
+0x000018ad G h1F
+0x000018bd G hAF
+0x000018cb F h1F
+0x000018d9 G hQF
+0x000018e7 F h1F
+0x00001900 getSubjectDN
+0x00001910 ()Ljava/security/Principal;
+0x00001938 getIssuerDN
+0x00001977 F F)F
+0x00001995 `{D F
+0x0000199d F F)F
+0x000019b9 G hIF
+0x000019c5 F hrJs
+0x000019d1 `zD F
+0x000019d9 F h)F
+0x000019e3 G@ IF
+0x000019ea  F2FCF
+0x00001a05 G h1F
+0x00001a11 F hnKo
+0x00001a25 F h)F
+0x00001a2f G h1FBF
+0x00001a51 F h1F
+0x00001a5b G hAF
+0x00001a67 F h]J1F]K
+0x00001a73 PzD{D F
+0x00001a7d F h1F
+0x00001a87 G FAF*F
+0x00001a93 F hTI
+0x00001a99 iyD F
+0x00001aa1 F hQJ1FQK
+0x00001aad PzD{D F
+0x00001ab7 F F1FCF
+0x00001ac3 F hKI
+0x00001ac9 iyD F
+0x00001ad1 F hHJ1FHK
+0x00001add QzD{D F
+0x00001ae7 F hEI
+0x00001aef "yD F
+0x00001af7 F F1F*F
+0x00001b03 F h?J1F?K
+0x00001b0f PzD{D F
+0x00001b19 F FIFCF
+0x00001b25 F h1F
+0x00001b44 getPackageManager
+0x00001b58 ()Landroid/content/pm/PackageManager;
+0x00001b84 getPackageName
+0x00001b98 (Ljava/lang/String;I)Landroid/content/pm/PackageInfo;
+0x00001bd4 signatures
+0x00001c85 F(FAF2F
+0x00001ca4 android/app/Activity
+0x00001cbc finish
+0x00001d1b F hiI
+0x00001d21 iyD F
+0x00001d29 F hfJ)FfK
+0x00001d35 azD{D F
+0x00001d4f F F)F2F
+0x00001d5b F hAF
+0x00001d69 F h)F
+0x00001d8d FUH)FxD
+0x00001dad F hMKN
+0x00001db9 P{D F
+0x00001dc3 F FQFKF
+0x00001dce  h1FHJCF
+0x00001dd9 PzD F
+0x00001de1 F FQF
+0x00001df7 F hEJE
+0x00001e03 PzD F
+0x00001e0b F FAF
+0x00001e19 F hIF
+0x00001e25 F h<J=
+0x00001e31 PzD F
+0x00001e39 F FIF
+0x00001e43 F hYF
+0x00001e5d G hQF
+0x00001e8f G hAF
+0x00001e99 G hIF
+0x00001ea3 G h1F
+0x00001ead G hYF
+0x00001ed8 getBytes
+0x00001eec update
+0x00001ef8 java/math/BigInteger
+0x00001f14 (I[B)V
+0x00001f20 (I)Ljava/lang/String;
+0x000036e0 526b7295424a894979a5bf5c4a9c3123
+0x00003706 java/security/MessageDigest
+0x00003722 getInstance
+0x0000372e (Ljava/lang/String;)Ljava/security/MessageDigest;
+0x00003760 digest
+0x00003767 toString
+0x00003770 ()Ljava/lang/String;
+0x00003785 getPackageInfo
+0x00003794 [Landroid/content/pm/Signature;
+0x000037b4 toByteArray
+0x000037c0 java/io/ByteArrayInputStream
+0x000037dd <init>
+0x000037e4 ([B)V
+0x000037ea java/security/cert/CertificateFactory
+0x00003810 (Ljava/lang/String;)Ljava/security/cert/CertificateFactory;
+0x0000384c X.509
+0x00003852 generateCertificate
+0x00003866 (Ljava/io/InputStream;)Ljava/security/cert/Certificate;
+0x00004005 GCC: (GNU) 4.9.x 20150123 (prerelease)
+0x0000402c Android clang version 5.0.300080  (based on LLVM 5.0.300080)
+0x0000407c gold 1.12
+0x0000408d aeabi
+0x00004099 cortex-a8
+0x000040c4 .shstrtab
+0x000040ce .note.android.ident
+0x000040e2 .note.gnu.build-id
+0x000040f5 .dynsym
+0x000040fd .dynstr
+0x00004105 .hash
+0x0000410b .gnu.version
+0x00004118 .gnu.version_d
+0x00004127 .gnu.version_r
+0x00004136 .rel.dyn
+0x0000413f .rel.plt
+0x00004148 .text
+0x0000414e .ARM.extab
+0x00004159 .ARM.exidx
+0x00004164 .rodata
+0x0000416c .fini_array
+0x00004178 .init_array
+0x00004184 .dynamic
+0x00004192 .data
+0x0000419d .comment
+0x000041a6 .note.gnu.gold-version
+0x000041bd .ARM.attributes

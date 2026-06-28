@@ -1,0 +1,59 @@
+﻿{
+  "0x59": [
+    {
+      "money": 2000,
+      "isEnd": 0,
+      "bonusArr": [
+        {
+          "goodId": 65536,
+          "goodLevel": 0
+        },
+        {
+          "goodId": 65536,
+          "goodLevel": 0
+        },
+        {
+          "goodId": 65536,
+          "goodLevel": 0
+        }
+      ]
+    }
+  ],
+  "0x3b": [
+    {
+      "actorId": 3581,
+      "type": 255,
+      "level": 90
+    },
+    {
+      "actorId": 567,
+      "type": 255,
+      "level": 90
+    },
+    {
+      "actorId": 568,
+      "type": 255,
+      "level": 90
+    },
+    {
+      "actorId": 569,
+      "type": 255,
+      "level": 90
+    },
+    {
+      "actorId": 570,
+      "type": 255,
+      "level": 90
+    },
+    {
+      "actorId": 571,
+      "type": 255,
+      "level": 90
+    },
+    {
+      "actorId": 572,
+      "type": 255,
+      "level": 90
+    }
+  ]
+}

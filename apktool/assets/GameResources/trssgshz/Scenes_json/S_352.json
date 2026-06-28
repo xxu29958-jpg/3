@@ -1,0 +1,151 @@
+﻿{
+  "0x3e": [
+    {
+      "actorId": 315,
+      "weaponGoodId": 1080,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 422,
+      "coatGoodLevel": 0,
+      "assitGoodId": 403
+    },
+    {
+      "actorId": 318,
+      "weaponGoodId": 282,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 1171,
+      "coatGoodLevel": 0,
+      "assitGoodId": 903
+    },
+    {
+      "actorId": 319,
+      "weaponGoodId": 282,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 1171,
+      "coatGoodLevel": 0,
+      "assitGoodId": 271
+    },
+    {
+      "actorId": 315,
+      "weaponGoodId": 1077,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 218,
+      "coatGoodLevel": 0,
+      "assitGoodId": 115
+    },
+    {
+      "actorId": 318,
+      "weaponGoodId": 282,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 1030,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    },
+    {
+      "actorId": 319,
+      "weaponGoodId": 282,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 1030,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1
+    }
+  ],
+  "0x3b": [
+    {
+      "actorId": 3900,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 519,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 381,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 382,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 383,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 384,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 520,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 427,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 428,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 429,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 430,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 521,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 467,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 468,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 469,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 470,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 359,
+      "type": 255,
+      "level": 0
+    },
+    {
+      "actorId": 360,
+      "type": 255,
+      "level": 0
+    }
+  ],
+  "0x77": [
+    {
+      "value": 5300,
+      "type": 2,
+      "num": 809
+    }
+  ]
+}

@@ -1,0 +1,2298 @@
+﻿[
+  {
+    "gkid": 1,
+    "gkname": "大兴山之战",
+    "buyid": "88",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 2,
+    "gkname": "曲阳围城战",
+    "buyid": "88&93&95",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 3,
+    "gkname": "石门攻击战",
+    "buyid": "88",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 4,
+    "gkname": "汜水关之战 壹",
+    "buyid": "88",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 5,
+    "gkname": "汜水关之战 贰",
+    "buyid": "88",
+    "openhid": 1,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 6,
+    "gkname": "虎牢关会战",
+    "buyid": "88&93",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 7,
+    "gkname": "磐河救援战",
+    "buyid": "88",
+    "openhid": 1,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 8,
+    "gkname": "界桥生死战",
+    "buyid": "88&89&93&95",
+    "openhid": 26,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 9,
+    "gkname": "北海救援战",
+    "buyid": "88&93&94&95&96",
+    "openhid": 1,
+    "buyhid": 26,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 10,
+    "gkname": "徐州破围战",
+    "buyid": "84&88&89&93&94&95&96",
+    "openhid": 26,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 11,
+    "gkname": "盱眙破敌战",
+    "buyid": "84&88&89&93&94&95&96",
+    "openhid": 28,
+    "buyhid": 27,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 12,
+    "gkname": "广陵防御战",
+    "buyid": "88&89&93&94&95&96&98",
+    "openhid": 26,
+    "buyhid": 29,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 13,
+    "gkname": "小沛突围战 壹",
+    "buyid": "88&89&93&94&95&96&98",
+    "openhid": 26,
+    "buyhid": 29,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 14,
+    "gkname": "寿春包围战",
+    "buyid": "80&83&88&89&93&94&95&96&98",
+    "openhid": 26,
+    "buyhid": 29,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 15,
+    "gkname": "小沛突围战 贰",
+    "buyid": "83&88&89&93&94&95&96&98",
+    "openhid": 27,
+    "buyhid": 29,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 16,
+    "gkname": "夏丘突破战",
+    "buyid": "80&83&84&88&89&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 26,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 17,
+    "gkname": "彭城夹击战",
+    "buyid": "80&83&84&88&89&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 26,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 18,
+    "gkname": "下邳攻坚战",
+    "buyid": "80&83&84&85&88&89&93&94&95&96&98",
+    "openhid": 26,
+    "buyhid": 29,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 19,
+    "gkname": "白门楼之战",
+    "buyid": "88",
+    "openhid": 1,
+    "buyhid": 26,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 20,
+    "gkname": "袁术歼灭战",
+    "buyid": "88&89&93&94&95&96&98",
+    "openhid": 26,
+    "buyhid": 29,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 21,
+    "gkname": "张飞擒敌战",
+    "buyid": "88",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 22,
+    "gkname": "徐州逃亡战",
+    "buyid": "80&83&84&85&88&89&93&94&95&96&98",
+    "openhid": 17,
+    "buyhid": 26,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 23,
+    "gkname": "白马突袭战",
+    "buyid": "88",
+    "openhid": 1,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 24,
+    "gkname": "延津追击战",
+    "buyid": "80&83&84&88&89&93&94&95&96",
+    "openhid": 17,
+    "buyhid": 29,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 25,
+    "gkname": "千里走单骑",
+    "buyid": "88",
+    "openhid": 1,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 26,
+    "gkname": "叶县歼敌战",
+    "buyid": "80&83&84&85&88&89&93&94&95&96",
+    "openhid": 17,
+    "buyhid": 27,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 27,
+    "gkname": "穰山突围战",
+    "buyid": "80&83&84&85&88&89&93&94&95&96",
+    "openhid": 28,
+    "buyhid": 26,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 28,
+    "gkname": "火烧博望",
+    "buyid": "80&83&84&85&88&89&93&94&95&96&98",
+    "openhid": 28,
+    "buyhid": 27,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 29,
+    "gkname": "马跃檀溪",
+    "buyid": "88&89&93&94&95&96&98",
+    "openhid": 1,
+    "buyhid": 4,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 30,
+    "gkname": "八门金锁阵",
+    "buyid": "80&83&84&85&88&89&93&94&95&96&98",
+    "openhid": 27,
+    "buyhid": 29,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 31,
+    "gkname": "汉津救援战",
+    "buyid": "88",
+    "openhid": 26,
+    "buyhid": 26,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 32,
+    "gkname": "当阳之战 壹",
+    "buyid": "80&83&84&85&88&89&93&94&95&96&98",
+    "openhid": 14,
+    "buyhid": 29,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 33,
+    "gkname": "当阳之战 贰",
+    "buyid": "88",
+    "openhid": 17,
+    "buyhid": 29,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 34,
+    "gkname": "当阳之战 叁",
+    "buyid": "88",
+    "openhid": 26,
+    "buyhid": 29,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 35,
+    "gkname": "樊口争夺战",
+    "buyid": "80&83&84&85&88&89&93&94&95&96&98",
+    "openhid": 14,
+    "buyhid": 34,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 36,
+    "gkname": "华容追击战",
+    "buyid": "80&83&84&85&88&89&93&94&95&96&98",
+    "openhid": 34,
+    "buyhid": 10,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 37,
+    "gkname": "长沙攻击战",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&98",
+    "openhid": 14,
+    "buyhid": 10,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 38,
+    "gkname": "零陵攻击战",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&98",
+    "openhid": 26,
+    "buyhid": 27,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 39,
+    "gkname": "武陵攻击战",
+    "buyid": "88&89&90&93&94&95&96&98",
+    "openhid": 13,
+    "buyhid": 29,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 40,
+    "gkname": "桂阳攻击战",
+    "buyid": "88&89&90&93&94&95&96&98",
+    "openhid": 34,
+    "buyhid": 10,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 41,
+    "gkname": "南郡夺取战",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&98",
+    "openhid": 14,
+    "buyhid": 10,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 42,
+    "gkname": "北道阻击战",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&98",
+    "openhid": 15,
+    "buyhid": 13,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 43,
+    "gkname": "渭河突围战",
+    "buyid": "88&89",
+    "openhid": 208,
+    "buyhid": 208,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 44,
+    "gkname": "葭萌夺取战",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&98",
+    "openhid": 14,
+    "buyhid": 13,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 45,
+    "gkname": "截江夺阿斗",
+    "buyid": "88&89&90&93&94&95&96&98",
+    "openhid": 20,
+    "buyhid": 20,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 46,
+    "gkname": "雒城前哨战",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&98",
+    "openhid": 17,
+    "buyhid": 14,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 47,
+    "gkname": "雁桥围歼战",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&98",
+    "openhid": 30,
+    "buyhid": 8,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 48,
+    "gkname": "雒城攻击战 壹",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&98",
+    "openhid": 8,
+    "buyhid": 18,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 49,
+    "gkname": "江州诱敌战",
+    "buyid": "88&89&90&93&94&95&96&98",
+    "openhid": 291,
+    "buyhid": 292,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 50,
+    "gkname": "雒城攻击战 贰",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&98",
+    "openhid": 11,
+    "buyhid": 18,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 51,
+    "gkname": "葭萌解围战",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&98",
+    "openhid": 187,
+    "buyhid": 26,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 52,
+    "gkname": "宕渠夹击战",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&98",
+    "openhid": 11,
+    "buyhid": 29,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 53,
+    "gkname": "瓦口攻击战",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&98",
+    "openhid": 11,
+    "buyhid": 29,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 54,
+    "gkname": "定军山之战",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&98",
+    "openhid": 8,
+    "buyhid": 26,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 55,
+    "gkname": "汉水退敌战",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&98",
+    "openhid": 14,
+    "buyhid": 30,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 56,
+    "gkname": "南郑攻击战",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&98",
+    "openhid": 8,
+    "buyhid": 18,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 57,
+    "gkname": "阳平关之战",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&98",
+    "openhid": 8,
+    "buyhid": 18,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 58,
+    "gkname": "襄阳夺取战",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&98",
+    "openhid": 198,
+    "buyhid": 10,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 59,
+    "gkname": "水淹七军",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&98",
+    "openhid": 197,
+    "buyhid": 10,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 60,
+    "gkname": "荆州破围战",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&98",
+    "openhid": 198,
+    "buyhid": 10,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 61,
+    "gkname": "临沮生死战",
+    "buyid": "88&89&90&93&94&95&96&98",
+    "openhid": 198,
+    "buyhid": 197,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 62,
+    "gkname": "秭归攻击战",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&97&98",
+    "openhid": 10,
+    "buyhid": 26,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 63,
+    "gkname": "猇亭突击战",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&97&98",
+    "openhid": 26,
+    "buyhid": 26,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 64,
+    "gkname": "夷道进击战",
+    "buyid": "80&83&84&85&88&89&90&93&94&95&96&97&98",
+    "openhid": 26,
+    "buyhid": 26,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 65,
+    "gkname": "火烧连营",
+    "buyid": "88&89&90&93&94&95&96&97&98",
+    "openhid": 21,
+    "buyhid": 26,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 66,
+    "gkname": "白帝退却战",
+    "buyid": "88&89&90&93&94&95&96&97&98",
+    "openhid": 26,
+    "buyhid": 26,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 67,
+    "gkname": "东征·梦·江陵",
+    "buyid": "88&89&90&91&92&93&94&95&96&97&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 68,
+    "gkname": "东征·梦·武昌",
+    "buyid": "88&89&93&94&95&96",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 69,
+    "gkname": "北伐·梦·长安",
+    "buyid": "88&89&93&94&95&96",
+    "openhid": 3,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 70,
+    "gkname": "北伐·梦·洛阳",
+    "buyid": "88&89&93&94&95&96",
+    "openhid": 3,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 71,
+    "gkname": "决战·梦·邺城外",
+    "buyid": "88&89&90&91&92&93&94&95&96&97&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 72,
+    "gkname": "决战·梦·邺城壹",
+    "buyid": "88&89&90&91&92&93&94&95&96&97&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 73,
+    "gkname": "决战·梦·邺城贰",
+    "buyid": "88&89&90&91&92&93&94&95&96&97&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 74,
+    "gkname": "决战·梦·邺城叁",
+    "buyid": "88&89&90&91&92&93&94&95&96&97&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 75,
+    "gkname": "结局",
+    "buyid": "88&89&93&94&95&96",
+    "openhid": 54,
+    "buyhid": 121,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 76,
+    "gkname": "吕·长安守卫战",
+    "buyid": "88&89&93&94&95&96",
+    "openhid": 54,
+    "buyhid": 121,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 77,
+    "gkname": "吕·黑山歼灭战",
+    "buyid": "88&89&93&94&95&96",
+    "openhid": 122,
+    "buyhid": 121,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 78,
+    "gkname": "吕·濮阳攻守战",
+    "buyid": "88&89&93&94&95&96",
+    "openhid": 54,
+    "buyhid": 120,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 79,
+    "gkname": "吕·兖州逃亡战",
+    "buyid": "88&89&90&93&94&95&96",
+    "openhid": 126,
+    "buyhid": 121,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 80,
+    "gkname": "吕·白门分离战",
+    "buyid": "88&89&90&93&94&95&96&97",
+    "openhid": 122,
+    "buyhid": 122,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 81,
+    "gkname": "吕·结局",
+    "buyid": "88&89&90&93&94&95&96&97",
+    "openhid": 122,
+    "buyhid": 122,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 82,
+    "gkname": "马·长安进击战",
+    "buyid": "88&89&90&93&94&95&96",
+    "openhid": 6,
+    "buyhid": 6,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 83,
+    "gkname": "马·武威防御战",
+    "buyid": "88&89&90&93&94&95&96",
+    "openhid": 6,
+    "buyhid": 6,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 84,
+    "gkname": "马·汾水救援战",
+    "buyid": "88&89&90&93&94&95&96",
+    "openhid": 6,
+    "buyhid": 6,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 85,
+    "gkname": "马·潼关追击战",
+    "buyid": "88&89&90&93&94&95&96",
+    "openhid": 6,
+    "buyhid": 6,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 86,
+    "gkname": "马·渭水夹击战",
+    "buyid": "88&89&90&93&94&95&96",
+    "openhid": 6,
+    "buyhid": 6,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 87,
+    "gkname": "马·马韩反目战",
+    "buyid": "88&89&90&93&94&95&96",
+    "openhid": 6,
+    "buyhid": 6,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 88,
+    "gkname": "马·冀城争夺战",
+    "buyid": "88&89&90&93&94&95&96",
+    "openhid": 6,
+    "buyhid": 6,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 89,
+    "gkname": "BOSS战",
+    "buyid": "88&89&90&93&94&95&96",
+    "openhid": 6,
+    "buyhid": 6,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 90,
+    "gkname": "进入下周目",
+    "buyid": "88&89&90&93&94&95&96",
+    "openhid": 6,
+    "buyhid": 6,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 91,
+    "gkname": "阳人讨逆战",
+    "buyid": "88&89&90&93&94&95&96",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 92,
+    "gkname": "阳城救援战",
+    "buyid": "88&89&90&93&94&95&96",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 93,
+    "gkname": "丹阳歼灭战",
+    "buyid": "88&89&90&93&94&95&96",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 94,
+    "gkname": "庐江攻坚战",
+    "buyid": "88&89&90&93&94&95&96",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 95,
+    "gkname": "横江突击战",
+    "buyid": "88&89&90&93&94&95&96",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 96,
+    "gkname": "曲阿之战",
+    "buyid": "88&89&90&93&94&95&96",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 97,
+    "gkname": "长江防御战",
+    "buyid": "88&89&90&93&94&95&96",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 98,
+    "gkname": "皖城之战",
+    "buyid": "88&89&90&93&94&95&96",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 99,
+    "gkname": "沙羡之战",
+    "buyid": "88&89&90&93&94&95&96",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 100,
+    "gkname": "刘备·九江初阵",
+    "buyid": "88",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 101,
+    "gkname": "刘备·九江初阵",
+    "buyid": "88",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 102,
+    "gkname": "刘备·九江初阵",
+    "buyid": "88",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 103,
+    "gkname": "关羽·亡命奔涿",
+    "buyid": "88",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 104,
+    "gkname": "张飞·独斗群寇",
+    "buyid": "88",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 105,
+    "gkname": "中秋·活动关卡",
+    "buyid": "88",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 106,
+    "gkname": "幻想关",
+    "buyid": "88&89&90&91&93&94&95&96&97",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 107,
+    "gkname": "祁山之战",
+    "buyid": "88&89&90&91&93&94&95&96&97",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 108,
+    "gkname": "长安奇袭战",
+    "buyid": "88&89&90&91&93&94&95&96&97",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 109,
+    "gkname": "长安之战",
+    "buyid": "88&89&90&91&93&94&95&96&97",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 110,
+    "gkname": "潼关之战",
+    "buyid": "88&89&90&91&93&94&95&96&97",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 111,
+    "gkname": "渑池之战",
+    "buyid": "88&89&90&91&93&94&95&96&97",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 112,
+    "gkname": "洛阳之战",
+    "buyid": "88&89&90&91&93&94&95&96&97",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 113,
+    "gkname": "谯郡之战",
+    "buyid": "88&89&90&91&93&94&95&96&97",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 114,
+    "gkname": "寿春之战",
+    "buyid": "88&89&90&91&93&94&95&96&97",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 115,
+    "gkname": "江陵之战",
+    "buyid": "88&89&90&91&93&94&95&96&97",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 116,
+    "gkname": "武昌之战",
+    "buyid": "88&89&90&91&93&94&95&96&97",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 117,
+    "gkname": "濡须坞之战",
+    "buyid": "88&89&90&91&93&94&95&96&97",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 118,
+    "gkname": "建业之战",
+    "buyid": "88&89&90&91&93&94&95&96&97",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 119,
+    "gkname": "邺城之战·壹",
+    "buyid": "88&89&90&91&93&94&95&96&97",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 120,
+    "gkname": "邺城之战·贰",
+    "buyid": "88&89&90&91&93&94&95&96&97",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 121,
+    "gkname": "邺城之战·叁",
+    "buyid": "88&89&90&91&93&94&95&96&97",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 122,
+    "gkname": "易京之战",
+    "buyid": "88&89&90&91&93&94&95&96&97",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 123,
+    "gkname": "挑战关·壹",
+    "buyid": "88&89&90",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 124,
+    "gkname": "挑战关·壹",
+    "buyid": "88&89&90",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 125,
+    "gkname": "挑战关·贰",
+    "buyid": "88&89&90",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 126,
+    "gkname": "挑战关·叁",
+    "buyid": "88&89&90",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 127,
+    "gkname": "挑战关·肆",
+    "buyid": "88&89&90",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 128,
+    "gkname": "挑战关·伍",
+    "buyid": "88&89&90",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 161,
+    "gkname": "挑战关·陆",
+    "buyid": "88&89&90",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 165,
+    "gkname": "挑战关·柒",
+    "buyid": "88&89&90",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 166,
+    "gkname": "挑战关·捌",
+    "buyid": "88&89&90",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 167,
+    "gkname": "挑战关·玖",
+    "buyid": "88&89&90",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 168,
+    "gkname": "挑战关·拾",
+    "buyid": "88&89&90",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 169,
+    "gkname": "挑战关·拾壹",
+    "buyid": "88&89&90",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 170,
+    "gkname": "挑战关·拾贰",
+    "buyid": "88&89&90",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 171,
+    "gkname": "挑战关·拾叁",
+    "buyid": "88&89&90",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 174,
+    "gkname": "挑战关·拾肆",
+    "buyid": "88&89&90",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 176,
+    "gkname": "挑战关·拾伍",
+    "buyid": "88&89&90",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 197,
+    "gkname": "挑战关·拾陆",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 198,
+    "gkname": "挑战关·拾陆",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 199,
+    "gkname": "挑战关·拾陆",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 200,
+    "gkname": "挑战关·拾陆",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 201,
+    "gkname": "睢阳除恶",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 202,
+    "gkname": "首战黄巾",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 203,
+    "gkname": "匡亭追击",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 204,
+    "gkname": "濮阳夜袭",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 205,
+    "gkname": "决战定陶",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 206,
+    "gkname": "宛城喋血",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 207,
+    "gkname": "挑战关·拾柒",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 208,
+    "gkname": "挑战关·拾柒",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 209,
+    "gkname": "武威讨贼",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 210,
+    "gkname": "姑臧设伏",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 211,
+    "gkname": "进伐张掖",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 212,
+    "gkname": "奇袭福禄",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 213,
+    "gkname": "酒泉歼敌",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 214,
+    "gkname": "河西风云完结",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 232,
+    "gkname": "挑战关·拾捌",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 241,
+    "gkname": "挑战关·拾玖",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 242,
+    "gkname": "荡寇山中行",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 243,
+    "gkname": "朱雀魔窟",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 244,
+    "gkname": "白虎囚牢",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 245,
+    "gkname": "青龙碧潭",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 246,
+    "gkname": "玄武遗迹",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 247,
+    "gkname": "阳之阵",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 248,
+    "gkname": "阴之阵",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 249,
+    "gkname": "乱世",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 250,
+    "gkname": "擂台演武",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 251,
+    "gkname": "擂台演武",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 252,
+    "gkname": "擂台演武",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 253,
+    "gkname": "迷失之城",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 254,
+    "gkname": "炙烈之火",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 255,
+    "gkname": "天道",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 256,
+    "gkname": "地狱道",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "外传"
+  },
+  {
+    "gkid": 257,
+    "gkname": "磐石流域",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 258,
+    "gkname": "擂台演武",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 259,
+    "gkname": "擂台演武",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 260,
+    "gkname": "hxx1",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 261,
+    "gkname": "铁卫堡垒",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 262,
+    "gkname": "幽暗冰域",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 263,
+    "gkname": "成都突袭战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 264,
+    "gkname": "成都保卫战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 265,
+    "gkname": "白水关之战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 266,
+    "gkname": "宕渠遇敌战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 267,
+    "gkname": "葭萌夺取战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 268,
+    "gkname": "阳平关之战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 269,
+    "gkname": "定军山之战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 270,
+    "gkname": "长沙守卫战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 271,
+    "gkname": "武陵反击战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 272,
+    "gkname": "大破困龙阵",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 273,
+    "gkname": "真假迷藏戏",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 274,
+    "gkname": "驱雾观通路",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 275,
+    "gkname": "决战龙脉山",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 276,
+    "gkname": "龙跃九州",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 277,
+    "gkname": "梦泽春烟",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 278,
+    "gkname": "飞云武决",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 279,
+    "gkname": "樊城之战壹",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 280,
+    "gkname": "樊城之战贰",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 281,
+    "gkname": "襄阳之战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 282,
+    "gkname": "江陵之战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 283,
+    "gkname": "江夏之战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 284,
+    "gkname": "南中之战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 285,
+    "gkname": "下辨之战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 286,
+    "gkname": "冀城之战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 287,
+    "gkname": "成纪之战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 288,
+    "gkname": "斜谷之战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 289,
+    "gkname": "保卫粽子",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 290,
+    "gkname": "激流勇进",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 291,
+    "gkname": "云阙天宫",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 292,
+    "gkname": "月会天阙",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 293,
+    "gkname": "潼关夺取战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 294,
+    "gkname": "水",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 295,
+    "gkname": "龙跃九州",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 296,
+    "gkname": "火",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 297,
+    "gkname": "土",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 298,
+    "gkname": "木",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 299,
+    "gkname": "金",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 300,
+    "gkname": "襄阳保卫战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 301,
+    "gkname": "临渭诱敌战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 302,
+    "gkname": "襄武救援战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 303,
+    "gkname": "新野夺取战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 304,
+    "gkname": "五丈原之战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 305,
+    "gkname": "长安奇袭战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 306,
+    "gkname": "宛城讨伐战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 307,
+    "gkname": "武昌保卫战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 308,
+    "gkname": "街亭阻敌战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 309,
+    "gkname": "濡须口之战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 310,
+    "gkname": "建业平定战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 311,
+    "gkname": "洛阳攻击战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 312,
+    "gkname": "邺城包围战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 313,
+    "gkname": "青州歼敌战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "主线"
+  },
+  {
+    "gkid": 314,
+    "gkname": "夺城巡游",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 315,
+    "gkname": "风吹冬雪",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 316,
+    "gkname": "青冢幽墟录",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 317,
+    "gkname": "贪",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 318,
+    "gkname": "夺城巡游",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 319,
+    "gkname": "夺城巡游",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 320,
+    "gkname": "嗔",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 321,
+    "gkname": "痴",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 322,
+    "gkname": "慢",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 323,
+    "gkname": "疑",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 324,
+    "gkname": "测试",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 325,
+    "gkname": "洛繇赋1",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 326,
+    "gkname": "洛繇赋2",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 327,
+    "gkname": "洛繇赋3",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 328,
+    "gkname": "洛繇赋4",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 329,
+    "gkname": "元夕点灯",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 330,
+    "gkname": "卢龙塞突围战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 331,
+    "gkname": "县城防守战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 332,
+    "gkname": "塞外野战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 333,
+    "gkname": "幽州防御战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 334,
+    "gkname": "塞外追击战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 335,
+    "gkname": "白狼山救援战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 336,
+    "gkname": "界桥之战壹",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 337,
+    "gkname": "界桥之战贰",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 338,
+    "gkname": "巨马水之战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 339,
+    "gkname": "蓟县防守战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 340,
+    "gkname": "鲍丘之战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 341,
+    "gkname": "易京之战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 342,
+    "gkname": "元夕点灯",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 343,
+    "gkname": "卷土重来",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 344,
+    "gkname": "幽渊锢洲",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 345,
+    "gkname": "幽渊锢洲",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 346,
+    "gkname": "破隙涤魔",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 347,
+    "gkname": "三凶一祸",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 348,
+    "gkname": "钱途无量",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 349,
+    "gkname": "钱途无量",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 350,
+    "gkname": "钱途无量",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 351,
+    "gkname": "梁东之战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 352,
+    "gkname": "长安侵攻战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 353,
+    "gkname": "长安守卫战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 354,
+    "gkname": "长安追袭战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 355,
+    "gkname": "宛城之战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 356,
+    "gkname": "南阳御敌战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 357,
+    "gkname": "黄白城之战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 358,
+    "gkname": "黄白城之战",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 359,
+    "gkname": "天灵",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 360,
+    "gkname": "地宫",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 361,
+    "gkname": "封沙靖漠",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 362,
+    "gkname": "熔火裂谷",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 390,
+    "gkname": "谁拿了虎符",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 391,
+    "gkname": "火轮",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 392,
+    "gkname": "木轮",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 393,
+    "gkname": "水轮",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 394,
+    "gkname": "古境",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 395,
+    "gkname": "惑",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 396,
+    "gkname": "业",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  },
+  {
+    "gkid": 397,
+    "gkname": "苦",
+    "buyid": "88&89&90&91&93&94&95&96&98",
+    "openhid": 2,
+    "buyhid": 1,
+    "stageMode": "活动"
+  }
+]

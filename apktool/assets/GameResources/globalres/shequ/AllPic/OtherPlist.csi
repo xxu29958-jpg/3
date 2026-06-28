@@ -1,0 +1,38 @@
+<PlistInfoProjectFile>
+  <PropertyGroup Name="OtherPlist" Type="Plist" ID="d1adb100-3c82-41fb-8ccc-7e38336fcb6a" Version="3.10.0.0" />
+  <Content ExportType="Png" SortAlgorithm="MaxRects" PicturePadding="0" AllowRotation="True" AllowAnySize="False" AllowTrim="False" ctype="PlistInfoData">
+    <ImageFiles>
+      <FilePathData Path="AllPic/MustHeTuPic/actor_info_bg26.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/actorInfo_42_1.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/buff.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff0.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff01.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff02.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff03.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff04.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff05.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff06.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff07.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff1.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff10.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff11.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff12.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff13.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff14.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff15.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff16.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff17.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff18.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff2.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff3.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff4.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff5.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff6.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff7.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff8.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/Buff9.png" />
+      <FilePathData Path="AllPic/MustHeTuPic/chuzhan_10.png" />
+    </ImageFiles>
+    <MaxSize Width="256" Height="256" />
+  </Content>
+</PlistInfoProjectFile>

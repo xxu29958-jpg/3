@@ -1,0 +1,45 @@
+﻿{
+  "0x3b": [
+    {
+      "actorId": 81,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 87,
+      "type": 0,
+      "level": 0
+    },
+    {
+      "actorId": 88,
+      "type": 0,
+      "level": 0
+    }
+  ],
+  "0x3e": [
+    {
+      "actorId": 81,
+      "weaponGoodId": 50,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 23,
+      "coatGoodLevel": 0,
+      "assitGoodId": 111
+    },
+    {
+      "actorId": 87,
+      "weaponGoodId": 1246,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 20,
+      "coatGoodLevel": 0,
+      "assitGoodId": 1248
+    },
+    {
+      "actorId": 88,
+      "weaponGoodId": 36,
+      "weaponGoodLevel": 0,
+      "coatGoodId": 21,
+      "coatGoodLevel": 0,
+      "assitGoodId": 69
+    }
+  ]
+}

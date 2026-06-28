@@ -1,0 +1,50 @@
+package com.xiaomi.gamecenter.sdk.adc;
+
+/* JADX INFO: loaded from: classes3.dex */
+public class MiAdcErrorCode {
+    public static final int A = 103014;
+    public static final int B = 103015;
+    public static final int C = 103016;
+    public static final int D = 103017;
+    public static final int E = 103018;
+    public static final int F = 103019;
+    public static final int G = 103018;
+    public static final int H = 103019;
+    public static final int I = 103020;
+    public static final int J = 103021;
+    public static final int K = 103022;
+    public static final int L = 104001;
+    public static final int M = 104002;
+    public static final int N = 104003;
+    public static final int O = 104004;
+    public static final int P = 105001;
+    public static final int Q = 105002;
+    public static final int R = 106001;
+    public static final int S = 106002;
+    public static final int a = 0;
+    public static final int b = 102001;
+    public static final int c = 102002;
+    public static final int d = 102003;
+    public static final int e = 102004;
+    public static final int f = 102005;
+    public static final int g = 102006;
+    public static final int h = 102007;
+    public static final int i = 102008;
+    public static final int j = 102009;
+    public static final int k = 102010;
+    public static final int l = 102011;
+    public static final int m = 103000;
+    public static final int n = 103001;
+    public static final int o = 103002;
+    public static final int p = 103003;
+    public static final int q = 103004;
+    public static final int r = 103005;
+    public static final int s = 103006;
+    public static final int t = 103007;
+    public static final int u = 103008;
+    public static final int v = 103009;
+    public static final int w = 103010;
+    public static final int x = 103011;
+    public static final int y = 103012;
+    public static final int z = 103013;
+}

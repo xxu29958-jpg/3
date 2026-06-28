@@ -1,0 +1,15 @@
+nth  vaddr      bind   type lib name
+――――――――――――――――――――――――――――――――――――
+138  0x0000fd40 GLOBAL FUNC     tan
+149  0x0000fd40 GLOBAL FUNC     tan
+202  0x0000fd40 GLOBAL FUNC     tan
+227  0x0000fd40 GLOBAL FUNC     tan
+244  0x0000fd40 GLOBAL FUNC     tan
+413  0x0000fd40 GLOBAL FUNC     tan
+431  ---------- GLOBAL OBJ      environ
+567  0x0000fd40 GLOBAL FUNC     tan
+620  ---------- GLOBAL FUNC     sigaction
+655  0x0000fd40 GLOBAL FUNC     tan
+807  0x0000fd40 GLOBAL FUNC     tan
+1021 0x0000fd40 GLOBAL FUNC     tan
+1023 ---------- GLOBAL FUNC     sigprocmask

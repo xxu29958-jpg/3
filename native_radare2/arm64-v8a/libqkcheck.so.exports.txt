@@ -1,0 +1,17 @@
+nth paddr      vaddr      bind   type   size lib name                                               demangled
+―――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+3   ---------- 0x00013008 GLOBAL NOTYPE 0        _bss_end__
+9   0x00001134 0x00001134 GLOBAL FUNC   540      _Z18getCertificateInfoP7_JNIEnvP8_jobject
+11  0x000018a0 0x000018a0 GLOBAL FUNC   840      _Z7get_md5P7_JNIEnvPc
+13  0x00001778 0x00001778 GLOBAL FUNC   4        _Z10check_sha1PcPKc
+14  ---------- 0x00013008 GLOBAL NOTYPE 0        __bss_start
+15  ---------- 0x00013008 GLOBAL NOTYPE 0        __end__
+16  0x0000177c 0x0000177c GLOBAL FUNC   136      _Z15deal_check_failP7_JNIEnvP8_jobject
+19  ---------- 0x00013008 GLOBAL NOTYPE 0        __bss_start__
+20  0x00001350 0x00001350 GLOBAL FUNC   904      _Z18getX509CertificateP7_JNIEnvP8_jobject
+21  0x00000e18 0x00000e18 GLOBAL FUNC   476      _Z10get_digestP7_JNIEnvP8_jobjectPKc
+23  ---------- 0x00013008 GLOBAL NOTYPE 0        _edata
+24  ---------- 0x00013008 GLOBAL NOTYPE 0        __bss_end__
+25  ---------- 0x00013008 GLOBAL NOTYPE 0        _end
+27  0x00000cfc 0x00000cfc GLOBAL FUNC   276      Java_com_game_apkverify_Check_getAPKCharacteristic
+29  0x00000e10 0x00000e10 GLOBAL FUNC   8        Java_com_game_apkverify_Check_getSignInfo

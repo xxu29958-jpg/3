@@ -1,0 +1,44 @@
+﻿{
+  "0x3d": [
+    {
+      "goodId": 5,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 99,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 59,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 101,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 62,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 102,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 11,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 103,
+      "goodLevel": 0
+    },
+    {
+      "goodId": 2,
+      "goodLevel": 1
+    },
+    {
+      "goodId": 104,
+      "goodLevel": 0
+    }
+  ]
+}

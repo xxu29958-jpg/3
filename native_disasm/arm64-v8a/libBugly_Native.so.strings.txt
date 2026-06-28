@@ -1,0 +1,1216 @@
+0x00001131 UT[5zR
+0x00003441 __cxa_finalize
+0x00003450 __cxa_atexit
+0x0000345d AnrDumpThreadArgs
+0x0000346f HandleAnr
+0x00003479 JAR_JNI_VERSION
+0x00003489 JNI_OnLoad
+0x00003494 SendSigquitToSignalCatcher
+0x000034af UnblockSigquit
+0x000034be __emutls_get_address
+0x000034d3 __emutls_v.isDumpingTrace
+0x000034ed __emutls_v.jmpBuf
+0x000034ff __errno
+0x00003507 __stack_chk_fail
+0x00003518 _exit
+0x0000351e access
+0x00003525 backtraceStack
+0x00003534 backtraceStackMini
+0x00003547 backupJavaClasses
+0x00003559 calloc
+0x00003560 checkJavaException
+0x00003573 closeCrashRecordFile
+0x00003588 closeElfInfoParser
+0x0000359b closeMapRecordFile
+0x000035ae closeNativeLog
+0x000035bd closeRegisterRecordFile
+0x000035d5 concatString
+0x000035e2 delayRestoreSIGILLHandler
+0x000035fc doACrash
+0x00003605 doANativeCrash
+0x00003614 dumpAbortMessage
+0x00003625 eupInfo
+0x00003632 freeNativeKeyValueList
+0x00003649 getAndroidApiLevel
+0x0000365c getBuglyClassPathPrefix
+0x00003674 getErrorMsg
+0x00003680 getJavaThreadStack
+0x00003693 getPendingExceptionStack
+0x000036ac getProcessName
+0x000036bb getSigCode
+0x000036c6 getSignalName
+0x000036d4 getThreadName
+0x000036e2 getpid
+0x000036e9 gettid
+0x000036f0 gettimeofday
+0x000036fd initCrashRecordFile
+0x00003711 initMapRecordFile
+0x00003723 initRegisterRecordFile
+0x0000373a initStackBuffer
+0x0000374a javaCall_NativeCrashHandler_GetMHandle
+0x00003771 javaObjectCall_NativeExceptionHandler_handleNativeException
+0x000037ad javaStaticCall_NativeCrashHandler_GetInstance
+0x000037db jc_Class
+0x000037e4 jc_NativeCrashHandler
+0x000037fa jc_NativeExceptionHandler
+0x00003814 jc_Object
+0x0000381e jc_StackTraceElement
+0x00003833 jc_Thread
+0x0000383d jc_Throwable
+0x0000384a jm_Class_getName
+0x0000385b jm_Object_getClass
+0x0000386e jm_currentThread
+0x0000387f jm_getAndUpdateAnrState
+0x00003897 jm_getInstance
+0x000038a6 jm_getMHandle
+0x000038b4 jm_getStackTrace
+0x000038c5 jm_handleNativeException
+0x000038de jm_handleNativeException2
+0x000038f8 jm_throwable_getMessage
+0x00003910 jm_throwable_getStackTrace
+0x0000392b jm_throwable_toString
+0x00003941 jm_toString
+0x0000394d jniLogPath
+0x00003958 jni_appendNativeLog
+0x0000396c jni_appendWholeNativeLog
+0x00003985 jni_getNativeKeyValueList
+0x0000399f jni_getNativeLog
+0x000039b0 jni_getProperties
+0x000039c2 jni_getSoCpuAbi
+0x000039d2 jni_putNativeKeyValue
+0x000039e8 jni_regist
+0x000039f3 jni_removeNativeKeyValue
+0x00003a0c jni_setNativeInfo
+0x00003a1e jni_testCrash
+0x00003a2c jni_unregist
+0x00003a3d lockFilePath
+0x00003a4a log2Console
+0x00003a56 parseBoolString
+0x00003a66 printBuglySoArch
+0x00003a77 pthread_create
+0x00003a86 pthread_join
+0x00003a93 pthread_kill
+0x00003aa0 pthread_self
+0x00003aad recordFileDir
+0x00003abb recordRegisterInfo
+0x00003ace recordSystemLogWithFd
+0x00003ae4 recordTombStoneFileHeader
+0x00003afe resetError
+0x00003b09 saveAppInfo2File
+0x00003b1a saveEupInfo2File
+0x00003b2b saveJavaDump2File
+0x00003b3d saveKeyValue2File
+0x00003b4f saveNativeLog2File
+0x00003b62 setLogMode
+0x00003b6d sigaction
+0x00003b77 sigaltstack
+0x00003b83 sigemptyset
+0x00003b8f siglongjmp
+0x00003b9a strcat
+0x00003ba1 strerror
+0x00003baa strlen
+0x00003bb1 strncat
+0x00003bb9 strstr
+0x00003bc0 sysLogPath
+0x00003bcb toJavaString
+0x00003bd8 tombFd
+0x00003bdf unlockFile
+0x00003bea unregistSignalHanlder
+0x00003c00 usleep
+0x00003c07 _Uaarch64_get_reg
+0x00003c19 _Uaarch64_init_local
+0x00003c2e _Uaarch64_step
+0x00003c3d backtraceStackWithLibUnwind
+0x00003c59 dladdr
+0x00003c60 findModuleInMapInfoList
+0x00003c78 freeMapInfoList
+0x00003c88 getAbortMessage
+0x00003c98 getBackTraceMapInfoList
+0x00003cb0 getElfInfoWithSymbolTable
+0x00003cca initCurrentMapInfoList
+0x00003ce1 initLocalMapInfoList
+0x00003cf6 init_dl_iterate_phdr_wrapper
+0x00003d13 isascii
+0x00003d1b localMapInfoList
+0x00003d2c log2Report
+0x00003d37 memcpy
+0x00003d3e memset
+0x00003d45 miniBacktraceStackWithLibUnwind
+0x00003d65 recordAllMapInfo
+0x00003d76 searchSymbolInElfFile
+0x00003d8c strcmp
+0x00003d93 strdup
+0x00003d9a closeBackupRecordFile
+0x00003db0 fclose
+0x00003db7 fopen
+0x00003dbd initBackupRecordFile
+0x00003dd2 initCurrentXMapInfoList
+0x00003dea log2File
+0x00003df3 recordBackupInfo
+0x00003e04 recordMapInfo2File
+0x00003e17 recordRegisterInfo2File
+0x00003e2f recordHead
+0x00003e3a recordProperty
+0x00003e49 recordLine
+0x00003e54 fgets
+0x00003e5a getElfInfo
+0x00003e65 recordMapInfo
+0x00003e73 recordMapLine
+0x00003e81 sprintf
+0x00003e89 strchr
+0x00003e90 GetAbortMessageAfterQ
+0x00003ea6 GetAbortMessageBeforeQ
+0x00003ebd searchSymbol
+0x00003eca strncpy
+0x00003ed2 bsearch
+0x00003eda createSymbolTable
+0x00003eec freeSymbolTable
+0x00003efc fstat
+0x00003f02 getElfInfoWithinStackLine
+0x00003f1c get_elf_exec_load_bias
+0x00003f33 malloc
+0x00003f3f munmap
+0x00003f46 parseElf
+0x00003f4f parseElfVersion
+0x00003f5f qsort
+0x00003f65 searchSymbolTable
+0x00003f77 strncmp
+0x00003f7f checkMemoryReadable
+0x00003f93 initMapInfoList
+0x00003fa3 initXMapInfoList
+0x00003fb4 isspace
+0x00003fbc sscanf
+0x00003fc3 pthread_mutex_lock
+0x00003fd6 pthread_mutex_unlock
+0x00003feb createCircularQueue
+0x00003fff freeCircularQueue
+0x00004011 insertCircularQueue
+0x00004025 locateCircularQueue
+0x00004039 readCircularQueue
+0x0000404b BUGLY_CHANNEL_SESSION
+0x00004061 BUGLY_VERSION_SESSION
+0x00004077 __android_log_vprint
+0x0000408c currentMode
+0x00004098 fwrite
+0x000040a4 recordEnd
+0x000040ae recordStr
+0x000040b8 vsnprintf
+0x000040c2 GetAndUpdateAnrState
+0x000040d7 constructJavaObjectArray
+0x000040f0 constructUploadExtraMessage
+0x0000410c getIndexOfIntArray
+0x0000411f getJavaMainThread
+0x00004131 getJavaMethodID
+0x00004141 getJavaStaticMethodID
+0x00004157 getJavaThread
+0x00004165 getJavaThreadByName
+0x00004179 getJavaThreadId
+0x00004189 getJavaThreadName
+0x0000419b getJavaThreadStackByThreadObject
+0x000041bc getKeySetArrayOfMap
+0x000041d0 getSameNameThreadIdArray
+0x000041e9 insertToJavaObjectArray
+0x00004201 intArrayCompare
+0x00004211 javaObjectCall_Thread_GetStackTrace
+0x00004235 javaObjectCall_getClassName
+0x00004251 javaStaticCall_Thread_CurrentThread
+0x00004275 javaTheadDump
+0x00004288 localtime
+0x00004292 strftime
+0x0000429b __system_property_get
+0x000042b1 closedir
+0x000042ba dlopen
+0x000042c1 dlsym
+0x000042cc execl
+0x000042d7 get_libraray_function
+0x000042ed get_opened_libraray_function
+0x0000430a localtime_r
+0x00004316 open_library
+0x00004323 opendir
+0x0000432b prctl
+0x00004331 print_dlerror
+0x0000433f ptrace
+0x00004346 readdir
+0x0000434e recordSystemLog
+0x0000435e strtoul
+0x00004366 suspendAllThread
+0x0000437c unlink
+0x00004383 waitpid
+0x0000438b dynamic_load_create
+0x0000439f dynamic_load_destroy
+0x000043b4 dynamic_load_sym
+0x000043c5 pthread_detach
+0x000043d4 pthread_sigmask
+0x000043e4 sigaddset
+0x000043ee sigsetjmp
+0x000043f8 syscall
+0x00004400 dl_iterate_phdr
+0x00004410 _Uaarch64_local_addr_space
+0x0000442b _Uaarch64_handle_signal_frame
+0x00004449 _Uaarch64_is_signal_frame
+0x00004463 _Uaarch64_get_accessors
+0x0000447b sigfillset
+0x00004486 _Uaarch64_flush_cache
+0x0000449c _Uaarch64_is_fpreg
+0x000044af _Uaarch64_local_access_addr_space_init
+0x000044d6 _Uaarch64_regname
+0x000044e8 _Uaarch64_resume
+0x000044f9 _Uaarch64_get_elf_image
+0x00004511 _Uelf64_memory_read
+0x00004525 memchr
+0x0000452c _Uaarch64_dwarf_find_debug_frame
+0x0000454d _Uaarch64_dwarf_search_unwind_table
+0x00004571 abort
+0x00004577 fread
+0x0000457d fseek
+0x00004583 realloc
+0x0000458b strcpy
+0x00004592 strrchr
+0x0000459a local_get_elf_image
+0x000045ae map_local_get_image_name
+0x000045c7 map_local_is_readable
+0x000045dd map_local_is_writable
+0x000045f3 pthread_once
+0x00004600 pthread_rwlock_init
+0x00004614 pthread_rwlock_rdlock
+0x0000462a pthread_rwlock_unlock
+0x00004640 pthread_rwlock_wrlock
+0x00004656 getpagesize
+0x00004662 pthread_mutex_init
+0x00004675 unw_map_cursor_clear
+0x0000468a unw_map_cursor_create
+0x000046a0 unw_map_cursor_destroy
+0x000046b7 unw_map_cursor_get_next
+0x000046cf unw_map_cursor_reset
+0x000046e4 unw_map_set
+0x000046f0 unw_map_local_create
+0x00004705 unw_map_local_cursor_get
+0x0000471e unw_map_local_cursor_get_next
+0x0000473c unw_map_local_cursor_valid
+0x00004757 unw_map_local_destroy
+0x0000476d _U_dyn_info_list_addr
+0x00004783 _UPT_accessors
+0x00004792 _UPT_create
+0x0000479e _UPT_destroy
+0x000047ab _Uaarch64_create_addr_space
+0x000047c7 _Uaarch64_destroy_addr_space
+0x000047e4 memmove
+0x000047ec _UPT_access_fpreg
+0x000047fe _UPT_access_mem
+0x0000480e _UPT_access_reg
+0x0000481e _UPT_find_proc_info
+0x00004832 _UPT_get_dyn_info_list_addr
+0x0000484e _UPT_get_proc_name
+0x00004861 _UPT_put_unwind_info
+0x00004876 _UPT_resume
+0x00004882 _Uaarch64_dwarf_find_unwind_table
+0x000048a4 __emutls_register_common
+0x000048bd pthread_key_delete
+0x000048d0 pthread_key_create
+0x000048e3 pthread_setspecific
+0x000048f7 pthread_getspecific
+0x0000490b liblog.so
+0x00004915 libc.so
+0x0000491d libm.so
+0x00004925 libdl.so
+0x0000492e _edata
+0x00004935 __bss_start
+0x00004941 __bss_start__
+0x0000494f __bss_end__
+0x0000495b __end__
+0x00004968 libBugly_Native.so
+0x0000a134 +ih8J
+0x0000d9a0 +ih8J
+0x0000de58 jih8)
+0x0000e0dc +yhxJ
+0x0000fba9 Il8-Hk8
+0x0000fc18 )Ib8)h 8
+0x0000fc37 T?H 8
+0x00014e9c +ih8J
+0x00015168 ijh8?)
+0x00015231 jh8?)
+0x00016d95 z@y*=@
+0x00018880 ({@y*w@y
+0x0001adb2 Y9jVC
+0x0001ae8a Y9jVC
+0x0001b126 Qyji#
+0x0001b4e0 jih8)
+0x0001d788 +ih8J
+0x0001e497 <+iA9!
+0x0001e924 hjA9u>@
+0x0001e988 hjA9u>@
+0x0001eefc jyhx)
+0x0001f524 +yhxJ
+0x000229e4 lij8J
+0x00024871 +5?LYp}
+0x0002487c Unregister signal handlers.
+0x00024898 regist start
+0x000248a5 4.1.9.3
+0x000248ad get jvm fail! %s
+0x000248be JARJNIVERSION:%d
+0x000248cf %s/../files/%s
+0x000248de native_record_lock
+0x000248f1 set signal stack
+0x00024902 NativeBuglyVersion:%s
+0x00024918 Test native crash with a Java pending exception: SIGABRT
+0x00024951 Failed to get env.
+0x00024964 Begin to attach current thread...
+0x00024986 Failed to attach current thread!
+0x000249a7 java/lang/FakeClass
+0x000249bb Test native crash: SIGSEGV
+0x000249d6 You can not see this log for native crash will happen %f
+0x00024a0f Create a new thread for testing crash.
+0x00024a36 can't create thread: %s
+0x00024a4f jni_appendNativeLog: level is null.
+0x00024a73 jni_appendNativeLog: tag is null.
+0x00024a95 jni_appendNativeLog: log is null.
+0x00024ab7 jni_appendWholeNativeLog: log is null.
+0x00024ade jni_putNativeKeyValue: key is null.
+0x00024b02 jni_putNativeKeyValue: value is null.
+0x00024b28 jni_setNativeInfo: key is %d
+0x00024b45 jni_setNativeInfo: value is null.
+0x00024b67 Should handle in Java: %s
+0x00024b81 Should filter system log for SIGABRT signal: %s
+0x00024bb1 Set native info: app version(%s)
+0x00024bd2 Set native info: user ID(%s)
+0x00024bef Set native info: app channel(%s)
+0x00024c10 Set native info: app package(%s)
+0x00024c31 Set native info: isAppForeground(%s)
+0x00024c56 Set native info: launchTime(%s)
+0x00024c76 Set native info: testSubThreadCrash(%s)
+0x00024c9e Set native info: testSigabrtCrash(%s)
+0x00024cc4 Set native info: testPendingException(%s)
+0x00024cee Key is invalid: %d
+0x00024d01 call getRunningCpuAbi:%s
+0x00024d1a arm64-v8a
+0x00024d24 get env failed %s
+0x00024d36 backup java classes error
+0x00024d50 back up bugly classes error
+0x00024d6c register Natives error
+0x00024d83 register native log methods error
+0x00024da5 register native key-value methods error
+0x00024dcd register native info setting method error
+0x00024df7 register native abi method error, please upgrade bugly jar version
+0x00024e3a register native abi method success
+0x00024e5d receive signal signalNum:%d
+0x00024e79 something wrong when dumping anr trace
+0x00024ea0 opensslHandled return
+0x00024eb6 buglyHasHandled exit 1
+0x00024ecd Bugly NDK version:%s
+0x00024ee2 Old handler addresss %p
+0x00024efa HandleSignal start %d
+0x00024f10 Try to dump mini native stack.
+0x00024f2f Create a pretty tomb stone for the damned native crash.
+0x00024f67 Record header of tomb stone.
+0x00024f84 Record abort message
+0x00024f99 Init all record files.
+0x00024fb0 Record app infos.
+0x00024fc2 Record register info.
+0x00024fd8 Try to dump full native stack.
+0x00024ff7 Log file does not exist: %s
+0x00025013 Restored signal handlers.
+0x0002502d Re-sending signal '%s' to thread: %d
+0x00025052 Register backup native handler
+0x00025071 backupSignalHandler
+0x00025085 Create a EupInfo object with size: %d 
+0x000250ac Failed to create a EupInfo object: %s
+0x000250d2 Failed to get time: %s
+0x000250e9 Directory for recording: %s
+0x00025105 %s/tomb_%lu%03lu.txt
+0x0002511a Failed to set tomb path: %s
+0x00025136 Tomb path: %s
+0x00025144 Failed to set error addr: %s
+0x00025161 Signal number: %d
+0x00025173 Failed to set Signal name: %s
+0x00025191 Signal code: %d
+0x000251a1 Sending PID of signal: %d
+0x000251bb Sending UID of signal: %d
+0x000251d5 Failed to set message of signal code: %s
+0x000251fe Message of signal code: %s
+0x00025219 Error number of signal: %d
+0x00025234 Failed to set message of error number: %s
+0x0002525e Message of error number: %s
+0x0002527a PID of this process: %d
+0x00025292 TID of this thread: %d
+0x000252a9 Name of this process: %s
+0x000252c7 Name of this thread: %s
+0x000252df API level: %d
+0x000252ed Successfully create a EupInfo object.
+0x00025313 Failed to open file %s: %s
+0x0002532e appVersion
+0x00025339 userId
+0x00025340 appChannel
+0x0002534b appPackage
+0x00025356 isAppForeground
+0x00025366 launchTime
+0x00025371 sysLogPath
+0x0002537c jniLogPath
+0x00025387 Try to handle Native Exception in Java profile through JNI.
+0x000253c3 Jvm have not back up, should init jni regist first!
+0x000253f7 Failed to get JNIEnv.
+0x0002540d Successfully got JNIEnv. Checking pending exception.
+0x00025442 A pending exception exists and will be handled.
+0x00025472 Create a new thread for dump java stack and upload.
+0x000254a6 Can not create thread: %s
+0x000254c1 Failed to get time, error: %s
+0x000254df Wait for the new thread to handle this native crash in Java profile...
+0x00025526 Successfully handled this native crash in Java profile.
+0x0002555e Finished waiting %d ms.
+0x00025576 Finished waiting.
+0x00025588 Failed to handle this native crash in Java profile.
+0x000255bc java:
+0x000255c3 New thread ID: %d
+0x000255d5 JVM have not been backed up, should init JNI regist first!
+0x00025610 handleNativeExceptionThread Attach thread to JVM.
+0x00025642 eupInfo is null.
+0x00025653 Try to dump Java stack with thread name: %s
+0x0002567f java pending exception:
+0x00025697 [Native crash above happened with a Java pending exception as following]
+0x000256e1 Pending exception: 
+0x000256f8 Failed to get Java stack.
+0x00025712 java:
+0x00025718 [Failed to get Java stack]
+0x00025733 Java stack: 
+0x00025743 Failed to get crash handler.
+0x00025760 Successfully got crash handler.
+0x00025780 Failed to get exception handler.
+0x000257a1 Successfully got exception handler.
+0x000257c5 Will not handle this native exception in Java profile.
+0x000257fc Clear eupInfo object.
+0x00025812 malloc stack size fail! %s
+0x0002582d sigaltstack fail! %s
+0x00025842 already regist, just return
+0x0002585e regist anr sigquit handler
+0x00025879 regist native handler
+0x0002588f %s/%s_%lu%03lu.txt
+0x000258a2 sys_log
+0x000258aa Failed to open system log file %s:, error: %s
+0x000258d8 Opened system log record file: %s
+0x000258fa jni_log
+0x00025902 Failed to open JNI log file %s:, error: %s
+0x0002592d Opened JNI log record file: %s
+0x0002594c crashreport/crash/jni/NativeCrashHandler
+0x00025975 find cls error %s 
+0x00025988 getted jc_NativeCrashHandler error
+0x000259ab new cls error %s 
+0x000259bd jc_NativeCrashHandler null
+0x000259d8 crashreport/crash/jni/NativeExceptionHandler
+0x00025a05 jc_NativeExceptionHandler null
+0x00025a28 crashreport/crash/jni/NativeCrashHandler;
+0x00025a52 getInstance
+0x00025a5e find method error %s 
+0x00025a74 getted jm_getInstance error
+0x00025a90 crashreport/crash/jni/NativeExceptionHandler;
+0x00025abe getNativeExceptionHandler
+0x00025ad8 getted jm_getMHadle error
+0x00025af2 handleNativeException2
+0x00025b09 (IIJJLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;IIILjava/lang/String;Ljava/lang/String;[Ljava/lang/String;)V
+0x00025ba6 failed to find method %s 
+0x00025bc0 failed to get %s
+0x00025bd1 handleNativeException
+0x00025be7 (IIJJLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;IIILjava/lang/String;Ljava/lang/String;)V
+0x00025c71 getted jm_handleNativeException error
+0x00025c9b failed to find method %s
+0x00025cb4 failed to get method %s
+0x00025ccc backupBuglyClasses success
+0x00025ce7 (Ljava/lang/String;ZI)Ljava/lang/String;
+0x00025d10 unregist
+0x00025d19 ()Ljava/lang/String;
+0x00025d2e testCrash
+0x00025d3c appendNativeLog
+0x00025d4c (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Z
+0x00025d86 getNativeLog
+0x00025d93 appendWholeNativeLog
+0x00025da8 (Ljava/lang/String;)Z
+0x00025dbe putNativeKeyValue
+0x00025dd0 (Ljava/lang/String;Ljava/lang/String;)Z
+0x00025df8 getNativeKeyValueList
+0x00025e0e removeNativeKeyValue
+0x00025e23 (Ljava/lang/String;)Ljava/lang/String;
+0x00025e4a setNativeInfo
+0x00025e58 (ILjava/lang/String;)V
+0x00025e6f getSoCpuAbi
+0x00025e7b getProperties
+0x00025e8a abort message:  %s
+0x00025e9d Failed to allocate memory for %s
+0x00025ebe cursor
+0x00025ec5 Got unwind context.
+0x00025ed9 Initialization of unwind finished.
+0x00025efc Failed to init unwind: %d.
+0x00025f17 Failed to read IP with res: %d
+0x00025f36 pc may illegal: %p
+0x00025f49 Failed to read SP with res: %d
+0x00025f68 pc = %p, sp = %p
+0x00025f79         %s
+0x00025f85 Append to native stack.
+0x00025f9d Stack is over limit. Drop this frame and return.
+0x00025fce [empty stack]
+0x00025fdc miniBacktraceStackWithLibUnwind.
+0x00025ffd mini_backtrace_context_
+0x00026015 backtraceStack
+0x00026024 Record map file of thread: %d
+0x00026042 Failed to dump stack by libUnwind.
+0x00026065 init_dl_iterate_phdr_wrapper.
+0x00026083 mini backtrace: Stack is succesfully dumped by libUnwind.
+0x000260bd mini backtrace:Native stack: 
+0x000260de Failed to mini dump stack by libUnwind.
+0x00026106 getCallFrameByAddress
+0x0002611c getCallFrameByAddress use the maps moduleName:%s moduleOffset:%08x
+0x0002615f getCallFrameByAddress Got module name: %s for pc: %p
+0x00026194 getCallFrameByAddress Can not find function name for pc: %p
+0x000261d0 getCallFrameByAddress Function with offset %p may only be contained in debug so of: %s
+0x00026227 getCallFrameByAddress Got function name: %s with offset: %p
+0x00026269 #%02d    %s %016lx    %s (%s+%lu)
+0x0002628b #%02d    %s %016lx    %s
+0x000262a4 #%02d    %s %016lx    <unknown>
+0x000262c4 %s [%s:%s:%s]
+0x000262d2 searchIpInfos pc: %p
+0x000262e7 Can not find symbol info.
+0x00026301 Found symbol info.
+0x00026314 searchIpInfos, fname:%s fbase:%08x moduleOffset:%08x
+0x00026349 searchIpInfos funcName:%s funcOffset:%08x
+0x00026373 searchIpInMaps pc: %p
+0x00026389 There is nothing is the map info list.
+0x000263b0 searchIpInMaps, Found the module: %s
+0x000263d5 <null>
+0x000263dc searchIpInMaps, UNKNOWN_MAP_MODULE_NAME
+0x00026404 searchIpInMaps, UNKNOWN_MAP_MODULE_NAME, found:%s
+0x00026436 searchIpInMaps pc:%p load_addr:%08x moduleOffset:%08x
+0x0002646c searchIpInMaps pc:%p start:%08x offset:%08x moduleOffset:%08x 
+0x000264ab getCallFrameByAddressMini
+0x000264c5 getCallFrameByAddressMini pc:%p moduleName:%s moduleOffset:%08x funcName:%s funcOffset:%08x
+0x00026521 %s/%s
+0x00026527 backup_record.txt
+0x0002653b Failed to init backup record path: %s
+0x00026561 Bugly NDK version:%s
+0x00026577 HandleSignal start %d
+0x0002658e Init crash record file.
+0x000265a6 rqd_record.eup
+0x000265b5 Init of crash record file finished.
+0x000265d9 Failed to init crash record path: %s
+0x000265fe Record EupInfo
+0x0002660d save eupinfo fail!
+0x00026620 ep:%d,et:%d,sig:%d,sino:%d,sico:%d,spd:%d,sud:%d,ets:%lu,etms:%lu
+0x00026662 intStateStr
+0x0002666e errorAddr
+0x00026678 codeMsg
+0x00026680 tombPath
+0x00026689 signalName
+0x00026694 errnoMsg
+0x0002669d threadName
+0x000266a8 Failed to record java thread name.
+0x000266cb processName
+0x000266d7 soVersion
+0x000266e1 EupInfo has been recorded.
+0x000266fc Record %s
+0x00026706 Failed to record native log.
+0x00026723 %s has been recorded.
+0x00026739 Record native key-value list.
+0x00026757 save key value fail!
+0x0002676c key-value
+0x00026776 Failed to record key-value list.
+0x00026797 Native key-value list has been recorded.
+0x000267c0 Record native log.
+0x000267d3 save native log fail!
+0x000267e9 nativeLog
+0x000267f3 Native log has been recorded.
+0x00026811 Record Java stack.
+0x00026824 save jstack fail!
+0x00026836 jstack
+0x0002683d Failed to record java stack.
+0x0002685a Java stack has been recorded.
+0x00026878 Init register record file.
+0x00026893 reg_record.txt
+0x000268a2 write register head fail
+0x000268bb Init of register record file finished.
+0x000268e2 Failed to init register record path: %s
+0x0002690d pstate
+0x00026914 Record register info end
+0x0002692d r%d=0x%016lx
+0x0002693f   r%d: 0x%016lx
+0x0002694f %s=0x%016lx
+0x0002695c   %s: 0x%016lx
+0x0002696b map_record.txt
+0x0002697a Init of map record file finished.
+0x0002699c Failed to init map record path: %s
+0x000269bf /proc/%d/maps
+0x000269cd Read map file: %s
+0x000269df Failed to open maps file for: %s
+0x00026a0c %016lx-%016lx  %s [%s:%s]
+0x00026a27 %016lx-%016lx  %s [unknown:unknown]
+0x00026a4c get abort message after Q
+0x00026a66 maps is null
+0x00026a73 found vma area [anon:abort message], begin check
+0x00026aa4 magic 1 compare wrong
+0x00026aba magic 2 compare wrong
+0x00026ad0 the abort msg is %s
+0x00026ae4 oops, didn't found [anon:abort message]
+0x00026b0c get abort message before Q
+0x00026b27 the maps is NULL
+0x00026b38 /system/lib64/libc.so
+0x00026b4e __abort_message_ptr
+0x00026b62 find __abort_message_ptr failed
+0x00026c05 -------------------
+0x00026c3c Failed to open file: %s, for: %s
+0x00026c5d Failed to read size of file: %s
+0x00026c7d Not a elf file: %s
+0x00026c90 Parsing ELF file: %s
+0x00026ca5 Failed to alloc memory for ElfInfo
+0x00026cd1 armeabi
+0x00026cd9 Unknown e_machine: %d
+0x00026cef .bugly_version
+0x00026cfe .text
+0x00026d04 .note.gnu.build-id
+0x00026d17 .ARM.attributes section not found
+0x00026d39 SO version is: %s
+0x00026d4b mips64
+0x00026d52 x86_64
+0x00026d59 unknown
+0x00026d61 Failed to parse e_machine
+0x00026d7b File format error
+0x00026d8d Parsing stack line for elfInfo: %s
+0x00026db3 phdr->p_offset = %p, phdr->p_vaddr = %p
+0x00026ddb It's not a valid .ARM.attributes section for version(%d) is not 0x41.
+0x00026e21 .ARM.attributes. section length error
+0x00026e47 armeabi-v4
+0x00026e52 armeabi-v4t
+0x00026e5e armeabi-v5t
+0x00026e6a armeabi-v5te
+0x00026e77 armeabi-v5tej
+0x00026e85 armeabi-v6
+0x00026e90 armeabi-v6kz
+0x00026e9d armeabi-v6t2
+0x00026eaa armeabi-v6k
+0x00026eb6 armeabi-v7a
+0x00026ec2 armeabi-v6-m
+0x00026ecf armeabi-v6s-m
+0x00026edd armeabi-v7e-m
+0x00026eeb armeabi-v8
+0x00026ef6 .ARM.attributes. subsection tag type error
+0x00026f21 GNU note type is not GNU_NOTE_TYPE_BUILD_ID(3).
+0x00026f56 symIndex = %d, dynsymIndex = %d
+0x00026f76 symbol_count = %d, dynsymbol_count = %d
+0x00026f9e Create map list by maps file: %s
+0x00026fbf Fix: %p
+0x00026fc7 Can not read addr: %p
+0x00026fdd Parsing line: %s
+0x00026fee %lx-%lx %4s %lx %*x:%*x %lu%n
+0x0002700c Failed to parse the line of maps file.
+0x00027033 Failed to alloc memory for MapInfo.
+0x00027057 Buffer length exceeds max length. Buffer will only contain %d bytes.
+0x0002709c Native key value exceeds max length. The rest will be dropped.
+0x000270db Initiate native key-value list.
+0x000270fb Initialization of native key-value list have been completed.
+0x00027138 setLogMode %d current %d
+0x00027151 Failed to write string to file: %s
+0x00027174 Failed to write EOF to file.
+0x00027191 write key fail
+0x000271a0 write value fail
+0x000271b1 NATIVE_RQD_REPORT
+0x000271c3 write head fail
+0x000271d3 rqd_rv
+0x000271de write fail %s %s
+0x000271ef snprintf %d
+0x000271fb rqd_bc
+0x00027202 write property fail %s %d
+0x0002721c write end fail
+0x0002722b write err at %d
+0x0002723c [Java stack is truncated for it exceeds the max size.]
+0x00027274 A Java exception has been caught.
+0x00027296 Failed to find class: %s
+0x000272af Failed to get method ID for specific method(Name: %s, Signature: %s).
+0x000272f5 java/lang/Object
+0x00027306 java/lang/Class
+0x00027316 find obj error %s 
+0x00027329 new obj error %s 
+0x0002733b getClass
+0x00027344 ()Ljava/lang/Class;
+0x00027358 obj get class error
+0x0002736c getName
+0x00027374 obj get class name error
+0x0002738d call get class fail!
+0x000273a2 call get calss fail!
+0x000273b7 jstring to char fail!
+0x000273cd java/lang/Thread
+0x000273de java/lang/Throwable
+0x000273f2 java/lang/StackTraceElement
+0x0002740e currentThread
+0x0002741c ()Ljava/lang/Thread;
+0x00027431 getStackTrace
+0x0002743f ()[Ljava/lang/StackTraceElement;
+0x00027460 getMessage
+0x0002746b toString
+0x00027474 env == NULL or jc_NativeCrashHandler == 0 or jm_getInstance == 0 , return!%p %p %p
+0x000274c7 call getInstance fail!
+0x000274de env == NULL or nativeCrashHandlerObj == 0 or jm_getMHandle == 0 , return!
+0x00027528 call getMHandle fail!
+0x0002753e Failed to new object array of type: %s
+0x00027565 Failed to insert element to Java object array.
+0x00027594 java/lang/String
+0x000275a5 Failed to construct extra message.
+0x000275c8 ExceptionThreadName=%s
+0x000275df Set name of crash thread: %s
+0x000275fc Failed to set thread name: %s
+0x0002761a Failed to insert thread name into extra message.
+0x0002764b ExceptionProcessName=%s
+0x00027663 Set name of crash process: %s
+0x00027681 Failed to set process name: %s
+0x000276a0 Failed to insert process name into extra message.
+0x000276d2 SysLogPath=%s
+0x000276e0 Set path of system log: %s
+0x000276fb Failed to set path of system log: %s
+0x00027720 Failed to insert path of system log into extra message.
+0x00027758 JniLogPath=%s
+0x00027766 Set path of JNI log: %s
+0x0002777e Failed to set path of JNI log: %s
+0x000277a0 Failed to insert path of JNI log into extra message.
+0x000277da false
+0x000277e0 HasPendingException=%s
+0x000277f7 Set variable: has pending exception? %s
+0x0002781f Failed to set variable: has pending exception
+0x0002784d Failed to insert variable (has pending exception) into extra message.
+0x00027893 env == NULL || obj == NULL || eupInfo == NULL || nativeRQDVersion == NULL , return!
+0x000278e7 Failed to constructUploadExtraMessage
+0x0002790d Use new interface to handle native exception.
+0x0002793b call handle fail!
+0x0002794d delete fail!
+0x0002795a jni call getAndUpdateAnrState
+0x00027978 call getAndUpdateAnrState fail:%s
+0x0002799a Failed to call: %s
+0x000279ad Failed to get chars of Java string.
+0x000279d1 getId
+0x000279db env == NULL , return!
+0x000279f1 get thread fail!
+0x00027a02 env == NULL || obj == NULL , return!
+0x00027a27 call getStackTrace fail!
+0x00027a40 env == NULL || maxLen <= 0, return!
+0x00027a64 Begin to get stack of java thread: %s
+0x00027a8a Failed to get stacktrace of java thread.
+0x00027ab3 Successfully got stacktrace of java thread.
+0x00027adf Failed to get array length.
+0x00027afb Stack line: %d
+0x00027b0a call getarrayitem fail!
+0x00027b22 call toString fail!
+0x00027b36 call getStr fail!
+0x00027b48 release str fail!
+0x00027b5a delete loc fail!
+0x00027b6b Begin to dump stack of java current thead.
+0x00027b96 Failed to get java current thread.
+0x00027bb9 Successfully geted java current thread.
+0x00027be1 java/util/Map
+0x00027bef keySet
+0x00027bf6 ()Ljava/util/Set;
+0x00027c08 Failed to call keySet method.
+0x00027c26 java/util/Set
+0x00027c34 toArray
+0x00027c3c ()[Ljava/lang/Object;
+0x00027c52 Failed to call toArray method.
+0x00027c71 Try to find Java thread by Name: %s
+0x00027c95 getAllStackTraces
+0x00027ca7 ()Ljava/util/Map;
+0x00027cb9 Failed to get keySet array of map!
+0x00027cdc Found multiple Linux threads (%d) matched the name: %s
+0x00027d13 Index of Linux thread ID array: %d
+0x00027d36 Failed to get array element.
+0x00027d53 Failed to get thread name.
+0x00027d6e JavaThread[%d] 
+0x00027d84 Found the matched Java thread: %s
+0x00027da6 Found a matched Java thread: %s
+0x00027dc6 Failed to delete local reference.
+0x00027de8 Length of matched Java thread ID array: %d
+0x00027e13 ID of Java thread matched Linux thread (%d): %d
+0x00027e43 Java thread matched is: %s
+0x00027e5e Failed to delete local reference: keySetArray
+0x00027e8c Failed to delete local reference: map
+0x00027eb2 Try to get Java main thread.
+0x00027ecf android/os/Looper
+0x00027ee1 getMainLooper
+0x00027eef ()Landroid/os/Looper;
+0x00027f05 getThread
+0x00027f0f Failed to get java thread with thread name: %s
+0x00027f3e Pending exception is NULL.
+0x00027f59 Begin to get stack of pending exception.
+0x00027f82 Failed to get stacktrace of pending exception.
+0x00027fb1 Successfully got stacktrace of pending exception.
+0x00027fe3 Failed to get error massage of pending exception.
+0x00028015 com/tencent/bugly/
+0x00028028 get stack error, return default prefix
+0x0002804f com.tencent.bugly.
+0x00028062 current stack have not bugly line,return default prefix
+0x0002809a bugly line is broken %s ,return default
+0x000280c2 bugly line over 127 ? %s,return default
+0x000280ea com/tencent/bugly/crashreport/
+0x00028109 <init>
+0x00028110 ([BLjava/lang/String;)V
+0x00028128 Failed to set region of byte array.
+0x0002814c Failed to new string: utf-8
+0x00028168 Failed to new string: %s
+0x00028181 Failed to construct record of native log.
+0x000281af Native log has not been initiated.
+0x000281d2 Buffer is not enough to save whole native log.
+0x00028201 Length of native log: %d byte.
+0x00028220 Native log had closed.
+0x00028237 Initiate native log.
+0x0002824c Initialization of native log have been completed.
+0x0002827e %m-%d %H:%M:%S
+0x0002828d %s %d %d %s %s %s
+0x000282a3 .--5----- -----------'Trying to suspend all threads...
+0x000282da /proc/%d/task
+0x000282e8 Failed to construct task path of pid '%d' for: %s
+0x0002831a Failed to open task path '%s' for: %s
+0x00028340 Suspend thread: %d
+0x00028353 Successfully suspended thread: %d
+0x00028375 Failed to suspend thread: %d
+0x00028392 SIGHUP
+0x00028399 SIGINT
+0x000283a0 SIGQUIT
+0x000283a8 SIGKILL
+0x000283b0 SIGUSR1
+0x000283b8 SIGUSR2
+0x000283c0 SIGPIPE
+0x000283c8 SIGALRM
+0x000283d0 SIGTERM
+0x000283d8 SIGSTKFLT
+0x000283e2 SIGCONT
+0x000283ea SIGSTOP
+0x000283f2 SIGTSTP
+0x000283fa SIGTTIN
+0x00028402 SIGTTOU
+0x0002840a SIGURG
+0x00028411 SIGXCPU
+0x00028419 SIGXFSZ
+0x00028421 SIGVTALRM
+0x0002842b SIGPROF
+0x00028433 SIGWINCH
+0x0002843c SIGIO
+0x00028442 SI_USER
+0x0002844a SI_QUEUE
+0x00028453 SI_TIMER
+0x0002845c SI_ASYNCIO
+0x00028467 SI_MESGQ
+0x00028470 UNKNOWN_USER
+0x0002847d ILL_ILLOPC
+0x00028488 ILL_ILLOPN
+0x00028493 ILL_ILLADR
+0x0002849e ILL_ILLTRP
+0x000284a9 ILL_PRVOPC
+0x000284b4 ILL_PRVREG
+0x000284bf ILL_COPROC
+0x000284ca ILL_BADSTK
+0x000284d5 UNKNOWN_SIGILL
+0x000284e4 FPE_INTDIV
+0x000284ef FPE_INTOVF
+0x000284fa FPE_FLTDIV
+0x00028505 FPE_FLTOVF
+0x00028510 FPE_FLTUND
+0x0002851b FPE_FLTRES
+0x00028526 FPE_FLTINV
+0x00028531 FPE_FLTSUB
+0x0002853c UNKNOWN_SIGFPE
+0x0002854b SEGV_MAPERR
+0x00028557 SEGV_ACCERR
+0x00028563 UNKNOWN_SIGSEGV
+0x00028573 BUS_ADRALN
+0x0002857e BUS_ADRERR
+0x00028589 BUS_OBJERR
+0x00028594 UNKNOWN_SIGBUS
+0x000285a3 TRAP_BRKPT
+0x000285ae TRAP_TRACE
+0x000285b9 UNKNOWN_SIGTRAP
+0x000285c9 CLD_EXITED
+0x000285d4 CLD_KILLED
+0x000285df CLD_DUMPED
+0x000285ea CLD_TRAPPED
+0x000285f6 CLD_STOPPED
+0x00028602 CLD_CONTINUED
+0x00028610 UNKNOWN_SIGCHLD
+0x00028620 POLL_IN
+0x00028628 POLL_OUT
+0x00028631 POLL_MSG
+0x0002863a POLL_ERR
+0x00028643 POLL_PRI
+0x0002864c POLL_HUP
+0x00028655 UNKNOWN_SIGPOLL
+0x00028665 UNKNOWN_SIGNO
+0x00028673 run in armeabi BUGLY_ARM_64
+0x0002868f /proc/%d/comm
+0x0002869d /proc/%d/cmdline
+0x000286ae ro.build.version.sdk
+0x000286c3 Failed to get API level (will set to %s).
+0x000286ed create tombstone file: %s 
+0x00028708 Record crash banner.
+0x0002871d ro.build.fingerprint
+0x00028732 ro.revision
+0x0002873e %F %T
+0x00028744 --- --- --- --- --- --- --- Bugly NDK %s --- --- --- --- --- --- --- 
+0x0002878b Build fingerprint: %s
+0x000287a2 Revision: %s
+0x000287b0 ABI: %s
+0x000287b9 arm64
+0x000287bf time: %s
+0x000287c9 pid: %d, tid: %d, name: %s  >>> %s <<<
+0x000287f1 signal: %d (%s), code: %d (%s) fault addr: %s
+0x00028820 si_errno:%d, si_errnoMsg:%s, sending pid:%d, sending uid:%d
+0x0002885c System log file descriptor is invalid: %d, error: %s
+0x00028891 Start to record system log by executing 'logcat'.
+0x000288c3 Failed to fork process, error: %s
+0x000288e5 dalvikvm art zygote zygote64 OpenGLRenderer
+0x00028911 Tag to filter logcat is set to: %s
+0x00028934 /system/bin/logcat
+0x0002894d threadtime
+0x00028958 Bugly-libunwind:S
+0x00028975 Failed to execute 'logcat', error: %s
+0x0002899b Pid of subprocess: %d
+0x000289b1 Wait for the subprocess to dump logcat...
+0x000289db Successfully dump log by executing 'logcat'.
+0x00028a08 Finished recorded system log.
+0x00028a26 Get ID array of thread whose name is same with: %s
+0x00028a59 Found a thread with same name and its ID is: %d
+0x00028a93 Dynamic linking error: %s
+0x00028aad Try to open library: %s
+0x00028ac5 Can not open library: %s
+0x00028ade Library '%s' is opened.
+0x00028af6 Try to find function: '%s'
+0x00028b11 Can not locate function: '%s'
+0x00028b2f Address of function '%s': %p
+0x00028b4c Try to unlock file: %s
+0x00028b63 Failed to remove lock file for: %s.
+0x00028b87 Successfully unlock file: %s
+0x00028ba4 Try to lock file: %s
+0x00028bb9 Failed to read size of file for: %s.
+0x00028bde Failed to get current time for: %s.
+0x00028c02 Lock file is expired, unlock it.
+0x00028c23 Failed to unlock expired lock file.
+0x00028c47 Some one holds the lock file.
+0x00028c65 Failed to create lock file for: %s.
+0x00028c89 Successfully locked file: %s
+0x00028ca6 Failed to attach thread '%d' by ptrace for %s
+0x00028cd4 not handing sigquit, just return
+0x00028cf5 Start to search signal catcher
+0x00028d14 Signal Catcher
+0x00028d23 resend sigquit to signal-catcher start,tid :%d
+0x00028d52 resend sigquit to signal-catcher end result:%d %s
+0x00028d84 handle anr, type:%d
+0x00028d98 do not dump trace below android 5.0
+0x00028dbc Can not create DumpTraceThread: %s
+0x00028de0 anr_dump_trace
+0x00028def anr_dump_trace dump anr trace type anr_dump_args->type is %d
+0x00028e2c anr_dump_trace Attach thread to JVM.
+0x00028e51 anr_dump_trace Failed to attach thread to JVM.
+0x00028e80 proc is not in anr.
+0x00028e94 Failed to get start time: %s
+0x00028eb1 %s/%s_%lu%03lu%s
+0x00028ec2 manual_bugly_trace
+0x00028ed5 Failed to set sigquit anr trace path: %s
+0x00028efe Failed to open trace file %s
+0x00028f1b Create a trace file %s for anr.
+0x00028f3b anr time : %lu%03lu ms
+0x00028f53 android trace not enable
+0x00028f6d Failed to dup2 stderr: %s
+0x00028f87 anr trace dump failed
+0x00028f9e Failed to get end time: %s
+0x00028fba dump trace costs %ld ms
+0x00028fd3 dump trace end
+0x00028fe2 Failed to restore stderr: %s
+0x00028fff dump trace exit
+0x0002900f call IsAnr.
+0x0002901b /apex/com.android.runtime/lib64/libc++.so
+0x00029045 /system/lib64/libc++.so
+0x0002905d _ZNSt3__14cerrE
+0x0002906d libcpp_cerr=%p
+0x0002907c /apex/com.android.art/lib64/libart.so
+0x000290a2 /apex/com.android.runtime/lib64/libart.so
+0x000290cc /system/lib64/libart.so
+0x000290e4 _ZN3art7Runtime9instance_E
+0x000290ff _ZN3art7Runtime14DumpForSigQuitERNSt3__113basic_ostreamIcNS1_11char_traitsIcEEEE
+0x00029150 /proc/self/maps
+0x00029160 %lx-%*lx %*4s %lx %*x:%*x %*d%n
+0x00029180 dl_iterate_phdr
+0x000295a0 Bugly-libunwind
+0x000295b0 (cursor=%p)
+0x000295bd bad register number %u
+0x000295d5 unw_is_signal_frame()=%d
+0x000295ef (cursor=%p, ip=0x%016lx, cfa=0x%016lx, ret=%d))
+0x00029620 dwarf_step()=%d
+0x00029631 %s: ip and cfa unchanged; stopping here (ip=0x%lx)
+0x00029665 _Uaarch64_step
+0x00029674 returning %d
+0x00029682 mem[%lx] -> %lx
+0x00029693 mem[%lx] <- %lx
+0x000296a4 %s <- %lx
+0x000296af %s -> %lx
+0x000296ba %s <- %08lx.%08lx.%08lx
+0x000296d3 %s -> %08lx.%08lx.%08lx
+0x000296ec refusing to resume execution at address 0
+0x00029717 copying out cursor state
+0x00029731 copying %s %d
+0x00029740 lookup_symbol called with a buffer too small to hold a name %zu
+0x00029781 symtab=0x%lx[%d]
+0x00029793 0x%016lx info=0x%02x
+0x000297a9 section table outside of image? (%lu > %lu)
+0x000297d6 string shdr table outside of image? (%lu > %lu)
+0x00029807 string table outside of image? (%lu > %lu)
+0x00029833 strtab=0x%lx
+0x00029841 Trying to find .debug_frame for %s
+0x00029865 couldn't load .debug_frame
+0x00029881 loaded .debug_frame
+0x00029896 zero-length .debug_frame
+0x000298b0 start_ip = %lx, end_ip = %lx
+0x000298ce found debug_frame table `%s': segbase=0x%lx, len=%lu, gp=0x%lx, table_data=0x%lx
+0x00029920 table `%s' has unexpected version %d
+0x00029946 table `%s' lacks search table; doing linear search
+0x0002997a table `%s' has encoding 0x%x; doing linear search
+0x000299ad found table `%s': segbase=0x%lx, len=%lu, gp=0x%lx, table_data=0x%lx
+0x000299f3 looking for IP=0x%lx
+0x00029a09 IP=0x%lx not found
+0x00029a1d IP %lx inside range %lx-%lx, but no explicit unwind info found
+0x00029a5d ip=0x%lx, start_ip=0x%lx
+0x00029a77 e->fde_offset = %lx, segbase = %lx, debug_frame_base = %lx, fde_addr = %lx
+0x00029ac3 checking %p: %lx-%lx
+0x00029ad9 tried to locate binary for 0x%lx, but no luck
+0x00029b08 opened file '%s'. Section header at offset %d
+0x00029b37 loading string table of size %ld
+0x00029b59 .debug_frame
+0x00029b66 read %zd bytes of .debug_frame from offset %ld
+0x00029b96 .gnu_debuglink
+0x00029ba5 read %zd bytes of .gnu_debuglink from offset %ld
+0x00029bd7 /usr/lib/debug
+0x00029be6 /.debug/
+0x00029bef e->start_ip_offset = %lx
+0x00029d8e acquiring lock
+0x00029d9e Unexpected unwind-info format %d
+0x00029dc0 CFA_advance_loc to 0x%lx
+0x00029dda CFA_advance_loc1 to 0x%lx
+0x00029df5 CFA_advance_loc2 to 0x%lx
+0x00029e10 CFA_advance_loc4 to 0x%lx
+0x00029e2b DW_CFA_MIPS_advance_loc8 on non-MIPS target
+0x00029e58 Invalid register number %u in DW_cfa_OFFSET
+0x00029e85 CFA_offset r%lu at cfa+0x%lx
+0x00029ea3 CFA_offset_extended r%lu at cf+0x%lx
+0x00029ec9 CFA_offset_extended_sf r%lu at cf+0x%lx
+0x00029ef2 Invalid register number %u in DW_CFA_restore
+0x00029f20 CFA_restore r%lu
+0x00029f32 Invalid register number %u in DW_CFA_restore_extended
+0x00029f69 CFA_restore_extended r%lu
+0x00029f84 CFA_set_loc to 0x%lx
+0x00029f9a CFA_undefined r%lu
+0x00029fae CFA_same_value r%lu
+0x00029fc3 CFA_register r%lu to r%lu
+0x00029fde Out of memory in DW_CFA_remember_state
+0x0002a006 register-state stack underflow
+0x0002a026 CFA_restore_state
+0x0002a039 CFA_def_cfa r%lu+0x%lx
+0x0002a051 CFA_def_cfa_sf r%lu+0x%lx
+0x0002a06c CFA_def_cfa_register r%lu
+0x0002a087 CFA_def_cfa_offset 0x%lx
+0x0002a0a1 CFA_def_cfa_offset_sf 0x%lx
+0x0002a0be CFA_def_cfa_expr @ 0x%lx [%lu bytes]
+0x0002a0e4 CFA_expression r%lu @ 0x%lx [%lu bytes]
+0x0002a10d CFA_GNU_args_size %lu
+0x0002a124 CFA_GNU_negative_offset_extended cfa+0x%lx
+0x0002a150 Unexpected CFA opcode 0x%x
+0x0002a16c Invalid register number %u
+0x0002a188 Not yet implemented
+0x0002a19d unmasking signals/interrupts and releasing lock
+0x0002a1ce apply_reg_state
+0x0002a1fd unexpected encoding format 0x%x
+0x0002a21e unexpected application type 0x%x
+0x0002a46c len=%lu, pushing cfa=0x%lx
+0x0002a488 Stack overflow
+0x0002a498 OP_lit(%d)
+0x0002a4a4 OP_breg(r%d,0x%lx)
+0x0002a4b8 OP_bregx(r%d,0x%lx)
+0x0002a4cd OP_reg(r%d)
+0x0002a4da OP_regx(r%d)
+0x0002a4e8 OP_const(0x%lx)
+0x0002a4f9 OP_const1s(%ld)
+0x0002a50a OP_const2s(%ld)
+0x0002a51b OP_const4s(%ld)
+0x0002a52c OP_deref
+0x0002a536 Stack underflow
+0x0002a547 OP_deref_size(%d)
+0x0002a55a Unexpected DW_OP_deref_size size %d
+0x0002a57f OP_dup
+0x0002a587 Out-of-stack pick
+0x0002a59a OP_drop
+0x0002a5a3 OP_pick(%d)
+0x0002a5b0 OP_over
+0x0002a5b9 OP_swap
+0x0002a5c2 OP_rot
+0x0002a5ca OP_abs
+0x0002a5d2 OP_and
+0x0002a5da OP_div
+0x0002a5e2 OP_minus
+0x0002a5ec OP_mod
+0x0002a5f4 OP_mul
+0x0002a5fc OP_neg
+0x0002a604 OP_not
+0x0002a60c OP_or
+0x0002a613 OP_plus
+0x0002a61c OP_plus_uconst(%lu)
+0x0002a631 OP_shl
+0x0002a639 OP_shr
+0x0002a641 OP_shra
+0x0002a64a OP_xor
+0x0002a652 OP_le
+0x0002a659 OP_ge
+0x0002a660 OP_eq
+0x0002a667 OP_lt
+0x0002a66e OP_gt
+0x0002a675 OP_ne
+0x0002a67c OP_skip(%d)
+0x0002a689 OP_nop
+0x0002a691 Unexpected opcode 0x%x
+0x0002a6a9 final value = 0x%lx
+0x0002a6be Unexpected operand type %d
+0x0002a6e2 @@HHPPXX
+0x0002a74a hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh`h
+0x0002a7ee *;FDE @ 0x%lx
+0x0002a7fd looking for CIE at address %lx
+0x0002a81d FDE covers IP 0x%lx-0x%lx, LSDA=0x%lx
+0x0002a844 Found ABI marker = (abi=%u, tag=%u)
+0x0002a869 Unexpected CIE id %x
+0x0002a87f Unexpected CIE id %llx
+0x0002a897 Got CIE version %u, expected version 1 or 3
+0x0002a8c4 Unexpected augmentation string `%s'
+0x0002a8e9 CIE parsed OK, augmentation = "%s", handler=0x%lx
+0x0002a91c /dev/
+0x0002a922 ashmem/
+0x0002a92a [stack:
+0x0002a932 /proc/
+0x0002a939 bad register %s [%u] (error: %s)
+0x0002a95b looking for dyn_info list
+0x0002a976 PT_LOAD section not found.
+0x0002a992 DT_PLTGOT not found in dynamic header
+0x0002a9b9 Failed to read dwarf_eh_frame_hdr from in memory elf image.
+0x0002a9f6 table has unexpected version %d
+0x0002aa17 Failed to read encoded frame start.
+0x0002aa3c Failed to read fde count.
+0x0002aa57 Unsupported header table format %d
+0x0002aa7b 4.1.9.3
+0x0002aa83 tencent
+0x0002d734 Android
+0x0002d780 5594570
+0x0002f1d0 Android (5220042 based on r346389c) clang version 8.0.7 (https://android.googlesource.com/toolchain/clang b55f2d4ebfd35bf643d27dbca1bb228957008617) (https://android.googlesource.com/toolchain/llvm 3c393fe7a7e13b0fba4ac75a01aa683d7a5b11cd) (based on LLVM 8.0.7svn)
+0x0002f2d8 GCC: (GNU) 4.9.x 20150123 (prerelease)
+0x0002f300 .shstrtab
+0x0002f30a .note.gnu.build-id
+0x0002f31d .gnu.hash
+0x0002f327 .dynsym
+0x0002f32f .dynstr
+0x0002f337 .gnu.version
+0x0002f344 .gnu.version_r
+0x0002f353 .rela.dyn
+0x0002f35d .rela.plt
+0x0002f367 .text
+0x0002f36d .rodata
+0x0002f375 .bugly_version
+0x0002f384 .bugly_channel
+0x0002f393 .eh_frame_hdr
+0x0002f3a1 .eh_frame
+0x0002f3ab .note.android.ident
+0x0002f3bf .fini_array
+0x0002f3cb .data.rel.ro
+0x0002f3d8 .dynamic
+0x0002f3e6 .data
+0x0002f3f1 .comment
